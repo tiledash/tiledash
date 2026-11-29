@@ -2009,6 +2009,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "viewer.scriptAllow.confirmBodyMany": {
+    "text": "For at lade {count, plural, one {# widget} other {# widgets}} køre deres scripts skal du have logget ind inden for de sidste 15 minutter. Log ind med Homey igen; du kommer lige tilbage hertil.",
+    "source": "54ca10dbd1",
+    "by": "ai",
+    "reviewed": false
+  },
   "viewer.scriptAllow.confirmSignIn": {
     "text": "Log ind med Homey",
     "source": "f22a1814bb",
@@ -2258,6 +2264,66 @@
   "viewer.scriptAllow.title": {
     "text": "Dette felt har et script",
     "source": "84896ef028",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustCan": {
+    "text": "Kan køre her",
+    "source": "f3e0a5a163",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustCannot": {
+    "text": "Kan ikke køre her",
+    "source": "c84dd33cb6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustDetails": {
+    "text": "Detaljer",
+    "source": "45989de49f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustLater": {
+    "text": "Det du vælger, gælder i alle browsere du er logget ind i, som ikke kan holde scripts adskilt. Skift det senere med den lille kodeknap på et felt eller under Indstillinger → Sikkerhed.",
+    "source": "d48dfd3220",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustNone": {
+    "text": "Ingen af disse kan køre her endnu.",
+    "source": "6bea4fd952",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustPartly": {
+    "text": "{widget} blev ændret i mellemtiden, så den blev ikke tilladt. Se på den igen.",
+    "source": "d262f2de7f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustRisk": {
+    "text": "Vælg kun widgets, hvis skabere du stoler fuldt ud på: et script der kører her, kan læse det denne side viser.",
+    "source": "720ddf1037",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustRun": {
+    "text": "{count, plural, =0 {Kør valgte scripts} one {Kør # script her} other {Kør # scripts her}}",
+    "source": "7ad88b116b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustTitle": {
+    "text": "Scripts på dette dashboard",
+    "source": "3c240ba08e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustWhy": {
+    "text": "Denne browser kan ikke holde en widgets script adskilt fra resten af Tiledash, så disse felter ser enklere ud her. Du kan vælge widgets, hvis script alligevel må køre på din konto.",
+    "source": "40ad933272",
     "by": "ai",
     "reviewed": false
   },

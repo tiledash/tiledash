@@ -2009,6 +2009,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "viewer.scriptAllow.confirmBodyMany": {
+    "text": "Pour autoriser {count, plural, one {# widget à exécuter son script} other {# widgets à exécuter leurs scripts}}, il faut une connexion datant de moins de 15 minutes. Reconnectez-vous avec Homey ; vous revenez directement ici.",
+    "source": "54ca10dbd1",
+    "by": "ai",
+    "reviewed": false
+  },
   "viewer.scriptAllow.confirmSignIn": {
     "text": "Se connecter avec Homey",
     "source": "f22a1814bb",
@@ -2258,6 +2264,66 @@
   "viewer.scriptAllow.title": {
     "text": "Cette tuile a un script",
     "source": "84896ef028",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustCan": {
+    "text": "Peuvent s’exécuter ici",
+    "source": "f3e0a5a163",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustCannot": {
+    "text": "Ne peuvent pas s’exécuter ici",
+    "source": "c84dd33cb6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustDetails": {
+    "text": "Détails",
+    "source": "45989de49f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustLater": {
+    "text": "Votre choix s’applique à tous les navigateurs connectés à votre compte qui ne peuvent pas isoler les scripts. Modifiez-le plus tard avec le petit bouton de code d’une tuile, ou dans Réglages › Sécurité.",
+    "source": "d48dfd3220",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustNone": {
+    "text": "Aucun d’eux ne peut encore s’exécuter ici.",
+    "source": "6bea4fd952",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustPartly": {
+    "text": "{widget} a changé entre-temps et n’a donc pas été autorisé. Regardez-le à nouveau.",
+    "source": "d262f2de7f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustRisk": {
+    "text": "Ne choisissez que des widgets dont vous avez entièrement confiance en l’auteur : un script exécuté ici pourrait lire ce que cette page affiche.",
+    "source": "720ddf1037",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustRun": {
+    "text": "{count, plural, =0 {Exécuter la sélection} one {Exécuter # script ici} other {Exécuter # scripts ici}}",
+    "source": "7ad88b116b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustTitle": {
+    "text": "Scripts de ce tableau de bord",
+    "source": "3c240ba08e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.scriptAllow.trustWhy": {
+    "text": "Ce navigateur ne peut pas isoler le script d’un widget du reste de Tiledash, ces tuiles s’affichent donc ici plus simplement. Vous pouvez choisir des widgets dont le script pourra quand même s’exécuter sur votre compte.",
+    "source": "40ad933272",
     "by": "ai",
     "reviewed": false
   },

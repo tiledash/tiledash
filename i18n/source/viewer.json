@@ -2364,6 +2364,15 @@
     "maxLength": 200,
     "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
   },
+  "viewer.scriptAllow.confirmBodyMany": {
+    "en": "Letting {count, plural, one {# widget} other {# widgets}} run their scripts needs a sign-in from the last 15 minutes. Log in with Homey again; you come straight back here.",
+    "context": "Text of the “Confirm it’s you” dialog when several widgets are allowed at once from the dashboard’s scripts dialog.",
+    "params": {
+      "count": "How many widgets are picked."
+    },
+    "maxLength": 220,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
   "viewer.scriptAllow.confirmSignIn": {
     "en": "Log in with Homey",
     "context": "Button in that dialog that starts the login with the Homey account again. Homey is a product name and stays as it is.",
@@ -2629,6 +2638,72 @@
     "en": "This tile has a script",
     "context": "Title of the sheet that opens from that button.",
     "maxLength": 40,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustCan": {
+    "en": "Can run here",
+    "context": "Heading above the widgets the person can pick in that dialog.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustCannot": {
+    "en": "Can’t run here",
+    "context": "Heading above the widgets on the dashboard that cannot be allowed (not reviewed, unapproved library and so on).",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustDetails": {
+    "en": "Details",
+    "context": "Button on a widget row that folds open the full list of what its script may do: its libraries with what is known about them, hosts, actions and what it is given.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustLater": {
+    "en": "What you pick holds on every browser you’re signed in on that can’t keep scripts apart. Change it later with the small code button on a tile, or in Settings → Security.",
+    "context": "Where the choice applies and how to change it later.",
+    "maxLength": 240,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustNone": {
+    "en": "None of these can run here yet.",
+    "context": "In that dialog when no widget on the dashboard can be allowed.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustPartly": {
+    "en": "{widget} changed meanwhile, so it wasn’t allowed. Look at it again.",
+    "context": "Shown in the dialog when one picked widget’s code changed or stopped while the dialog was open; the others were allowed.",
+    "params": {
+      "widget": "The widget’s name, such as Pool."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustRisk": {
+    "en": "Only pick widgets whose makers you trust completely: a script running here could read what this page shows.",
+    "context": "The risk, plainly, in that dialog.",
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustRun": {
+    "en": "{count, plural, =0 {Run picked scripts} one {Run # script here} other {Run # scripts here}}",
+    "context": "Button that allows the picked widgets’ scripts. It asks the person to confirm it’s them first. With 0 it is disabled.",
+    "params": {
+      "count": "How many widgets are picked."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustTitle": {
+    "en": "Scripts on this dashboard",
+    "context": "Title of the dialog shown once when a dashboard has tiles whose script does not run in this browser (Safari, iPhone, iPad and a few others).",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
+  },
+  "viewer.scriptAllow.trustWhy": {
+    "en": "This browser can’t keep a widget’s script apart from the rest of Tiledash, so these tiles show a simpler look here. You can pick widgets whose script may run on your account anyway.",
+    "context": "First paragraph of that dialog: why the tiles look simpler, and that the person can pick.",
+    "maxLength": 260,
     "file": "packages/ui/src/screens/scriptAllow/scriptAllow.messages.ts"
   },
   "viewer.scriptAllow.unknownOrigin": {
