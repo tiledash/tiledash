@@ -201,6 +201,36 @@
     "maxLength": 40,
     "file": "packages/ui/src/components/learnMore.messages.ts"
   },
+  "common.leaving.body": {
+    "en": "This link goes to {host}, a website Tiledash doesn’t run. Whoever wrote this readme put it here; check the address before you sign in or type anything there.",
+    "context": "Text of the question before leaving Tiledash for a link in a readme. {host} is the other website’s name, such as \"console.cloud.google.com\".",
+    "params": {
+      "host": "The other website’s name, such as \"console.cloud.google.com\"."
+    },
+    "maxLength": 220,
+    "file": "packages/ui/src/patterns/leaving/leaving.messages.ts"
+  },
+  "common.leaving.open": {
+    "en": "Open {host}",
+    "context": "Button that opens the other website in a new tab. {host} is its name.",
+    "params": {
+      "host": "The other website’s name."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/patterns/leaving/leaving.messages.ts"
+  },
+  "common.leaving.stay": {
+    "en": "Stay on Tiledash",
+    "context": "Button that closes the question without opening the link.",
+    "maxLength": 24,
+    "file": "packages/ui/src/patterns/leaving/leaving.messages.ts"
+  },
+  "common.leaving.title": {
+    "en": "You’re leaving Tiledash",
+    "context": "Title of the question shown when a link in a widget’s readme goes to another website.",
+    "maxLength": 40,
+    "file": "packages/ui/src/patterns/leaving/leaving.messages.ts"
+  },
   "common.plan.limitCalendars": {
     "en": "{plan, select, free {Your Free plan} pro {Your Pro plan} other {Your current plan}} includes {limit, plural, one {# calendar} other {# calendars}}.{upgrade, select, yes { Upgrade to Pro for more.} other {}}",
     "context": "Toast or message when the person tried to add more calendars (iCal links, shown in widgets) than their plan allows. On the Free plan a second sentence suggests upgrading to Pro.",

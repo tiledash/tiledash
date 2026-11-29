@@ -1392,6 +1392,16 @@
     "maxLength": 50,
     "file": "packages/ui/src/screens/store/StoreListingFields.messages.ts"
   },
+  "community.listing.characters": {
+    "en": "{count} of {max}",
+    "context": "Counter under a Markdown text that is getting long: how many characters are typed of the most allowed, such as \"16,200 of 20,000\".",
+    "params": {
+      "count": "How many characters are typed.",
+      "max": "How many it may have."
+    },
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/store/StoreListingFields.messages.ts"
+  },
   "community.listing.chooseLicence": {
     "en": "Choose a licence",
     "context": "Shown in the licence list before one is chosen.",

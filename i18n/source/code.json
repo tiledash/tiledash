@@ -1851,6 +1851,12 @@
     "maxLength": 40,
     "file": "apps/web/src/widgets/ownEditorPages.messages.ts"
   },
+  "code.editorPages.readmeFromListing": {
+    "en": "Readme from the Community description",
+    "context": "Save message in a widget’s history when its readme was changed by editing its description while publishing it to the Community (the two are the same text).",
+    "maxLength": 60,
+    "file": "apps/web/src/widgets/ownEditorPages.messages.ts"
+  },
   "code.editorPages.saveBack": {
     "en": "That save is back",
     "context": "Green message after going back to an earlier save and saving it.",
@@ -5053,6 +5059,54 @@
     "context": "Hint next to a theme you made, in the theme list.",
     "maxLength": 16,
     "file": "packages/ui/src/screens/widgets/previewLink/PreviewLinkScreen.messages.ts"
+  },
+  "code.readme.emptyBody": {
+    "en": "Does it need an API key, an account or a setting that isn’t obvious? Write the steps here. People see them on the Readme tab when they set up a tile, and in the Community when you publish it.",
+    "context": "Text in the widget editor’s empty Readme tab: what a readme is for and where it shows.",
+    "maxLength": 240,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "code.readme.emptyTitle": {
+    "en": "Tell people how to set it up",
+    "context": "Title in the widget editor’s Readme tab while the widget has no readme.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "code.readme.label": {
+    "en": "Readme",
+    "context": "Label above the readme’s text in the widget editor.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "code.readme.placeholder": {
+    "en": "What it needs, where to get a key, which settings to fill in…",
+    "context": "Example in the empty readme text field.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "code.readme.skeleton": {
+    "en": "## What you need\n\n- \n\n## Setting it up\n\n1. \n2. \n\n## Settings\n\n- **Setting name**: what it does",
+    "context": "The outline put into a new readme, in Markdown. Keep the ## , - , 1. and ** marks and the line breaks; translate the words.",
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "code.readme.start": {
+    "en": "Start a readme",
+    "context": "Button in the empty Readme tab that puts a short outline in to fill in.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "code.readme.tab": {
+    "en": "Readme",
+    "context": "Tab in the widget editor with the widget’s readme: how to set it up.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "code.readme.where": {
+    "en": "Shown on the Readme tab of a tile’s settings and as the widget’s description in the Community.",
+    "context": "Line under the readme field in the widget editor: where the readme shows.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
   },
   "code.richFields.aNumber": {
     "en": "A number",

@@ -11266,6 +11266,36 @@
     "maxLength": 40,
     "file": "packages/ui/src/screens/energy/TileMetersNote.messages.ts"
   },
+  "editor.tileReadme.hintShow": {
+    "en": "Read it",
+    "context": "Button on the one-time tip that opens the Readme tab.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "editor.tileReadme.hintText": {
+    "en": "Its maker wrote how to set it up: what it needs and where to get it.",
+    "context": "Text of the one-time tip pointing at the Readme tab in a tile’s settings.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "editor.tileReadme.hintTitle": {
+    "en": "This widget has a readme",
+    "context": "Title of a one-time tip in a tile’s settings, pointing at the Readme tab.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "editor.tileReadme.lead": {
+    "en": "How to set this widget up, from whoever made it.",
+    "context": "Line at the top of the Readme tab in a tile’s settings.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
+  "editor.tileReadme.tab": {
+    "en": "Readme",
+    "context": "Tab in a tile’s settings with the widget’s readme: how its maker says to set it up.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/widgets/readme/readme.messages.ts"
+  },
   "editor.tileSettings.saveFailed": {
     "en": "Couldn’t save the widget.",
     "context": "Message (toast, a short message that slides in at a corner and fades) in red after saving the settings of a tile failed. A reason may be given by the server instead.",
