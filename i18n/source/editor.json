@@ -6912,6 +6912,135 @@
     "maxLength": 380,
     "file": "packages/ui/src/dashboard/screenLayouts/panelSizeHint.messages.ts"
   },
+  "editor.panelWake.add": {
+    "en": "Add a rule",
+    "context": "Button under the wake rules of a wall panel, in the Sleep & alerts tab.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.apart": {
+    "en": "These rules are this panel’s own. Alerts wake every panel that follows them, and a dashboard’s popups open wherever that dashboard shows.",
+    "context": "Muted line under the intro of the Wake up rules, saying how they differ from two similar features: alerts (smoke, a leak, the doorbell) wake every wall panel that follows alerts, and popups set in a dashboard’s settings open on every screen showing that dashboard.",
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.empty": {
+    "en": "No rules yet: only a touch wakes it.",
+    "context": "Shown under the Wake up heading of a wall panel while it has no wake rules.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.full": {
+    "en": "A panel has at most {max} wake rules.",
+    "context": "Shown instead of the Add a rule button once a wall panel has the most wake rules it can have. {max} is a number, such as 8.",
+    "params": {
+      "max": "The most wake rules a wall panel can have."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.heading": {
+    "en": "Wake up",
+    "context": "Small heading in the Sleep & alerts tab of the wall panel dialog, above the rules that wake this panel from sleep when something happens (motion in the room, the doorbell). A verb phrase, as a heading.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.holdAwake": {
+    "en": "Stay awake while it lasts",
+    "context": "Switch on a wake rule’s card: the panel does not fall asleep while the thing that woke it still holds, for example while the motion sensor still sees motion.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.intro": {
+    "en": "Wake this panel when something happens, like motion in the room.",
+    "context": "Short line under the Wake up heading in the wall panel dialog. Each rule below wakes the panel from its sleep screen when a value changes, for example a motion sensor turning on.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.neverSleeps": {
+    "en": "This panel never sleeps, so rules can only open something over it.",
+    "context": "Note under the Wake up rules when the panel is set to never fall asleep: rules that wake it to a dashboard do nothing, only rules that open a camera, device or dashboard over it do.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.noPages": {
+    "en": "It has no other dashboards",
+    "context": "Greyed hint beside \"Another of its dashboards\" when the panel only has its own dashboard (none to swipe to).",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.remove": {
+    "en": "Remove this rule",
+    "context": "Screen reader label of the bin button on a wake rule’s card. Not visible as text.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.sleepsAgain": {
+    "en": "It sleeps again {minutes} min after waking, if nobody touches it.",
+    "context": "Help text under the Stay awake switch of a wake rule when it is off: the normal sleep timer runs from the moment it woke. {minutes} is the panel’s Sleep after setting, a number such as 10.",
+    "params": {
+      "minutes": "Minutes without a touch before the panel falls asleep."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.thenSleeps": {
+    "en": "Then it sleeps {minutes} min after this stops, if nobody touches it.",
+    "context": "Help text under the Stay awake switch of a wake rule when it is on. {minutes} is the panel’s Sleep after setting, a number such as 10.",
+    "params": {
+      "minutes": "Minutes without a touch before the panel falls asleep."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.toCamera": {
+    "en": "A camera over it",
+    "context": "Choice of where a wall panel wakes to: a camera opened big and live over its dashboard, for example the doorbell’s camera.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.toDashboard": {
+    "en": "A dashboard over it",
+    "context": "Choice of where a wall panel wakes to: another dashboard opened over its own, as a popup or a side panel.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.toDevice": {
+    "en": "A device over it",
+    "context": "Choice of where a wall panel wakes to: a device’s controls opened over its dashboard, as a popup or a side panel.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.toMain": {
+    "en": "Its own dashboard",
+    "context": "Choice of where a wall panel wakes to: the dashboard it starts on. The dashboard’s name shows greyed beside it.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.toPage": {
+    "en": "Another of its dashboards",
+    "context": "Choice of where a wall panel wakes to: one of the other dashboards it swipes between, picked in the next dropdown.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.wakeTo": {
+    "en": "Wake to",
+    "context": "Label at the start of the second line of a wake rule’s card, before where the panel wakes to: its own dashboard, another of its dashboards, or a camera, device or dashboard opened over it.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.wakeToLabel": {
+    "en": "Where it wakes to",
+    "context": "Screen reader label of the dropdown on a wake rule’s card that picks where the panel wakes to. Not visible as text.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.when": {
+    "en": "When",
+    "context": "Label at the start of the first line of a wake rule’s card, before the value that sets it off (for example a motion sensor) and how it changes. Reads as \"When Bathroom motion turns on\".",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
   "editor.peopleValues.everyone": {
     "en": "Everyone",
     "context": "Heading of the first group in the People tab: values about the whole household, such as how many people are home.",
