@@ -539,6 +539,48 @@
     "maxLength": 24,
     "file": "packages/ui/src/previews/preview.messages.ts"
   },
+  "common.stepUp.backBody": {
+    "en": "Try “{action}” again.",
+    "context": "Text of that toast, naming the action to try again.",
+    "params": {
+      "action": "The same phrase as in the dialog, such as “Making a publish token”."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+  },
+  "common.stepUp.backTitle": {
+    "en": "You’re signed in again",
+    "context": "Toast shown back from that login, when the page couldn’t pick the action up itself.",
+    "maxLength": 40,
+    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+  },
+  "common.stepUp.body": {
+    "en": "“{action}” needs a sign-in from the last 15 minutes. Log in with Homey again; you come straight back here.",
+    "context": "Text of that dialog.",
+    "params": {
+      "action": "What waits, as a short phrase starting with a capital, such as “Let Sam use Home” or “Making a publish token”. Already translated."
+    },
+    "maxLength": 200,
+    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+  },
+  "common.stepUp.notNow": {
+    "en": "Not now",
+    "context": "Button that closes the dialog; the action doesn’t happen.",
+    "maxLength": 20,
+    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+  },
+  "common.stepUp.signIn": {
+    "en": "Log in with Homey",
+    "context": "Button in that dialog that starts the login with the Homey account again. Homey is a product name and stays as it is.",
+    "maxLength": 30,
+    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+  },
+  "common.stepUp.title": {
+    "en": "Confirm it’s you",
+    "context": "Title of the dialog that asks the person to log in with Homey again before an account action goes on (their last login is over 15 minutes old).",
+    "maxLength": 40,
+    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+  },
   "common.theme.autoDescription": {
     "en": "Light by day and dark at night, as the device is set.",
     "context": "One-line description of a built-in theme that follows the device: it is light or dark depending on what the device is set to (the phone, tablet or computer, not a smart-home device).",
