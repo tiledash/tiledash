@@ -1549,7 +1549,7 @@
   },
   "account.creditActions.added": {
     "en": "{count, plural, one {# credit added} other {# credits added}}",
-    "context": "Title of a green message after buying a pack of house credits: this many were added.",
+    "context": "Title of a green message after buying a pack of AI credits: this many were added.",
     "params": {
       "count": "How many credits the pack held."
     },
@@ -1560,7 +1560,7 @@
     "en": "You now have {balance, plural, one {# credit} other {# credits}}.",
     "context": "Text under the green message about added credits: the new balance.",
     "params": {
-      "balance": "How many credits the person has now."
+      "balance": "How many credits the person has now, with up to two decimals."
     },
     "maxLength": 60,
     "file": "apps/web/src/account/creditActions.messages.ts"
@@ -2592,9 +2592,15 @@
     "maxLength": 60,
     "file": "apps/web/src/account/HomeyAppGroupHost.messages.ts"
   },
+  "account.houseCredits.assistant": {
+    "en": "Chat with Tiledash AI",
+    "context": "Line in the credit history for credits spent on a message in the chat with Tiledash’s AI assistant. Tiledash AI is the assistant’s name; keep it.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+  },
   "account.houseCredits.balance": {
     "en": "{count, plural, one {# credit} other {# credits}}",
-    "context": "Spoken label of the big number that shows how many house credits the person has left, such as \"8 credits\".",
+    "context": "Spoken label of the big number that shows how many AI credits the person has left, such as \"8 credits\" or \"0.75 credits\".",
     "params": {
       "count": "How many credits the person has."
     },
@@ -2603,13 +2609,13 @@
   },
   "account.houseCredits.buy": {
     "en": "Buy credits",
-    "context": "Button that opens the choice of a credit pack to buy, on the house credits card.",
+    "context": "Button that opens the choice of a credit pack to buy, on the AI credits card.",
     "maxLength": 24,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.buyBody": {
-    "en": "One credit makes one picture of one side, with its spots placed. A try that fails gives its credit back. Credits don’t expire.",
-    "context": "Explains what a house credit buys, in the area where the person picks a pack. A side is one side of a house (front, back, garden). Spots are the places on the picture where things like lamps and doors are marked.",
+    "en": "One credit makes a picture of a house’s side or a floor plan; a wallpaper takes two. A try that fails gives its credits back. Credits don’t expire.",
+    "context": "Explains what an AI credit buys, in the area where the person picks a pack. A side is one side of a house (front, back, garden). A wallpaper is a dashboard background, made as a day and a night picture.",
     "maxLength": 180,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
@@ -2651,19 +2657,19 @@
   },
   "account.houseCredits.historyLabel": {
     "en": "Credit history",
-    "context": "Spoken label of the list of changes to the person’s house credits.",
+    "context": "Spoken label of the list of changes to the person’s AI credits.",
     "maxLength": 24,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.intro": {
-    "en": "For making pictures of your houses.",
-    "context": "Line under the title of the house credits card.",
+    "en": "For pictures made with AI: houses, floor plans, wallpapers.",
+    "context": "Line under the title of the AI credits card: what the credits pay for. Wallpapers are dashboard backgrounds.",
     "maxLength": 60,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.noHistory": {
     "en": "No credits bought yet. They appear here when you do.",
-    "context": "Shown in place of the history on the house credits card when nothing has changed the balance yet.",
+    "context": "Shown in place of the history on the AI credits card when nothing has changed the balance yet.",
     "maxLength": 70,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
@@ -2746,8 +2752,8 @@
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.title": {
-    "en": "House credits",
-    "context": "Title of the card on the account’s Plan page that shows how many credits the person has for making pictures of their houses.",
+    "en": "AI credits",
+    "context": "Title of the card on the account’s Plan page that shows how many credits the person has for what Tiledash makes with AI (pictures of their houses, floor plans and wallpapers). Keep \"AI\" as it is.",
     "maxLength": 30,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
@@ -2760,9 +2766,15 @@
     "maxLength": 24,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
+  "account.houseCredits.trial": {
+    "en": "Your trial credit",
+    "context": "Line in the credit history: the one free credit every account gets once, to try what Tiledash makes with AI.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+  },
   "account.houseCredits.unavailable": {
     "en": "Buying credits isn’t available here.",
-    "context": "Shown on the house credits card instead of the buy button when this Tiledash install can’t take payments.",
+    "context": "Shown on the AI credits card instead of the buy button when this Tiledash install can’t take payments.",
     "maxLength": 60,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
@@ -5808,7 +5820,7 @@
   },
   "account.plans.creditsToStart": {
     "en": "{count} to start",
-    "context": "Cell of the plans table, Pro’s column of \"House picture credits\": this many credits come with Pro, once, the first time you pay for it.",
+    "context": "Cell of the plans table, row \"AI credits\": this many credits an account starts with on that plan (on Pro, given once, the first time you pay for it).",
     "params": {
       "count": "How many credits, such as 5."
     },
@@ -5930,8 +5942,8 @@
     "file": "packages/ui/src/screens/account/accountViews.messages.ts"
   },
   "account.plans.rowCredits": {
-    "en": "House picture credits",
-    "context": "Row of the plans table: credits to have Tiledash make pictures of your house, one credit a picture. Pro comes with some, once.",
+    "en": "AI credits",
+    "context": "Row of the plans table: credits for what Tiledash makes with AI (pictures of your house, floor plans, wallpapers). Every account starts with one; Pro comes with more, once. Keep \"AI\" as it is.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/accountViews.messages.ts"
   },
@@ -6944,7 +6956,7 @@
   },
   "account.settings.plan": {
     "en": "Plan",
-    "context": "Name of the settings group with the person’s plan (Free or Pro), what they use of it, paying, and house picture credits. A menu item of the Settings page and its heading. Other texts point to it as \"Settings › Plan\".",
+    "context": "Name of the settings group with the person’s plan (Free or Pro), what they use of it, paying, and AI credits. A menu item of the Settings page and its heading. Other texts point to it as \"Settings › Plan\".",
     "maxLength": 24,
     "file": "packages/ui/src/screens/settings/SettingsScreen.messages.ts"
   },

@@ -760,7 +760,7 @@
   },
   "site.ecosystem.ai": {
     "en": "Or let the assistant you already use build it: Claude, ChatGPT, Copilot or Cursor make your widgets and 3D models and check them in a live preview.",
-    "context": "Sentence on the public home page, followed by a “Pro” badge: an AI assistant can build widgets and 3D models for the person. Claude, ChatGPT, Copilot and Cursor are product names.",
+    "context": "Sentence on the public home page: an AI assistant can build widgets and 3D models for the person. Claude, ChatGPT, Copilot and Cursor are product names.",
     "maxLength": 180,
     "file": "packages/ui/src/site/SiteEcosystem.messages.ts"
   },
@@ -1654,8 +1654,8 @@
     "file": "apps/site/src/site/homePage.messages.ts"
   },
   "site.page.home.aiLead": {
-    "en": "Tiledash supports MCP, the industry standard for connecting AI assistants to apps. Connect the one you already use and it builds widgets, dashboards, themes and 3D furniture against your own devices, with a live preview before anything changes. Part of Pro.",
-    "context": "Sentences under the heading of the home page’s AI section. MCP is a protocol name and stays as it is; Pro is the paid plan and keeps its name.",
+    "en": "Tiledash supports MCP, the industry standard for connecting AI assistants to apps. Connect the one you already use and it builds widgets, dashboards, themes and 3D furniture against your own devices, with a live preview before anything changes.",
+    "context": "Sentences under the heading of the home page’s AI section. MCP is a protocol name and stays as it is.",
     "maxLength": 360,
     "file": "apps/site/src/site/homePage.messages.ts"
   },
@@ -1690,7 +1690,7 @@
     "file": "apps/site/src/site/homePage.messages.ts"
   },
   "site.page.home.description": {
-    "en": "Live dashboards for your Homey, on every wall. Free for good: no trial, no timer, no card. Your AI builds widgets, dashboards, themes and 3D models on Pro.",
+    "en": "Live dashboards for your Homey, on every wall. Free for good: no trial, no timer, no card. Your AI builds widgets, dashboards and 3D models with you.",
     "context": "Meta description of the home page: the text search engines show under the title and link previews quote. Homey is the smart-home hub and Pro the paid plan: both names stay as they are.",
     "maxLength": 230,
     "file": "apps/site/src/site/homePage.messages.ts"
@@ -1798,7 +1798,7 @@
     "file": "apps/site/src/site/homePage.messages.ts"
   },
   "site.page.home.structuredDescription": {
-    "en": "Live dashboards for your Homey, on every wall: a tablet by the door, a screen in the kitchen, an e-ink panel in the hall. Free for good; your AI builds widgets, dashboards, themes and 3D models on Pro.",
+    "en": "Live dashboards for your Homey, on every wall: a tablet by the door, a screen in the kitchen, an e-ink panel in the hall. Free for good; your AI builds widgets, dashboards and 3D models with you.",
     "context": "Description of the product in the data search engines read about the page (not shown on the page itself). Homey is the smart-home hub and Pro the paid plan: both names stay as they are.",
     "maxLength": 290,
     "file": "apps/site/src/site/homePage.messages.ts"
@@ -1846,7 +1846,7 @@
     "file": "apps/site/src/site/notFoundPage.messages.ts"
   },
   "site.page.pricing.description": {
-    "en": "Tiledash is free for a home on one Homey, widgets of your own included. Pro keeps years of history, runs more screens, lets you make your own themes and builds widgets with your AI.",
+    "en": "Tiledash is free for a home on one Homey, widgets of your own and your AI included. Pro keeps years of history, runs more screens and lets you make your own themes.",
     "context": "Meta description of the pricing page: what search engines show under the title. Homey is the smart-home hub and Pro the paid plan: both names stay as they are.",
     "maxLength": 260,
     "file": "apps/site/src/site/pricingPage.messages.ts"
@@ -1858,7 +1858,7 @@
     "file": "apps/site/src/site/pricingPage.messages.ts"
   },
   "site.page.pricing.lead": {
-    "en": "Free has everything you need for a home on one Homey, including widgets of your own to make and share. Pro keeps years of history, runs more screens, lets you make your own themes and builds widgets with your AI.",
+    "en": "Free has everything you need for a home on one Homey, including widgets of your own to make and share, and your AI to build them. Pro keeps years of history, runs more screens and lets you make your own themes.",
     "context": "Sentences under the heading of the pricing page. Free and Pro are the names of the plans and stay as they are; Homey is the smart-home hub.",
     "maxLength": 310,
     "file": "apps/site/src/site/pricingPage.messages.ts"
@@ -2109,6 +2109,12 @@
     "maxLength": 80,
     "file": "packages/ui/src/site/planPoints.messages.ts"
   },
+  "site.planPoints.freeAi": {
+    "en": "Your AI builds widgets, dashboards and 3D models",
+    "context": "Bullet point on the Free plan card: the person’s own AI assistant (connected through MCP) can build widgets, dashboards and 3D models.",
+    "maxLength": 80,
+    "file": "packages/ui/src/site/planPoints.messages.ts"
+  },
   "site.planPoints.freeFloorPlan": {
     "en": "A live floor plan of your house",
     "context": "Bullet point on the Free plan card: a floor plan of the house that shows live states.",
@@ -2186,12 +2192,6 @@
       "years": "The number of years."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/site/planPoints.messages.ts"
-  },
-  "site.planPoints.proAi": {
-    "en": "Your AI builds widgets, dashboards, themes and 3D models",
-    "context": "Bullet point on the Pro plan card: the person’s own AI assistant can build widgets, dashboards, themes and 3D models.",
-    "maxLength": 80,
     "file": "packages/ui/src/site/planPoints.messages.ts"
   },
   "site.planPoints.proFloorPlan": {
