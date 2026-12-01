@@ -481,6 +481,63 @@
     "maxLength": 20,
     "file": "packages/ui/src/screens/account/AiAssistantsSection.messages.ts"
   },
+  "account.aiAssistantsTab.own": {
+    "en": "Your own AI",
+    "context": "Tab for connecting an AI app the person already uses, such as Claude or ChatGPT, so it can build in Tiledash. Short, the opposite of \"Tiledash AI\".",
+    "maxLength": 20,
+    "file": "apps/web/src/account/AiAssistantsTab.messages.ts"
+  },
+  "account.aiAssistantsTab.tabsLabel": {
+    "en": "Which assistant",
+    "context": "Spoken label of the two tabs on the AI assistants settings page: Tiledash’s own AI assistant, or the person’s own AI app.",
+    "maxLength": 30,
+    "file": "apps/web/src/account/AiAssistantsTab.messages.ts"
+  },
+  "account.aiAssistantsTab.tiledash": {
+    "en": "Tiledash AI",
+    "context": "Tab for the AI assistant built into Tiledash: how it is paid and the model it uses. Tiledash AI is its name; keep it.",
+    "maxLength": 20,
+    "file": "apps/web/src/account/AiAssistantsTab.messages.ts"
+  },
+  "account.aiTopUp.back": {
+    "en": "Back",
+    "context": "Link at the top of the top-up page that goes back to the page it was opened from.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.now": {
+    "en": "You have {amount} now.",
+    "context": "Line under the heading: how much is on the AI balance before topping up.",
+    "params": {
+      "amount": "An amount of money, such as \"€4.85\"."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.pay": {
+    "en": "Pay {amount}",
+    "context": "Heading above the payment provider’s buttons, for the amount chosen above, such as \"Pay €10\".",
+    "params": {
+      "amount": "An amount of money, such as \"€10\"."
+    },
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.pictures": {
+    "en": "{count, plural, one {Enough for # picture} other {Enough for # pictures}}",
+    "context": "Under an amount to add: how many pictures made with AI (of a house or a floor plan) it pays for, such as \"Enough for 20 pictures\".",
+    "params": {
+      "count": "How many pictures, such as 20."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.title": {
+    "en": "Top up your AI balance",
+    "context": "Heading of the page where the person adds money to their AI balance. Use the glossary’s words for \"top up\" and \"AI balance\".",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
   "account.alertRules.always": {
     "en": "Always",
     "context": "Choice of when a device’s alert wakes the screens: at any time.",
@@ -1548,44 +1605,44 @@
     "file": "packages/ui/src/screens/account/configImportViews.messages.ts"
   },
   "account.creditActions.added": {
-    "en": "{count, plural, one {# credit added} other {# credits added}}",
-    "context": "Title of a green message after buying a pack of AI credits: this many were added.",
+    "en": "{amount} added to your AI balance",
+    "context": "Title of a green message after topping up the AI balance, such as \"€10.00 added to your AI balance\".",
     "params": {
-      "count": "How many credits the pack held."
+      "amount": "An amount of money, such as \"€10.00\"."
     },
-    "maxLength": 40,
+    "maxLength": 50,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
   "account.creditActions.addedBody": {
-    "en": "You now have {balance, plural, one {# credit} other {# credits}}.",
-    "context": "Text under the green message about added credits: the new balance.",
+    "en": "You now have {balance}.",
+    "context": "Text under that green message: the new AI balance, such as \"You now have €10.15.\"",
     "params": {
-      "balance": "How many credits the person has now, with up to two decimals."
+      "balance": "An amount of money, such as \"€10.15\"."
     },
     "maxLength": 60,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
   "account.creditActions.captureFailed": {
-    "en": "We couldn’t add your credits yet",
-    "context": "Title of a red message when a credit purchase was approved at PayPal but Tiledash could not confirm it just now.",
+    "en": "We couldn’t add your top-up yet",
+    "context": "Title of a red message when a top-up was approved at PayPal but Tiledash could not confirm it just now.",
     "maxLength": 50,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
   "account.creditActions.captureFailedBody": {
-    "en": "If PayPal took the payment, the credits show up here as soon as it confirms it.",
-    "context": "Text under the red message that credits couldn’t be added yet.",
+    "en": "If PayPal took the payment, it shows up in your AI balance as soon as PayPal confirms it.",
+    "context": "Text under the red message that the top-up couldn’t be added yet.",
     "maxLength": 100,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
   "account.creditActions.checkConnection": {
     "en": "Check your connection and try again.",
-    "context": "Text under a failed credit purchase message when the browser got no answer at all.",
+    "context": "Text under a failed top-up message when the browser got no answer at all.",
     "maxLength": 60,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
   "account.creditActions.declined": {
     "en": "The card was declined",
-    "context": "Title of a message when PayPal declined the card or account a credit pack was paid with; PayPal then lets the person try another.",
+    "context": "Title of a message when PayPal declined the card or account a top-up was paid with; PayPal then lets the person try another.",
     "maxLength": 50,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
@@ -1597,31 +1654,43 @@
   },
   "account.creditActions.notPaid": {
     "en": "PayPal didn’t complete the payment",
-    "context": "Title of a red message when the person approved a credit purchase at PayPal but the payment did not go through.",
+    "context": "Title of a red message when the person approved a top-up at PayPal but the payment did not go through.",
     "maxLength": 50,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
   "account.creditActions.notPaidBody": {
-    "en": "No credits were added, and you weren’t charged for them. Try again, or pay another way at PayPal.",
-    "context": "Text under the red message that PayPal didn’t complete a credit payment.",
+    "en": "Nothing was added, and you weren’t charged. Try again, or pay another way at PayPal.",
+    "context": "Text under the red message that PayPal didn’t complete a top-up payment.",
     "maxLength": 110,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
+  "account.creditActions.pending": {
+    "en": "PayPal is still checking your payment",
+    "context": "Title of a message when PayPal took a top-up payment but is still checking it (a bank transfer or a review); the AI balance goes up once it is through.",
+    "maxLength": 50,
+    "file": "apps/web/src/account/creditActions.messages.ts"
+  },
+  "account.creditActions.pendingBody": {
+    "en": "Your AI balance goes up as soon as it’s through. You don’t have to do anything.",
+    "context": "Text under the message that PayPal is still checking a top-up payment.",
+    "maxLength": 100,
+    "file": "apps/web/src/account/creditActions.messages.ts"
+  },
   "account.creditActions.startFailed": {
-    "en": "Couldn’t start your purchase",
-    "context": "Title of a red message when buying a credit pack couldn’t begin; nothing was charged.",
+    "en": "Couldn’t start your top-up",
+    "context": "Title of a red message when topping up the AI balance couldn’t begin; nothing was charged.",
     "maxLength": 50,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
   "account.creditActions.tryLater": {
     "en": "Please try again in a moment.",
-    "context": "Text under a failed credit purchase message for any other reason.",
+    "context": "Text under a failed top-up message for any other reason.",
     "maxLength": 60,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
   "account.creditActions.unavailable": {
-    "en": "Buying credits isn’t available here.",
-    "context": "Text under a red message when this Tiledash install can’t take payments for credits at all.",
+    "en": "Topping up isn’t available here.",
+    "context": "Text under a red message when this Tiledash install can’t take payments for the AI balance at all.",
     "maxLength": 60,
     "file": "apps/web/src/account/creditActions.messages.ts"
   },
@@ -2594,46 +2663,69 @@
   },
   "account.houseCredits.assistant": {
     "en": "Chat with Tiledash AI",
-    "context": "Line in the credit history for credits spent on a message in the chat with Tiledash’s AI assistant. Tiledash AI is the assistant’s name; keep it.",
+    "context": "Line in the balance history for a message in the chat with Tiledash’s AI assistant. Tiledash AI is the assistant’s name; keep it.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
-  "account.houseCredits.balance": {
-    "en": "{count, plural, one {# credit} other {# credits}}",
-    "context": "Spoken label of the big number that shows how many AI credits the person has left, such as \"8 credits\" or \"0.75 credits\".",
+  "account.houseCredits.assistantChat": {
+    "en": "Tiledash AI: {title}",
+    "context": "Line in the balance history for what one chat with Tiledash’s AI assistant cost that day, with the chat’s title, such as \"Tiledash AI: Weather beside the clock\". Tiledash AI is the assistant’s name; keep it.",
     "params": {
-      "count": "How many credits the person has."
+      "title": "The chat’s title, a few words the assistant gave it."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+  },
+  "account.houseCredits.balance": {
+    "en": "{amount} left",
+    "context": "Spoken label of the big amount that shows how much of the AI balance the person has left, such as \"€4.85 left\".",
+    "params": {
+      "amount": "An amount of money, such as \"€4.85\"."
     },
     "maxLength": 24,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.buy": {
-    "en": "Buy credits",
-    "context": "Button that opens the choice of a credit pack to buy, on the AI credits card.",
+    "en": "Top up",
+    "context": "Button that opens the choice of an amount to add to the AI balance.",
     "maxLength": 24,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.buyBody": {
-    "en": "One credit makes a picture of a house’s side or a floor plan; a wallpaper takes two. A try that fails gives its credits back. Credits don’t expire.",
-    "context": "Explains what an AI credit buys, in the area where the person picks a pack. A side is one side of a house (front, back, garden). A wallpaper is a dashboard background, made as a day and a night picture.",
+    "en": "A chat message costs a few cents, a picture {picture} and a wallpaper {wallpaper}. A try that fails costs nothing. Your balance doesn’t expire.",
+    "context": "Explains what the AI balance pays for, in the area where the person picks an amount to add. A picture is one of a house’s side or of a floor plan; a wallpaper is a dashboard background, made as a day and a night picture.",
+    "params": {
+      "picture": "What a picture costs, such as \"€0.50\".",
+      "wallpaper": "What a wallpaper costs, such as \"€1.00\"."
+    },
+    "maxLength": 180,
+    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+  },
+  "account.houseCredits.buyBodyPictures": {
+    "en": "A picture costs {picture} and a wallpaper {wallpaper}. A try that fails costs nothing. Your balance doesn’t expire.",
+    "context": "Explains what the AI balance pays for, in the area where the person picks an amount to add, for an account that doesn’t have the chat assistant yet. A picture is one of a house’s side or of a floor plan; a wallpaper is a dashboard background, made as a day and a night picture.",
+    "params": {
+      "picture": "What a picture costs, such as \"€0.50\".",
+      "wallpaper": "What a wallpaper costs, such as \"€1.00\"."
+    },
     "maxLength": 180,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.buyTitle": {
-    "en": "Buy credits",
-    "context": "Heading of the area where the person picks a credit pack and pays for it.",
+    "en": "Top up",
+    "context": "Heading of the area where the person picks an amount to add to the AI balance and pays.",
     "maxLength": 24,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.givenBack": {
     "en": "Given back by Tiledash",
-    "context": "Line in the credit history when Tiledash’s team gave a credit back for a bad picture, without a reason.",
+    "context": "Line in the balance history when Tiledash’s team gave a picture’s price back for a bad picture, without a reason.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.givenBackWhy": {
     "en": "Given back by Tiledash: {reason}",
-    "context": "Line in the credit history when Tiledash’s team gave a credit back for a bad picture, with the reason they wrote.",
+    "context": "Line in the balance history when Tiledash’s team gave a picture’s price back for a bad picture, with the reason they wrote.",
     "params": {
       "reason": "The reason, written by Tiledash’s team in English, such as \"two front doors\"."
     },
@@ -2642,13 +2734,13 @@
   },
   "account.houseCredits.granted": {
     "en": "Given by Tiledash",
-    "context": "Line in the credit history when Tiledash’s team gave credits as a gift or for support, without a reason.",
+    "context": "Line in the balance history when Tiledash’s team added to the balance as a gift or for support, without a reason.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.grantedWhy": {
     "en": "Given by Tiledash: {reason}",
-    "context": "Line in the credit history when Tiledash’s team gave credits as a gift or for support, with the reason they wrote.",
+    "context": "Line in the balance history when Tiledash’s team added to the balance as a gift or for support, with the reason they wrote.",
     "params": {
       "reason": "The reason, written by Tiledash’s team in English, such as \"for the bug\"."
     },
@@ -2656,110 +2748,92 @@
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.historyLabel": {
-    "en": "Credit history",
-    "context": "Spoken label of the list of changes to the person’s AI credits.",
+    "en": "Balance history",
+    "context": "Spoken label of the list of changes to the person’s AI balance.",
     "maxLength": 24,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.intro": {
-    "en": "For pictures made with AI: houses, floor plans, wallpapers.",
-    "context": "Line under the title of the AI credits card: what the credits pay for. Wallpapers are dashboard backgrounds.",
+    "en": "For Tiledash AI and pictures made with AI.",
+    "context": "Line under the title of the AI balance card: what the balance pays for. Tiledash AI is the chat assistant’s name; keep it.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+  },
+  "account.houseCredits.introPictures": {
+    "en": "For pictures made with AI.",
+    "context": "Line under the title of the AI balance card: what the balance pays for, for an account that doesn’t have the chat assistant yet (it is rolling out).",
     "maxLength": 60,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.noHistory": {
-    "en": "No credits bought yet. They appear here when you do.",
-    "context": "Shown in place of the history on the AI credits card when nothing has changed the balance yet.",
+    "en": "Nothing here yet. Top-ups and what you spend show up here.",
+    "context": "Shown in place of the history on the AI balance card when nothing has changed the balance yet.",
     "maxLength": 70,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.notNow": {
     "en": "Not now",
-    "context": "Button that closes the choice of a credit pack to buy without buying.",
+    "context": "Button that closes the choice of an amount to add without paying.",
     "maxLength": 16,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.outTitle": {
-    "en": "You’re out of credits",
-    "context": "Heading of the area where the person buys a credit pack, shown when they have no credits left.",
+    "en": "Your AI balance is empty",
+    "context": "Heading of the area where the person tops up their AI balance, shown when nothing is left of it.",
     "maxLength": 30,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
-  "account.houseCredits.pack10": {
-    "en": "A house, front and back, with a few tries",
-    "context": "Hint under the small credit pack (10 credits) saying what it is good for. A try is one generated picture.",
-    "maxLength": 50,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
-  },
-  "account.houseCredits.pack25": {
-    "en": "A few houses, or every style",
-    "context": "Hint under the larger credit pack (25 credits) saying what it is good for. A style is a look the generated picture can have.",
-    "maxLength": 50,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
-  },
-  "account.houseCredits.packCredits": {
-    "en": "{count, plural, one {# credit} other {# credits}}",
-    "context": "How many credits a pack holds, on the pack’s button, such as \"10 credits\".",
-    "params": {
-      "count": "How many credits the pack holds."
-    },
-    "maxLength": 24,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
-  },
   "account.houseCredits.packsLabel": {
-    "en": "Pack",
-    "context": "Spoken label of the choice between credit packs (a radio group); a pack is a set of credits sold together.",
+    "en": "Amount",
+    "context": "Spoken label of the choice between the amounts that can be added (a radio group).",
     "maxLength": 16,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.purchase": {
-    "en": "Bought {count, plural, one {# credit} other {# credits}} · PayPal",
-    "context": "Line in the credit history for a purchase of a pack, paid with PayPal, such as \"Bought 10 credits · PayPal\".",
-    "params": {
-      "count": "How many credits were bought."
-    },
+    "en": "Topped up · PayPal",
+    "context": "Line in the balance history for money added to the AI balance, paid with PayPal. The amount shows next to it.",
     "maxLength": 50,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.refund": {
     "en": "Taken back with a refund",
-    "context": "Line in the credit history when a payment was refunded and the unspent credits of that pack were taken back.",
+    "context": "Line in the balance history when a payment was refunded and what was left of that top-up was taken back.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.returned": {
     "en": "Couldn’t make it: given back",
-    "context": "Line in the credit history when making a picture failed, so the credit was returned automatically.",
+    "context": "Line in the balance history when making a picture failed, so its price was given back automatically.",
     "maxLength": 50,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.spend": {
     "en": "Made a house picture",
-    "context": "Line in the credit history for a credit spent on making a picture of a house.",
+    "context": "Line in the balance history for making a picture of a house.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.spendFloorPlan": {
     "en": "Made a floor plan picture",
-    "context": "Line in the credit history for a credit spent on making a picture of a floor plan level.",
+    "context": "Line in the balance history for making a picture of a floor plan level.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.spendWallpaper": {
     "en": "Made a wallpaper",
-    "context": "Line in the credit history for credits spent on making a wallpaper (a day and a night picture) with AI.",
+    "context": "Line in the balance history for making a wallpaper (a day and a night picture) with AI.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.title": {
-    "en": "AI credits",
-    "context": "Title of the card on the account’s Plan page that shows how many credits the person has for what Tiledash makes with AI (pictures of their houses, floor plans and wallpapers). Keep \"AI\" as it is.",
+    "en": "AI balance",
+    "context": "Title of the card on the account’s AI assistants settings page that shows how much money the person has left for what Tiledash does with AI (its chat assistant, pictures of houses and floor plans, wallpapers). Use the glossary’s word for \"AI balance\".",
     "maxLength": 30,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.today": {
     "en": "Today, {time}",
-    "context": "When a credit change happened, on the day itself, such as \"Today, 14:20\".",
+    "context": "When a change to the balance happened, on the day itself, such as \"Today, 14:20\".",
     "params": {
       "time": "A time of day, such as \"14:20\"."
     },
@@ -2767,32 +2841,32 @@
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.trial": {
-    "en": "Your trial credit",
-    "context": "Line in the credit history: the one free credit every account gets once, to try what Tiledash makes with AI.",
+    "en": "Your start gift",
+    "context": "Line in the balance history: the small amount every account gets once, to try what Tiledash does with AI.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.unavailable": {
-    "en": "Buying credits isn’t available here.",
-    "context": "Shown on the AI credits card instead of the buy button when this Tiledash install can’t take payments.",
+    "en": "Topping up isn’t available here.",
+    "context": "Shown on the AI balance card instead of the top-up button when this Tiledash install can’t take payments.",
     "maxLength": 60,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.vat": {
     "en": "Prices include VAT. You get a receipt by email.",
-    "context": "Small print under the credit packs. The receipt comes from the payment provider.",
+    "context": "Small print under the amounts to add. The receipt comes from the payment provider.",
     "maxLength": 70,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.withPro": {
     "en": "With your Pro",
-    "context": "Line in the credit history: the credits that come with Pro, given once, the first time the person paid for Pro.",
+    "context": "Line in the balance history: the amount that comes with Pro, given once, the first time the person paid for Pro.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.yesterday": {
     "en": "Yesterday, {time}",
-    "context": "When a credit change happened, the day before, such as \"Yesterday, 14:20\".",
+    "context": "When a change to the balance happened, the day before, such as \"Yesterday, 14:20\".",
     "params": {
       "time": "A time of day, such as \"14:20\"."
     },
@@ -5819,10 +5893,10 @@
     "file": "packages/ui/src/screens/account/planDialogs.messages.ts"
   },
   "account.plans.creditsToStart": {
-    "en": "{count} to start",
-    "context": "Cell of the plans table, row \"AI credits\": this many credits an account starts with on that plan (on Pro, given once, the first time you pay for it).",
+    "en": "{amount} to start",
+    "context": "Cell of the plans table, row \"AI balance\": what an account starts with on that plan (on Pro, given once, the first time you pay for it), such as \"€0.15 to start\".",
     "params": {
-      "count": "How many credits, such as 5."
+      "amount": "An amount of money, such as \"€1.65\"."
     },
     "maxLength": 20,
     "file": "packages/ui/src/screens/account/accountViews.messages.ts"
@@ -5942,8 +6016,8 @@
     "file": "packages/ui/src/screens/account/accountViews.messages.ts"
   },
   "account.plans.rowCredits": {
-    "en": "AI credits",
-    "context": "Row of the plans table: credits for what Tiledash makes with AI (pictures of your house, floor plans, wallpapers). Every account starts with one; Pro comes with more, once. Keep \"AI\" as it is.",
+    "en": "AI balance",
+    "context": "Row of the plans table: money for what Tiledash does with AI (its chat assistant, pictures of your house and floor plans, wallpapers). Every account starts with a little; Pro comes with more, once. Use the glossary’s word for \"AI balance\".",
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/accountViews.messages.ts"
   },
@@ -6758,7 +6832,7 @@
   },
   "account.settings.assistants": {
     "en": "AI assistants",
-    "context": "Name of the settings group where AI assistants (such as Claude) are connected to build widgets, and disconnected. A menu item of the Settings page and its heading. Other texts point to it as \"Settings › AI assistants\".",
+    "context": "Name of the settings group, under the account, for Tiledash’s own AI assistant (how it is paid, the AI balance) and for connecting the person’s own AI app such as Claude. A menu item of the Settings page and its heading. Other texts point to it as \"Settings › AI assistants\".",
     "maxLength": 30,
     "file": "packages/ui/src/screens/settings/SettingsScreen.messages.ts"
   },
@@ -6923,7 +6997,7 @@
   },
   "account.settings.partSharing": {
     "en": "Sharing",
-    "context": "Small heading in the Settings menu above the groups about what is shared: links and paired screens, and connected AI assistants.",
+    "context": "Small heading in the Settings menu above the groups about what is shared: people, links and paired screens.",
     "maxLength": 24,
     "file": "packages/ui/src/screens/settings/SettingsScreen.messages.ts"
   },
@@ -6956,7 +7030,7 @@
   },
   "account.settings.plan": {
     "en": "Plan",
-    "context": "Name of the settings group with the person’s plan (Free or Pro), what they use of it, paying, and AI credits. A menu item of the Settings page and its heading. Other texts point to it as \"Settings › Plan\".",
+    "context": "Name of the settings group with the person’s plan (Free or Pro), what they use of it and paying for Pro. A menu item of the Settings page and its heading. Other texts point to it as \"Settings › Plan\".",
     "maxLength": 24,
     "file": "packages/ui/src/screens/settings/SettingsScreen.messages.ts"
   },
@@ -7001,6 +7075,15 @@
     "context": "Name of the settings group with the version of Tiledash and what changed in each release, and the data sources. A menu item of the Settings page and its heading. Other texts point to it as \"Settings › What’s new\".",
     "maxLength": 24,
     "file": "packages/ui/src/screens/settings/SettingsScreen.messages.ts"
+  },
+  "account.settingsPage.assistantsBalance": {
+    "en": "{amount} left",
+    "context": "Small line under \"AI assistants\" in the Settings menu: how much of the AI balance (money for Tiledash’s AI assistant) the person has left, such as \"€4.85 left\". The connected AI apps’ names may follow it.",
+    "params": {
+      "amount": "An amount of money, such as \"€4.85\"."
+    },
+    "maxLength": 24,
+    "file": "apps/web/src/settings/SettingsPage.messages.ts"
   },
   "account.settingsPage.calendarCount": {
     "en": "{count, plural, =0 {None yet} one {# calendar} other {# calendars}}",
@@ -7976,6 +8059,241 @@
     "context": "The length chosen, inside a past access line like \"allowed for 1 day\".",
     "maxLength": 12,
     "file": "packages/ui/src/screens/supportAccess/SupportAccessSection.messages.ts"
+  },
+  "account.tiledashAi.add": {
+    "en": "Add key",
+    "context": "Button that opens the field to paste an API key.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.balanceLeft": {
+    "en": "{amount} left",
+    "context": "How much of the AI balance the person has left, such as \"€4.85 left\".",
+    "params": {
+      "amount": "An amount of money, such as \"€4.85\"."
+    },
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.cancel": {
+    "en": "Cancel",
+    "context": "Button that closes the field without saving.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.check": {
+    "en": "Check and save",
+    "context": "Button that tests the pasted key with a small request to the provider and keeps it when it works.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.checking": {
+    "en": "Checking with {provider}…",
+    "context": "Shown while the pasted key is being tested.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.confirmAction": {
+    "en": "Add your {provider} key",
+    "context": "Names the action in the “Confirm it’s you” dialog that asks the person to sign in again before a key is saved.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.defaultModel": {
+    "en": "New chats start on",
+    "context": "Label of the choice of AI model a new chat uses; each chat can change it.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.keyBroken": {
+    "en": "Ends in {last} · stopped working",
+    "context": "State of a key the provider refused the last time it was used.",
+    "params": {
+      "last": "The key’s last four characters."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.keyLabel": {
+    "en": "Your {provider} API key",
+    "context": "Label of the field to paste the key in.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.keyMissing": {
+    "en": "Not added",
+    "context": "Under the choice to pay with an own key (Anthropic key, OpenAI key) while no key is added.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.keyOk": {
+    "en": "Ends in {last} · checked {date}",
+    "context": "State of a key that works: its last four characters and when it was checked, such as \"Ends in a1B2 · checked 3 Nov\".",
+    "params": {
+      "date": "The day it was last checked.",
+      "last": "The key’s last four characters."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.keySafe": {
+    "en": "Keys are kept encrypted, used only for your chats and never shown again, to you or to us. Adding or replacing one asks you to sign in again.",
+    "context": "Small print under the list of keys.",
+    "maxLength": 170,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.keyWhere": {
+    "en": "Make one in your {provider} account under API keys.",
+    "context": "Hint under that field: where to get a key.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.lead": {
+    "en": "The chat beside every page that builds and changes your dashboards with you. Pay from your AI balance, or with your own key at Anthropic or OpenAI.",
+    "context": "Line under the title of that card.",
+    "maxLength": 170,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.needsKey": {
+    "en": "Add your {provider} key to pay with it.",
+    "context": "Line under the choice when the person picked paying with their own key but hasn’t added one yet. The field for the key opens with it.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.payAnthropic": {
+    "en": "Anthropic key",
+    "context": "Choice: the chat runs on the person’s own Anthropic API key.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.payCredits": {
+    "en": "AI balance",
+    "context": "Choice: the chat is paid from the AI balance, money topped up at Tiledash.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.payCreditsNote": {
+    "en": "Each message costs a few cents from your AI balance. The chat shows what each answer cost.",
+    "context": "Line under the choice when the AI balance pays.",
+    "maxLength": 140,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.payKeyNote": {
+    "en": "Messages go to your own {provider} account and cost you there; nothing comes off your AI balance. A two-line summary after each message costs a fraction of a cent too.",
+    "context": "Line under the choice when the person’s own API key pays.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.payOpenai": {
+    "en": "OpenAI key",
+    "context": "Choice: the chat runs on the person’s own OpenAI API key.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.payWith": {
+    "en": "Pay with",
+    "context": "Label of the choice of what pays for the chat.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.refused": {
+    "en": "{provider} didn’t accept this key. Check that it was copied whole.",
+    "context": "Shown when the provider refused the pasted key.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.remove": {
+    "en": "Remove",
+    "context": "Button that deletes the person’s API key from Tiledash.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.removed": {
+    "en": "Your {provider} key is removed",
+    "context": "Toast after removing a key.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.replace": {
+    "en": "Replace",
+    "context": "Button that opens the field to paste a new API key instead of the one there.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.saveFailed": {
+    "en": "That didn’t save. Try again.",
+    "context": "Toast when saving the payer, the model or removing a key failed.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.saved": {
+    "en": "Your {provider} key works and is saved",
+    "context": "Toast after a pasted key was checked with the provider and kept.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.subscription": {
+    "en": "Already pay for Claude or ChatGPT? It can build the same things from your own app, at no cost here.",
+    "context": "Line at the bottom of the card for people who already pay for an AI app such as Claude or ChatGPT. A link follows it that opens the tab for connecting that app.",
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.subscriptionLink": {
+    "en": "Connect it under {tab}",
+    "context": "Link after the line about already paying for Claude or ChatGPT: opens the tab of the same page where the person connects their own AI app.",
+    "params": {
+      "tab": "The tab’s name, such as \"Your own AI\"."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.title": {
+    "en": "Tiledash AI",
+    "context": "Title of the card about the AI chat built into Tiledash. Keep it as it is.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.topUp": {
+    "en": "Top up",
+    "context": "Button beside the AI balance that opens the page where the person adds money to it. Use the glossary’s word for \"top up\".",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
+  },
+  "account.tiledashAi.unchecked": {
+    "en": "Couldn’t reach {provider} to check the key. Try again in a minute.",
+    "context": "Toast when the provider could not be asked whether the pasted key works (it was down or slow); nothing was saved.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/account/TiledashAiSection.messages.ts"
   },
   "account.whatsNew.dataSources": {
     "en": "Data sources",

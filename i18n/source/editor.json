@@ -4907,17 +4907,17 @@
     "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
   },
   "editor.housePrompt.balance": {
-    "en": "{count, plural, one {You have # credit} other {You have # credits}}",
-    "context": "How many credits the person has, beside the generate button.",
+    "en": "You have {balance}",
+    "context": "The person’s AI balance, beside the generate button, such as \"You have €4.85\".",
     "params": {
-      "count": "How many credits."
+      "balance": "An amount of money, such as \"€4.85\"."
     },
     "maxLength": 30,
     "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
   },
   "editor.housePrompt.buy": {
-    "en": "Buy credits",
-    "context": "Button shown instead of generating when no credits are left; opens where to buy them.",
+    "en": "Top up",
+    "context": "Button shown instead of generating when the AI balance is too low; opens where to add money to it.",
     "maxLength": 24,
     "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
   },
@@ -4997,8 +4997,11 @@
     "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
   },
   "editor.housePrompt.generate": {
-    "en": "Generate · 1 credit",
-    "context": "Button that generates the picture in Tiledash, spending one credit.",
+    "en": "Generate · {cost}",
+    "context": "Button that generates the picture in Tiledash, with what it costs from the AI balance, such as \"Generate · €0.50\".",
+    "params": {
+      "cost": "What a picture costs, such as \"€0.50\"."
+    },
     "maxLength": 30,
     "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
   },
@@ -5046,12 +5049,12 @@
   },
   "editor.housePrompt.makeHere": {
     "en": "Let Tiledash make it",
-    "context": "Heading of having the picture generated in Tiledash, for a credit, on the last step.",
+    "context": "Heading of having the picture generated in Tiledash, for a fixed price from the AI balance, on the last step.",
     "maxLength": 40,
     "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
   },
   "editor.housePrompt.makeHereHint": {
-    "en": "{photo, select, yes {With this prompt and your photos. Its spots come placed for you, and a failed try gives your credit back.} other {With this prompt. Its spots come placed for you, and a failed try gives your credit back.}}",
+    "en": "{photo, select, yes {With this prompt and your photos. Its spots come placed for you, and a failed try costs nothing.} other {With this prompt. Its spots come placed for you, and a failed try costs nothing.}}",
     "context": "Line under that heading.",
     "params": {
       "photo": "yes when photos go with it, else no."
@@ -12989,7 +12992,7 @@
   },
   "editor.wallpaper.make": {
     "en": "Make one with AI…",
-    "context": "Button by the wallpaper pictures that opens a dialog to have AI paint a wallpaper (a day and a night picture), for credits.",
+    "context": "Button by the wallpaper pictures that opens a dialog to have AI paint a wallpaper (a day and a night picture), paid from the AI balance.",
     "maxLength": 28,
     "file": "packages/ui/src/dashboard/HdWallpaperSettings.messages.ts"
   },
@@ -13273,32 +13276,32 @@
     "file": "packages/ui/src/dashboard/HdWallpaperMake.messages.ts"
   },
   "editor.wallpaperMake.again": {
-    "en": "{count, plural, one {Try again · # credit} other {Try again · # credits}}",
-    "context": "Button that paints another wallpaper from the same description, with what it costs.",
+    "en": "Try again · {cost}",
+    "context": "Button that paints another wallpaper from the same description, with what it costs, such as \"Try again · €1.00\".",
     "params": {
-      "count": "How many credits it costs."
+      "cost": "An amount of money, such as \"€1.00\"."
     },
     "maxLength": 30,
     "file": "packages/ui/src/dashboard/HdWallpaperMake.messages.ts"
   },
   "editor.wallpaperMake.balance": {
-    "en": "{count, plural, one {You have # credit} other {You have # credits}}",
-    "context": "The user’s balance of credits, next to the button that spends them.",
+    "en": "You have {balance}",
+    "context": "The user’s AI balance, next to the button that spends from it, such as \"You have €4.85\".",
     "params": {
-      "count": "How many credits the user has."
+      "balance": "An amount of money, such as \"€4.85\"."
     },
     "maxLength": 30,
     "file": "packages/ui/src/dashboard/HdWallpaperMake.messages.ts"
   },
   "editor.wallpaperMake.buy": {
-    "en": "Buy credits",
-    "context": "Button that opens the page to buy credits.",
+    "en": "Top up",
+    "context": "Button that opens the page where the user adds money to the AI balance.",
     "maxLength": 20,
     "file": "packages/ui/src/dashboard/HdWallpaperMake.messages.ts"
   },
   "editor.wallpaperMake.failed": {
-    "en": "{why, select, refused {The image model refused this one. Your credits are back.} busy {A wallpaper is already being made. Try again when it’s done.} other {This one didn’t work out. Your credits are back.}}",
-    "context": "Shown when the wallpaper could not be made: refused by the image model, another one still being made, or another error; in the first and last case the credits were given back.",
+    "en": "{why, select, refused {The image model refused this one. You got its price back.} busy {A wallpaper is already being made. Try again when it’s done.} other {This one didn’t work out. You got its price back.}}",
+    "context": "Shown when the wallpaper could not be made: refused by the image model, another one still being made, or another error; in the first and last case its price went back to the AI balance.",
     "params": {
       "why": "refused, busy or other."
     },
@@ -13366,10 +13369,10 @@
     "file": "packages/ui/src/dashboard/HdWallpaperMake.messages.ts"
   },
   "editor.wallpaperMake.makeIt": {
-    "en": "{count, plural, one {Make it · # credit} other {Make it · # credits}}",
-    "context": "Button that starts painting the wallpaper, with what it costs.",
+    "en": "Make it · {cost}",
+    "context": "Button that starts painting the wallpaper, with what it costs, such as \"Make it · €1.00\".",
     "params": {
-      "count": "How many credits it costs."
+      "cost": "An amount of money, such as \"€1.00\"."
     },
     "maxLength": 30,
     "file": "packages/ui/src/dashboard/HdWallpaperMake.messages.ts"
@@ -13387,11 +13390,11 @@
     "file": "packages/ui/src/dashboard/HdWallpaperMake.messages.ts"
   },
   "editor.wallpaperMake.noCredits": {
-    "en": "It takes {cost} credits, and you have {count}.",
-    "context": "Shown when the user has too few credits to make a wallpaper.",
+    "en": "It costs {cost}, and your AI balance is {balance}.",
+    "context": "Shown when the user’s AI balance is too low to make a wallpaper.",
     "params": {
-      "cost": "How many credits it takes.",
-      "count": "How many credits the user has."
+      "balance": "The AI balance, such as \"€0.40\".",
+      "cost": "What a wallpaper costs, such as \"€1.00\"."
     },
     "maxLength": 80,
     "file": "packages/ui/src/dashboard/HdWallpaperMake.messages.ts"

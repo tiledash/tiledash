@@ -431,6 +431,54 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.aiAssistantsTab.own": {
+    "text": "Votre propre IA",
+    "source": "f8dad9a98a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiAssistantsTab.tabsLabel": {
+    "text": "Quel assistant",
+    "source": "3f550ebfff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiAssistantsTab.tiledash": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.back": {
+    "text": "Retour",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.now": {
+    "text": "Vous avez {amount} maintenant.",
+    "source": "f9c40f80b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.pay": {
+    "text": "Payer {amount}",
+    "source": "1ab5a76b5b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.pictures": {
+    "text": "{count, plural, one {De quoi faire # image} other {De quoi faire # images}}",
+    "source": "40cb0767c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.title": {
+    "text": "Rechargez votre solde IA",
+    "source": "ab0d4ec226",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.alertRules.always": {
     "text": "Toujours",
     "source": "de9f057a47",
@@ -1362,26 +1410,26 @@
     "reviewed": false
   },
   "account.creditActions.added": {
-    "text": "{count, plural, one {# crédit ajouté} many {# crédits ajoutés} other {# crédits ajoutés}}",
-    "source": "da0ab87927",
+    "text": "{amount} ajoutés à votre solde IA",
+    "source": "95df63a9e9",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.addedBody": {
-    "text": "Vous avez maintenant {balance, plural, one {# crédit} many {# crédits} other {# crédits}}.",
-    "source": "80d748cd44",
+    "text": "Vous avez maintenant {balance}.",
+    "source": "2d55a5736f",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.captureFailed": {
-    "text": "Vos crédits n’ont pas encore pu être ajoutés",
-    "source": "d54425dbcc",
+    "text": "Votre recharge n’a pas encore pu être ajoutée",
+    "source": "0eb6feeef2",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.captureFailedBody": {
-    "text": "Si PayPal a pris le paiement, les crédits apparaîtront ici dès qu’il le confirmera.",
-    "source": "9a24a328fc",
+    "text": "Si PayPal a pris le paiement, il apparaîtra dans votre solde IA dès que PayPal le confirmera.",
+    "source": "e2889f69d9",
     "by": "ai",
     "reviewed": false
   },
@@ -1410,14 +1458,26 @@
     "reviewed": false
   },
   "account.creditActions.notPaidBody": {
-    "text": "Aucun crédit n’a été ajouté, et rien ne vous a été facturé. Réessayez, ou payez autrement dans PayPal.",
-    "source": "7a2c91de3f",
+    "text": "Rien n’a été ajouté ni débité. Réessayez, ou payez autrement dans PayPal.",
+    "source": "12530c4a46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.creditActions.pending": {
+    "text": "PayPal vérifie encore votre paiement",
+    "source": "9b2db9d61d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.creditActions.pendingBody": {
+    "text": "Votre solde IA augmente dès qu’il est validé. Vous n’avez rien à faire.",
+    "source": "931952dedc",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.startFailed": {
-    "text": "Impossible de démarrer votre achat",
-    "source": "c69deddbef",
+    "text": "Impossible de lancer votre recharge",
+    "source": "aa9c9abc71",
     "by": "ai",
     "reviewed": false
   },
@@ -1428,8 +1488,8 @@
     "reviewed": false
   },
   "account.creditActions.unavailable": {
-    "text": "L’achat de crédits n’est pas disponible ici.",
-    "source": "9fc687d123",
+    "text": "La recharge n’est pas disponible ici.",
+    "source": "865d83533c",
     "by": "ai",
     "reviewed": false
   },
@@ -2327,27 +2387,39 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.assistantChat": {
+    "text": "Tiledash AI : {title}",
+    "source": "52377a86bb",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.balance": {
-    "text": "{count, plural, one {# crédit} many {# crédits} other {# crédits}}",
-    "source": "558299e91d",
+    "text": "Il reste {amount}",
+    "source": "3152898f21",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buy": {
-    "text": "Acheter des crédits",
-    "source": "fd70f8c19e",
+    "text": "Recharger",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buyBody": {
-    "text": "Un crédit crée une image d’un côté de maison ou d’un plan d’étage ; un fond d’écran en coûte deux. Un essai raté vous rend ses crédits. Les crédits n’expirent pas.",
-    "source": "c8d7b89953",
+    "text": "Un message de chat coûte quelques centimes, une image {picture} et un fond d’écran {wallpaper}. Un essai raté ne coûte rien. Votre solde n’expire pas.",
+    "source": "db2fc8fc57",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.buyBodyPictures": {
+    "text": "Une image coûte {picture} et un fond d’écran {wallpaper}. Un essai raté ne coûte rien. Votre solde n’expire pas.",
+    "source": "8af156c58e",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buyTitle": {
-    "text": "Acheter des crédits",
-    "source": "fd70f8c19e",
+    "text": "Recharger votre solde",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -2376,20 +2448,26 @@
     "reviewed": false
   },
   "account.houseCredits.historyLabel": {
-    "text": "Historique des crédits",
-    "source": "a38ff6ae4a",
+    "text": "Historique du solde",
+    "source": "b7e0abe9dd",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.intro": {
-    "text": "Pour les images IA : maisons, plans d’étage, fonds d’écran.",
-    "source": "7a1cc202e3",
+    "text": "Pour Tiledash AI et les images créées par IA.",
+    "source": "0f9de08035",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.introPictures": {
+    "text": "Pour les images créées par IA.",
+    "source": "c6fcfeeafe",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.noHistory": {
-    "text": "Aucun crédit acheté pour l’instant. Ils apparaîtront ici.",
-    "source": "31d92d6bff",
+    "text": "Rien pour l’instant. Vos recharges et dépenses apparaîtront ici.",
+    "source": "1f62e2aff6",
     "by": "ai",
     "reviewed": false
   },
@@ -2400,38 +2478,20 @@
     "reviewed": false
   },
   "account.houseCredits.outTitle": {
-    "text": "Vous n’avez plus de crédits",
-    "source": "e4abf11f7d",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.pack10": {
-    "text": "Une maison, avant et arrière, avec quelques essais",
-    "source": "d11453eb55",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.pack25": {
-    "text": "Quelques maisons, ou tous les styles",
-    "source": "5117f189da",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.packCredits": {
-    "text": "{count, plural, one {# crédit} many {# crédits} other {# crédits}}",
-    "source": "558299e91d",
+    "text": "Votre solde IA est vide",
+    "source": "f722d2ffd9",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.packsLabel": {
-    "text": "Pack",
-    "source": "80dc21673e",
+    "text": "Montant",
+    "source": "49e96d7cdf",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.purchase": {
-    "text": "Achat de {count, plural, one {# crédit} many {# crédits} other {# crédits}} · PayPal",
-    "source": "08da9e8989",
+    "text": "Recharge · PayPal",
+    "source": "b70830fb48",
     "by": "ai",
     "reviewed": false
   },
@@ -2442,7 +2502,7 @@
     "reviewed": false
   },
   "account.houseCredits.returned": {
-    "text": "Création impossible : crédit rendu",
+    "text": "Création impossible : montant rendu",
     "source": "a00edc6076",
     "by": "ai",
     "reviewed": false
@@ -2466,8 +2526,8 @@
     "reviewed": false
   },
   "account.houseCredits.title": {
-    "text": "Crédits AI",
-    "source": "75813321db",
+    "text": "Solde IA",
+    "source": "5e7a5772db",
     "by": "ai",
     "reviewed": false
   },
@@ -2478,14 +2538,14 @@
     "reviewed": false
   },
   "account.houseCredits.trial": {
-    "text": "Votre crédit d’essai",
-    "source": "944d8f32ae",
+    "text": "Votre cadeau de bienvenue",
+    "source": "b24b6a9a47",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.unavailable": {
-    "text": "L’achat de crédits n’est pas disponible ici.",
-    "source": "9fc687d123",
+    "text": "La recharge n’est pas disponible ici.",
+    "source": "865d83533c",
     "by": "ai",
     "reviewed": false
   },
@@ -5100,8 +5160,8 @@
     "reviewed": false
   },
   "account.plans.creditsToStart": {
-    "text": "{count} au départ",
-    "source": "d19656560f",
+    "text": "{amount} au départ",
+    "source": "08b264ef6f",
     "by": "ai",
     "reviewed": false
   },
@@ -5202,8 +5262,8 @@
     "reviewed": false
   },
   "account.plans.rowCredits": {
-    "text": "Crédits AI",
-    "source": "75813321db",
+    "text": "Solde IA",
+    "source": "5e7a5772db",
     "by": "ai",
     "reviewed": false
   },
@@ -6167,6 +6227,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.settingsPage.assistantsBalance": {
+    "text": "Il reste {amount}",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.settingsPage.calendarCount": {
     "text": "{count, plural, =0 {Aucun pour l’instant} one {# calendrier} other {# calendriers}}",
     "source": "36f6e12bc8",
@@ -6986,6 +7052,198 @@
   "account.supportAccess.week": {
     "text": "7 jours",
     "source": "7f920bb639",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.add": {
+    "text": "Ajouter une clé",
+    "source": "12626d65b2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.balanceLeft": {
+    "text": "Il reste {amount}",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.cancel": {
+    "text": "Annuler",
+    "source": "19766ed6cc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.check": {
+    "text": "Vérifier et enregistrer",
+    "source": "f7cb029ffe",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.checking": {
+    "text": "Vérification auprès de {provider}…",
+    "source": "c0def00b8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.confirmAction": {
+    "text": "Ajouter votre clé {provider}",
+    "source": "03faeb1e11",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.defaultModel": {
+    "text": "Modèle des nouveaux chats",
+    "source": "a2ce9e9710",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyBroken": {
+    "text": "Se termine par {last} · ne fonctionne plus",
+    "source": "c765d0b3c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyLabel": {
+    "text": "Votre clé API {provider}",
+    "source": "9a0fd8089f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyMissing": {
+    "text": "Non ajoutée",
+    "source": "2460c620be",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyOk": {
+    "text": "Se termine par {last} · vérifiée le {date}",
+    "source": "e2f7a057bf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keySafe": {
+    "text": "Les clés sont chiffrées, ne servent qu’à vos chats et ne sont plus jamais affichées, ni à vous ni à nous. Pour en ajouter ou en remplacer une, reconnectez-vous.",
+    "source": "dd6b114e6d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyWhere": {
+    "text": "Créez-en une dans votre compte {provider}, sous « API keys ».",
+    "source": "dd95ea55d9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.lead": {
+    "text": "Le chat à côté de chaque page, qui crée et modifie vos tableaux de bord avec vous. Payez avec votre solde IA, ou avec votre propre clé Anthropic ou OpenAI.",
+    "source": "a48af4c510",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.needsKey": {
+    "text": "Ajoutez votre clé {provider} pour payer avec.",
+    "source": "ed431b7377",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payAnthropic": {
+    "text": "Clé Anthropic",
+    "source": "222569d107",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payCredits": {
+    "text": "Solde IA",
+    "source": "5e7a5772db",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payCreditsNote": {
+    "text": "Chaque message coûte quelques centimes de votre solde IA. Le chat affiche le coût de chaque réponse.",
+    "source": "c9591c070d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payKeyNote": {
+    "text": "Les messages passent par votre propre compte {provider} et y sont facturés ; rien n’est déduit de votre solde IA. Un résumé de deux lignes après chaque message coûte aussi une fraction de centime.",
+    "source": "2e69e068e0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payOpenai": {
+    "text": "Clé OpenAI",
+    "source": "e5f618390a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payWith": {
+    "text": "Payer avec",
+    "source": "fbccc2394f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.refused": {
+    "text": "{provider} n’a pas accepté cette clé. Vérifiez qu’elle a été copiée en entier.",
+    "source": "74c2c25c57",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.remove": {
+    "text": "Supprimer",
+    "source": "c3812fc4ac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.removed": {
+    "text": "Votre clé {provider} est supprimée",
+    "source": "a081a81066",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.replace": {
+    "text": "Remplacer",
+    "source": "95e154398a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.saveFailed": {
+    "text": "L’enregistrement a échoué. Réessayez.",
+    "source": "f80e8d3eb4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.saved": {
+    "text": "Votre clé {provider} fonctionne et est enregistrée",
+    "source": "2e5f277df5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.subscription": {
+    "text": "Vous avez déjà un abonnement Claude ou ChatGPT ? Il crée les mêmes choses depuis votre propre app, sans frais ici.",
+    "source": "ff852ce140",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.subscriptionLink": {
+    "text": "Connectez-le dans {tab}",
+    "source": "49e775567a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.title": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.topUp": {
+    "text": "Recharger",
+    "source": "79f52e0ce6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.unchecked": {
+    "text": "Impossible de joindre {provider} pour vérifier la clé. Réessayez dans une minute.",
+    "source": "9b140bd325",
     "by": "ai",
     "reviewed": false
   },

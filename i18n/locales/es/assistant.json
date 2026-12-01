@@ -1,0 +1,626 @@
+{
+  "assistant.host.changeAdded": {
+    "text": "{count, plural, one {Añadió un mosaico} other {Añadió # mosaicos}}",
+    "source": "b874dd16e4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeChanged": {
+    "text": "{count, plural, one {Cambió un mosaico} other {Cambió # mosaicos}}",
+    "source": "482b13f866",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeDashboard": {
+    "text": "Cambiando el dashboard",
+    "source": "e65b685a1c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeOptions": {
+    "text": "Cambió su nombre u opciones",
+    "source": "7342b748a1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeOther": {
+    "text": "Haciendo un cambio",
+    "source": "0c6664f3c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeRemoved": {
+    "text": "{count, plural, one {Quitó un mosaico} other {Quitó # mosaicos}}",
+    "source": "6121cf9203",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changedSince": {
+    "text": "El dashboard cambió después, así que no se deshizo. Su Historial aún tiene la versión anterior.",
+    "source": "074e1ca42b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmDelete": {
+    "text": "Eliminar definitivamente uno de tus {kind, select, widget {widgets} partial {fragmentos} theme {temas} model {modelos 3D} device {dispositivos de prueba} other {elementos}}",
+    "source": "0fdcde862c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmDeleteDashboard": {
+    "text": "Eliminar este dashboard. Se queda 7 días en Eliminados recientemente.",
+    "source": "7fdd5a85ff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmInstall": {
+    "text": "Instalar un elemento de la Comunidad",
+    "source": "f37cbb185d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmPublish": {
+    "text": "Publicar tu modelo 3D en la Comunidad",
+    "source": "5a9d55ed3f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmSidebar": {
+    "text": "Reorganizar tu barra lateral",
+    "source": "69f3da4513",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.deleteFailed": {
+    "text": "No se pudo eliminar ese chat. Inténtalo de nuevo.",
+    "source": "217513a020",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.deletedDashboard": {
+    "text": "Dashboard eliminado",
+    "source": "4ce8e26e5f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.failed": {
+    "text": "Algo salió mal. Inténtalo de nuevo o empieza un chat nuevo.",
+    "source": "051a4d42ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.failedBusy": {
+    "text": "El modelo está muy ocupado ahora mismo. Inténtalo de nuevo en un minuto.",
+    "source": "f26fa27e38",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.failedKey": {
+    "text": "Se rechazó la clave de API. Revísala en Ajustes › Asistentes de IA.",
+    "source": "84e45d638b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.newDashboard": {
+    "text": "Un dashboard nuevo",
+    "source": "8f3d00dafd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.noKey": {
+    "text": "Este chat usa tu propia clave y aún no tienes una. Añádela en Ajustes › Asistentes de IA.",
+    "source": "aa7d97deb6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.openPage": {
+    "text": "Abriendo la página",
+    "source": "1b90098064",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.paused": {
+    "text": "Tiledash AI está en pausa ahora mismo.",
+    "source": "c23ffe57ff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readCommunity": {
+    "text": "Buscando en la Comunidad",
+    "source": "75494ba8c5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readDashboard": {
+    "text": "Mirando el dashboard",
+    "source": "488d4a4649",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readDevices": {
+    "text": "Mirando tus dispositivos",
+    "source": "445a4083bb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readFloorPlan": {
+    "text": "Mirando tu plano",
+    "source": "1d6cdd7b72",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readGuide": {
+    "text": "Leyendo cómo funciona",
+    "source": "251397bc04",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readOther": {
+    "text": "Buscando algo",
+    "source": "6d6f653d0e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readThemes": {
+    "text": "Mirando tus temas",
+    "source": "7667401762",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readWidgets": {
+    "text": "Mirando tus widgets",
+    "source": "c173c04992",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.running": {
+    "text": "Este chat está respondiendo en otra ventana.",
+    "source": "d9444be85e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.tooMany": {
+    "text": "Son muchos mensajes. Inténtalo de nuevo dentro de un rato.",
+    "source": "9f71d25f68",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.undone": {
+    "text": "{name} vuelve a estar como antes",
+    "source": "a12d8309a0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.untitled": {
+    "text": "Un chat nuevo",
+    "source": "f08af531e5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.allow": {
+    "text": "Permitir",
+    "source": "e213c161d5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.allowed": {
+    "text": "Permitido",
+    "source": "1bb201d188",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.applied": {
+    "text": "Aplicado",
+    "source": "0c79a9c222",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.apply": {
+    "text": "Aplicar",
+    "source": "31e392d1c0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.back": {
+    "text": "Volver al chat",
+    "source": "d3a4824104",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.balance": {
+    "text": "Quedan {amount}",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.button": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.changedDashboard": {
+    "text": "Cambios en {name}",
+    "source": "92a4a2316e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.chatCost": {
+    "text": "{amount} por este chat",
+    "source": "642ad7f15f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.close": {
+    "text": "Cerrar el chat",
+    "source": "2725d37100",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.confirmTitle": {
+    "text": "¿Puedo hacerlo?",
+    "source": "ce1fe864d0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.continue": {
+    "text": "Continuar",
+    "source": "31fbef1625",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deleteAsk": {
+    "text": "¿Eliminar este chat?",
+    "source": "848dad9ba0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deleteChat": {
+    "text": "Eliminar chat",
+    "source": "93291d9c41",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deleteNo": {
+    "text": "Conservar",
+    "source": "183f00f483",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deleteYes": {
+    "text": "Eliminar",
+    "source": "e2d0a54968",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.denied": {
+    "text": "No permitido",
+    "source": "f0406a0e7e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deny": {
+    "text": "No lo hagas",
+    "source": "a7e1ae2bb2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.discard": {
+    "text": "Descartar",
+    "source": "eb1a70e392",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.discarded": {
+    "text": "Descartado",
+    "source": "7fb156411a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.draftTitle": {
+    "text": "Borrador: {name}",
+    "source": "0d5e0c28a8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.gone": {
+    "text": "{name} se eliminó después. Aun así, puedes seguir aquí.",
+    "source": "b5cda12a28",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.hintBody": {
+    "text": "Pide a Tiledash AI un mosaico o un dashboard entero. Cambia la página que tienes abierta, y Deshacer lo revierte. Tus primeros mensajes son un regalo.",
+    "source": "72aadcd757",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.hintDismiss": {
+    "text": "Entendido",
+    "source": "5ad3dbd124",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.hintShow": {
+    "text": "Probar",
+    "source": "fe69511137",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.hintTitle": {
+    "text": "Créalo chateando",
+    "source": "f6453ff2a6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.history": {
+    "text": "Chats anteriores",
+    "source": "7fa8ca6f70",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.historyEmpty": {
+    "text": "Aún no hay chats anteriores. Se guardan 90 días.",
+    "source": "9b7c10b85d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.historyKept": {
+    "text": "Los chats se guardan 90 días desde su último mensaje o hasta que los elimines.",
+    "source": "a5222b194c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.model": {
+    "text": "Modelo",
+    "source": "5e2c614c23",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.name": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.newChat": {
+    "text": "Nuevo chat",
+    "source": "db18382a24",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.onPage": {
+    "text": "En {name}",
+    "source": "0245f21fc7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.onYourKey": {
+    "text": "Con tu clave",
+    "source": "879ed60d2c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.outBody": {
+    "text": "Me detuve antes del siguiente paso, así que nada quedó a medias. Recarga y seguiré donde lo dejé.",
+    "source": "c976d8cc7b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.outLabel": {
+    "text": "Saldo insuficiente",
+    "source": "02717ba706",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.outTitle": {
+    "text": "Saldo de IA insuficiente",
+    "source": "0720588bb8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.ownKey": {
+    "text": "Tu clave de {provider}",
+    "source": "5a1b544410",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.packsLabel": {
+    "text": "Importe",
+    "source": "49e96d7cdf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.partlyUndone": {
+    "text": "Deshecho, salvo los mosaicos que cambiaste después",
+    "source": "2d7fba853a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.payCredits": {
+    "text": "Saldo de IA",
+    "source": "5e7a5772db",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.payKey": {
+    "text": "Tu clave de {provider}",
+    "source": "5a1b544410",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.payWith": {
+    "text": "Pagar con",
+    "source": "fbccc2394f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.perMessage": {
+    "text": "≈ {amount} por mensaje",
+    "source": "efe5e67c54",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.placeholder": {
+    "text": "Pide un mosaico, un dashboard, un cambio…",
+    "source": "d08885f5a6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.privacy": {
+    "text": "Tus mensajes van a {provider} para que los responda. Tiledash guarda un resumen de dos líneas sin nombres que pueden leer nuestros administradores; el chat en sí, solo tú.",
+    "source": "38869860ca",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.proLink": {
+    "text": "Ver Pro",
+    "source": "5fb2bb5f23",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.proTitle": {
+    "text": "Para eso necesitas Pro",
+    "source": "d6473a4ec4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.redo": {
+    "text": "Rehacer",
+    "source": "74273989b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.send": {
+    "text": "Enviar",
+    "source": "f6f4688ff2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.settings": {
+    "text": "Ajustes de IA",
+    "source": "377c481d3c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.spent": {
+    "text": "{amount}",
+    "source": "ae74d4a6cb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.stay": {
+    "text": "Quedarme aquí",
+    "source": "ef8d633e03",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.stepRunning": {
+    "text": "Trabajando…",
+    "source": "5474eef8d0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.stop": {
+    "text": "Detener",
+    "source": "cae7d57bc0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.switch": {
+    "text": "Abrir",
+    "source": "39921a740b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.switchBody": {
+    "text": "¿Lo abres para seguir donde lo dejaste?",
+    "source": "c8798f6229",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.switchTitle": {
+    "text": "Este chat era sobre {name}",
+    "source": "b505cc11a6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.turnCost": {
+    "text": "{amount} por esta respuesta",
+    "source": "f748321d9c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.undo": {
+    "text": "Deshacer",
+    "source": "a8283ade31",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.undone": {
+    "text": "Deshecho",
+    "source": "dcccf568df",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.useKey": {
+    "text": "Usar tu propia clave",
+    "source": "d287bf193f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.waitingOnYou": {
+    "text": "Esperándote",
+    "source": "57dccc5db9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.welcomeBody": {
+    "text": "Puedo crear y cambiar tus dashboards, widgets y temas. Cada cambio se puede deshacer, y te pregunto antes de borrar nada.",
+    "source": "6cc1328688",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.welcomeTitle": {
+    "text": "¿Qué creamos?",
+    "source": "f776c08cb6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.dashboardPhone": {
+    "text": "Haz que este dashboard funcione en mi móvil",
+    "source": "fa8f99e35f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.dashboardTidy": {
+    "text": "Ordénalo: agrupa las luces por habitación",
+    "source": "ef16fe1506",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.dashboardTile": {
+    "text": "Añade un mosaico del tiempo arriba",
+    "source": "d9324c1cfb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.newEnergy": {
+    "text": "Créame un dashboard de energía",
+    "source": "9376765f01",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.themeChange": {
+    "text": "Haz este tema más cálido para la noche",
+    "source": "29113b0b47",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.widgetChange": {
+    "text": "Muestra las últimas 24 horas en un gráfico pequeño",
+    "source": "f55d31cc2d",
+    "by": "ai",
+    "reviewed": false
+  }
+}

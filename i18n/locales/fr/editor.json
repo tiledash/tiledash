@@ -4506,14 +4506,14 @@
     "reviewed": false
   },
   "editor.housePrompt.balance": {
-    "text": "{count, plural, one {Vous avez # crédit} many {Vous avez # crédits} other {Vous avez # crédits}}",
-    "source": "3051c63f2f",
+    "text": "Vous avez {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.housePrompt.buy": {
-    "text": "Acheter des crédits",
-    "source": "fd70f8c19e",
+    "text": "Recharger",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -4590,8 +4590,8 @@
     "reviewed": false
   },
   "editor.housePrompt.generate": {
-    "text": "Générer · 1 crédit",
-    "source": "fb5d0a2016",
+    "text": "Générer · {cost}",
+    "source": "e269d61989",
     "by": "ai",
     "reviewed": false
   },
@@ -4644,8 +4644,8 @@
     "reviewed": false
   },
   "editor.housePrompt.makeHereHint": {
-    "text": "{photo, select, yes {Avec ce prompt et vos photos. Ses repères sont placés pour vous, et un essai raté vous rend votre crédit.} other {Avec ce prompt. Ses repères sont placés pour vous, et un essai raté vous rend votre crédit.}}",
-    "source": "33b6e49b12",
+    "text": "{photo, select, yes {Avec ce prompt et vos photos. Ses repères sont placés pour vous, et un essai raté ne coûte rien.} other {Avec ce prompt. Ses repères sont placés pour vous, et un essai raté ne coûte rien.}}",
+    "source": "c998fc8767",
     "by": "ai",
     "reviewed": false
   },
@@ -12144,26 +12144,26 @@
     "reviewed": false
   },
   "editor.wallpaperMake.again": {
-    "text": "{count, plural, one {Réessayer · # crédit} many {Réessayer · # crédits} other {Réessayer · # crédits}}",
-    "source": "4f71d711be",
+    "text": "Réessayer · {cost}",
+    "source": "78928d9455",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.balance": {
-    "text": "{count, plural, one {Vous avez # crédit} many {Vous avez # crédits} other {Vous avez # crédits}}",
-    "source": "3051c63f2f",
+    "text": "Vous avez {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.buy": {
-    "text": "Acheter des crédits",
-    "source": "fd70f8c19e",
+    "text": "Recharger",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.failed": {
-    "text": "{why, select, refused {Le modèle d’image a refusé celui-ci. Vos crédits vous sont rendus.} busy {Un fond d’écran est déjà en cours de création. Réessayez une fois terminé.} other {La création a échoué. Vos crédits vous sont rendus.}}",
-    "source": "4ad8d9d92e",
+    "text": "{why, select, refused {Le modèle d’image a refusé celui-ci. Son prix vous est rendu.} busy {Un fond d’écran est déjà en cours de création. Réessayez une fois terminé.} other {La création a échoué. Son prix vous est rendu.}}",
+    "source": "90505ed096",
     "by": "ai",
     "reviewed": false
   },
@@ -12228,8 +12228,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.makeIt": {
-    "text": "{count, plural, one {Créer · # crédit} many {Créer · # crédits} other {Créer · # crédits}}",
-    "source": "f129ef57ad",
+    "text": "Créer · {cost}",
+    "source": "998d7f0dbd",
     "by": "ai",
     "reviewed": false
   },
@@ -12246,8 +12246,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.noCredits": {
-    "text": "Il faut {cost} crédits, et vous en avez {count}.",
-    "source": "102f864c21",
+    "text": "Il coûte {cost}, et votre solde IA est de {balance}.",
+    "source": "69e9a0e4ae",
     "by": "ai",
     "reviewed": false
   },

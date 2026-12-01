@@ -3071,8 +3071,11 @@
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
   },
   "floorplans.picture.dayAndNight": {
-    "en": "Day and night · 2 credits",
-    "context": "Option: a night picture and a daytime one of the same view, costing two credits.",
+    "en": "Day and night · {cost}",
+    "context": "Option: a night picture and a daytime one of the same view, with what both cost, such as \"Day and night · €1.00\".",
+    "params": {
+      "cost": "An amount of money, such as \"€1.00\"."
+    },
     "maxLength": 30,
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
   },
@@ -3083,8 +3086,11 @@
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
   },
   "floorplans.picture.dayOnly": {
-    "en": "Day · 1 credit",
-    "context": "Option: one picture, by day with the lamps off, costing one credit.",
+    "en": "Day · {cost}",
+    "context": "Option: one picture, by day with the lamps off, with what it costs, such as \"Day · €0.50\".",
+    "params": {
+      "cost": "An amount of money, such as \"€0.50\"."
+    },
     "maxLength": 30,
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
   },
@@ -3107,8 +3113,8 @@
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
   },
   "floorplans.picture.failed": {
-    "en": "{why, select, refused {The image model refused this one. Your credits are back.} other {This one didn’t work out. Your credits are back.}}",
-    "context": "Shown on a try that failed; the credits it cost were given back.",
+    "en": "{why, select, refused {The image model refused this one. You got its price back.} other {This one didn’t work out. You got its price back.}}",
+    "context": "Shown on a try that failed; what it cost went back to the AI balance.",
     "params": {
       "why": "refused (the image model’s safety check) or failed."
     },
@@ -3116,10 +3122,10 @@
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
   },
   "floorplans.picture.generate": {
-    "en": "{count, plural, one {Make it · # credit} other {Make it · # credits}}",
-    "context": "Button that starts making the picture, with what it costs.",
+    "en": "Make it · {cost}",
+    "context": "Button that starts making the picture, with what it costs, such as \"Make it · €1.00\".",
     "params": {
-      "count": "How many credits it costs."
+      "cost": "An amount of money, such as \"€1.00\"."
     },
     "maxLength": 30,
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
@@ -3322,8 +3328,11 @@
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
   },
   "floorplans.picture.single": {
-    "en": "Night · 1 credit",
-    "context": "Option: one picture, at night with every light on, costing one credit.",
+    "en": "Night · {cost}",
+    "context": "Option: one picture, at night with every light on, with what it costs, such as \"Night · €0.50\".",
+    "params": {
+      "cost": "An amount of money, such as \"€0.50\"."
+    },
     "maxLength": 30,
     "file": "packages/ui/src/screens/floorplan/picture.messages.ts"
   },

@@ -4506,14 +4506,14 @@
     "reviewed": false
   },
   "editor.housePrompt.balance": {
-    "text": "{count, plural, one {Du har # kredit} other {Du har # kreditter}}",
-    "source": "3051c63f2f",
+    "text": "Du har {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.housePrompt.buy": {
-    "text": "Køb kreditter",
-    "source": "fd70f8c19e",
+    "text": "Tank op",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -4590,8 +4590,8 @@
     "reviewed": false
   },
   "editor.housePrompt.generate": {
-    "text": "Generér · 1 kredit",
-    "source": "fb5d0a2016",
+    "text": "Generér · {cost}",
+    "source": "e269d61989",
     "by": "ai",
     "reviewed": false
   },
@@ -4644,8 +4644,8 @@
     "reviewed": false
   },
   "editor.housePrompt.makeHereHint": {
-    "text": "{photo, select, yes {Med denne prompt og dine fotos. Punkterne placeres for dig, og et mislykket forsøg giver dig kreditten igen.} other {Med denne prompt. Punkterne placeres for dig, og et mislykket forsøg giver dig kreditten igen.}}",
-    "source": "33b6e49b12",
+    "text": "{photo, select, yes {Med denne prompt og dine fotos. Punkterne placeres for dig, og et mislykket forsøg koster intet.} other {Med denne prompt. Punkterne placeres for dig, og et mislykket forsøg koster intet.}}",
+    "source": "c998fc8767",
     "by": "ai",
     "reviewed": false
   },
@@ -12144,26 +12144,26 @@
     "reviewed": false
   },
   "editor.wallpaperMake.again": {
-    "text": "{count, plural, one {Prøv igen · # kredit} other {Prøv igen · # kreditter}}",
-    "source": "4f71d711be",
+    "text": "Prøv igen · {cost}",
+    "source": "78928d9455",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.balance": {
-    "text": "{count, plural, one {Du har # kredit} other {Du har # kreditter}}",
-    "source": "3051c63f2f",
+    "text": "Du har {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.buy": {
-    "text": "Køb kreditter",
-    "source": "fd70f8c19e",
+    "text": "Tank op",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.failed": {
-    "text": "{why, select, refused {Billedmodellen afviste denne. Du har fået dine kreditter igen.} busy {Der laves allerede et baggrundsbillede. Prøv igen når det er færdigt.} other {Denne lykkedes ikke. Du har fået dine kreditter igen.}}",
-    "source": "4ad8d9d92e",
+    "text": "{why, select, refused {Billedmodellen afviste denne. Du har fået beløbet tilbage.} busy {Der laves allerede et baggrundsbillede. Prøv igen når det er færdigt.} other {Denne lykkedes ikke. Du har fået beløbet tilbage.}}",
+    "source": "90505ed096",
     "by": "ai",
     "reviewed": false
   },
@@ -12228,8 +12228,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.makeIt": {
-    "text": "{count, plural, one {Lav det · # kredit} other {Lav det · # kreditter}}",
-    "source": "f129ef57ad",
+    "text": "Lav det · {cost}",
+    "source": "998d7f0dbd",
     "by": "ai",
     "reviewed": false
   },
@@ -12246,8 +12246,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.noCredits": {
-    "text": "Det koster {cost} kreditter, og du har {count}.",
-    "source": "102f864c21",
+    "text": "Det koster {cost}, og din AI-saldo er {balance}.",
+    "source": "69e9a0e4ae",
     "by": "ai",
     "reviewed": false
   },

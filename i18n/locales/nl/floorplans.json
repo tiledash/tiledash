@@ -2730,8 +2730,8 @@
     "reviewed": false
   },
   "floorplans.picture.dayAndNight": {
-    "text": "Dag en nacht · 2 credits",
-    "source": "3e9618f494",
+    "text": "Dag en nacht · {cost}",
+    "source": "90599f53fd",
     "by": "ai",
     "reviewed": false
   },
@@ -2742,8 +2742,8 @@
     "reviewed": false
   },
   "floorplans.picture.dayOnly": {
-    "text": "Dag · 1 credit",
-    "source": "a19b2077fa",
+    "text": "Dag · {cost}",
+    "source": "850f094d3c",
     "by": "ai",
     "reviewed": false
   },
@@ -2766,14 +2766,14 @@
     "reviewed": false
   },
   "floorplans.picture.failed": {
-    "text": "{why, select, refused {Het beeldmodel wilde deze niet maken. Jouw credits zijn terug.} other {Deze is niet gelukt. Jouw credits zijn terug.}}",
-    "source": "ee3284cf6a",
+    "text": "{why, select, refused {Het beeldmodel wilde deze niet maken. Je hebt het bedrag terug.} other {Deze is niet gelukt. Je hebt het bedrag terug.}}",
+    "source": "6dcffd04a5",
     "by": "ai",
     "reviewed": false
   },
   "floorplans.picture.generate": {
-    "text": "{count, plural, one {Maken · # credit} other {Maken · # credits}}",
-    "source": "f129ef57ad",
+    "text": "Maken · {cost}",
+    "source": "998d7f0dbd",
     "by": "ai",
     "reviewed": false
   },
@@ -2952,8 +2952,8 @@
     "reviewed": false
   },
   "floorplans.picture.single": {
-    "text": "Nacht · 1 credit",
-    "source": "9476cb3dc5",
+    "text": "Nacht · {cost}",
+    "source": "d32e660953",
     "by": "ai",
     "reviewed": false
   },

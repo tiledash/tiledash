@@ -480,8 +480,11 @@
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
   },
   "houses.generation.another": {
-    "en": "Refine or remake · 1 credit",
-    "context": "Button that opens the questions again to refine the side’s picture (say what should change) or make a new one, for a credit.",
+    "en": "Refine or remake · {cost}",
+    "context": "Button that opens the questions again to refine the side’s picture (say what should change) or make a new one, with what it costs, such as \"Refine or remake · €0.50\".",
+    "params": {
+      "cost": "What a picture costs, such as \"€0.50\"."
+    },
     "maxLength": 30,
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
   },
@@ -498,10 +501,10 @@
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
   },
   "houses.generation.credits": {
-    "en": "{count, plural, one {# credit} other {# credits}}",
-    "context": "How many credits the person has, in the editor’s top bar.",
+    "en": "{balance}",
+    "context": "The person’s AI balance in the editor’s top bar, next to a coins icon, such as \"€4.85\". Keep it the amount alone unless your language needs more.",
     "params": {
-      "count": "How many credits."
+      "balance": "An amount of money, such as \"€4.85\"."
     },
     "maxLength": 20,
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
@@ -529,12 +532,12 @@
   },
   "houses.generation.failed": {
     "en": "Didn’t work",
-    "context": "Under a try that failed (its credit came back).",
+    "context": "Under a try that failed (its price went back to the AI balance).",
     "maxLength": 16,
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
   },
   "houses.generation.failedText": {
-    "en": "{status, select, refused {The image model wouldn’t make it from this photo or prompt. Your credit is back.} other {Something went wrong making it. Your credit is back.}}",
+    "en": "{status, select, refused {The image model wouldn’t make it from this photo or prompt. You got its price back.} other {Something went wrong making it. You got its price back.}}",
     "context": "Text of that note: refused by the model’s safety rules, or another failure.",
     "params": {
       "status": "refused or failed."
@@ -549,8 +552,8 @@
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
   },
   "houses.generation.givenBack": {
-    "en": "Tiledash gave your credit back: {reason}",
-    "context": "Under a try whose credit an admin gave back, with the admin’s reason.",
+    "en": "Tiledash gave you its price back: {reason}",
+    "context": "Under a try whose price an admin gave back, with the admin’s reason.",
     "params": {
       "reason": "The admin’s reason, as they wrote it."
     },
@@ -628,7 +631,7 @@
   },
   "houses.generation.refine": {
     "en": "Refine",
-    "context": "Button beside “Replace picture” over a side’s picture: opens the questions to say what should change in it (the image model then changes only that, for a credit).",
+    "context": "Button beside “Replace picture” over a side’s picture: opens the questions to say what should change in it (the image model then changes only that, for a fixed price).",
     "maxLength": 20,
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
   },
@@ -645,7 +648,7 @@
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
   },
   "houses.generation.thanks": {
-    "en": "Thanks. We look at every thumbs down; when the picture is our mess, you get the credit back.",
+    "en": "Thanks. We look at every thumbs down; when the picture is our mess, you get its price back.",
     "context": "Shown after sending a thumbs down.",
     "maxLength": 110,
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
@@ -670,15 +673,16 @@
   },
   "houses.generation.way": {
     "en": "Make it in Tiledash",
-    "context": "Way to get a side’s picture: generated in Tiledash for a credit (the main way).",
+    "context": "Way to get a side’s picture: generated in Tiledash for a fixed price (the main way).",
     "maxLength": 30,
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"
   },
   "houses.generation.wayCost": {
-    "en": "1 credit · you have {count}",
-    "context": "Badge on \"Make it in Tiledash\": what it costs and how many credits the person has.",
+    "en": "{cost} · you have {balance}",
+    "context": "Badge on \"Make it in Tiledash\": what it costs and the person’s AI balance, such as \"€0.50 · you have €4.85\".",
     "params": {
-      "count": "How many credits the person has."
+      "balance": "The AI balance, such as \"€4.85\".",
+      "cost": "What a picture costs, such as \"€0.50\"."
     },
     "maxLength": 30,
     "file": "packages/ui/src/screens/houses/houseGeneration.messages.ts"

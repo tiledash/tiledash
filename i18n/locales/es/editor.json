@@ -4506,14 +4506,14 @@
     "reviewed": false
   },
   "editor.housePrompt.balance": {
-    "text": "{count, plural, one {Tienes # crédito} other {Tienes # créditos}}",
-    "source": "3051c63f2f",
+    "text": "Tienes {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.housePrompt.buy": {
-    "text": "Comprar créditos",
-    "source": "fd70f8c19e",
+    "text": "Recargar",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -4590,8 +4590,8 @@
     "reviewed": false
   },
   "editor.housePrompt.generate": {
-    "text": "Generar · 1 crédito",
-    "source": "fb5d0a2016",
+    "text": "Generar · {cost}",
+    "source": "e269d61989",
     "by": "ai",
     "reviewed": false
   },
@@ -4644,8 +4644,8 @@
     "reviewed": false
   },
   "editor.housePrompt.makeHereHint": {
-    "text": "{photo, select, yes {Con este prompt y tus fotos. Sus lugares vienen colocados y, si un intento falla, recuperas tu crédito.} other {Con este prompt. Sus lugares vienen colocados y, si un intento falla, recuperas tu crédito.}}",
-    "source": "33b6e49b12",
+    "text": "{photo, select, yes {Con este prompt y tus fotos. Sus lugares vienen colocados y un intento fallido no cuesta nada.} other {Con este prompt. Sus lugares vienen colocados y un intento fallido no cuesta nada.}}",
+    "source": "c998fc8767",
     "by": "ai",
     "reviewed": false
   },
@@ -12144,26 +12144,26 @@
     "reviewed": false
   },
   "editor.wallpaperMake.again": {
-    "text": "{count, plural, one {Reintentar · # crédito} other {Reintentar · # créditos}}",
-    "source": "4f71d711be",
+    "text": "Reintentar · {cost}",
+    "source": "78928d9455",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.balance": {
-    "text": "{count, plural, one {Tienes # crédito} other {Tienes # créditos}}",
-    "source": "3051c63f2f",
+    "text": "Tienes {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.buy": {
-    "text": "Comprar créditos",
-    "source": "fd70f8c19e",
+    "text": "Recargar",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.failed": {
-    "text": "{why, select, refused {El modelo de imagen rechazó esta descripción. Te devolvimos los créditos.} busy {Ya se está creando un fondo de pantalla. Vuelve a intentarlo cuando termine.} other {Esta vez no salió bien. Te devolvimos los créditos.}}",
-    "source": "4ad8d9d92e",
+    "text": "{why, select, refused {El modelo de imagen rechazó esta descripción. Te devolvimos lo que costó.} busy {Ya se está creando un fondo de pantalla. Vuelve a intentarlo cuando termine.} other {Esta vez no salió bien. Te devolvimos lo que costó.}}",
+    "source": "90505ed096",
     "by": "ai",
     "reviewed": false
   },
@@ -12228,8 +12228,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.makeIt": {
-    "text": "{count, plural, one {Crear · # crédito} other {Crear · # créditos}}",
-    "source": "f129ef57ad",
+    "text": "Crear · {cost}",
+    "source": "998d7f0dbd",
     "by": "ai",
     "reviewed": false
   },
@@ -12246,8 +12246,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.noCredits": {
-    "text": "Hacen falta {cost} créditos y tienes {count}.",
-    "source": "102f864c21",
+    "text": "Cuesta {cost} y tu saldo de IA es de {balance}.",
+    "source": "69e9a0e4ae",
     "by": "ai",
     "reviewed": false
   },

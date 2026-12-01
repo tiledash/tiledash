@@ -420,8 +420,8 @@
     "reviewed": false
   },
   "houses.generation.another": {
-    "text": "Aanpassen of nieuw · 1 credit",
-    "source": "042333f719",
+    "text": "Aanpassen of nieuw · {cost}",
+    "source": "1bc5cdc309",
     "by": "ai",
     "reviewed": false
   },
@@ -438,8 +438,8 @@
     "reviewed": false
   },
   "houses.generation.credits": {
-    "text": "{count, plural, one {# credit} other {# credits}}",
-    "source": "558299e91d",
+    "text": "{balance}",
+    "source": "445811fdd9",
     "by": "ai",
     "reviewed": false
   },
@@ -468,8 +468,8 @@
     "reviewed": false
   },
   "houses.generation.failedText": {
-    "text": "{status, select, refused {Het beeldmodel wilde hem niet maken met deze foto of prompt. Jouw credit is terug.} other {Er ging iets mis bij het maken. Jouw credit is terug.}}",
-    "source": "2949a0112d",
+    "text": "{status, select, refused {Het beeldmodel wilde hem niet maken met deze foto of prompt. Je hebt het bedrag terug.} other {Er ging iets mis bij het maken. Je hebt het bedrag terug.}}",
+    "source": "d676a88343",
     "by": "ai",
     "reviewed": false
   },
@@ -480,8 +480,8 @@
     "reviewed": false
   },
   "houses.generation.givenBack": {
-    "text": "Tiledash heeft jouw credit teruggegeven: {reason}",
-    "source": "13905f70c5",
+    "text": "Tiledash heeft het bedrag teruggegeven: {reason}",
+    "source": "e145d6295f",
     "by": "ai",
     "reviewed": false
   },
@@ -570,8 +570,8 @@
     "reviewed": false
   },
   "houses.generation.thanks": {
-    "text": "Bedankt. We bekijken elke duim omlaag; als de afbeelding onze fout is, krijg je de credit terug.",
-    "source": "4d9b730af0",
+    "text": "Bedankt. We bekijken elke duim omlaag; als de afbeelding onze fout is, krijg je het bedrag terug.",
+    "source": "7137bae903",
     "by": "ai",
     "reviewed": false
   },
@@ -600,8 +600,8 @@
     "reviewed": false
   },
   "houses.generation.wayCost": {
-    "text": "1 credit · je hebt er {count}",
-    "source": "5c0514d1cf",
+    "text": "{cost} · je hebt {balance}",
+    "source": "2ff527badc",
     "by": "ai",
     "reviewed": false
   },

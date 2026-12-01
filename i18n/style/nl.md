@@ -63,7 +63,6 @@ avoid:
         'docs/guide/account.mdx: je Tiledash',
         'docs/guide/dashboards.mdx: je Tiledash',
         'docs/guide/energy.mdx: je foto',
-        'docs/guide/energy.mdx: je credit',
         'docs/guide/furniture.mdx: je muren',
         'docs/guide/household.mdx: je kamers',
         'docs/guide/layouts.mdx: je Telefoon',

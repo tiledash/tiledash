@@ -431,6 +431,54 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.aiAssistantsTab.own": {
+    "text": "Ihre eigene KI",
+    "source": "f8dad9a98a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiAssistantsTab.tabsLabel": {
+    "text": "Welcher Assistent",
+    "source": "3f550ebfff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiAssistantsTab.tiledash": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.back": {
+    "text": "Zurück",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.now": {
+    "text": "Sie haben jetzt {amount}.",
+    "source": "f9c40f80b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.pay": {
+    "text": "{amount} bezahlen",
+    "source": "1ab5a76b5b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.pictures": {
+    "text": "{count, plural, one {Reicht für # Bild} other {Reicht für # Bilder}}",
+    "source": "40cb0767c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.title": {
+    "text": "KI-Guthaben aufladen",
+    "source": "ab0d4ec226",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.alertRules.always": {
     "text": "Immer",
     "source": "de9f057a47",
@@ -1362,26 +1410,26 @@
     "reviewed": false
   },
   "account.creditActions.added": {
-    "text": "{count, plural, one {# Credit gutgeschrieben} other {# Credits gutgeschrieben}}",
-    "source": "da0ab87927",
+    "text": "{amount} Ihrem KI-Guthaben gutgeschrieben",
+    "source": "95df63a9e9",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.addedBody": {
-    "text": "Sie haben jetzt {balance, plural, one {# Credit} other {# Credits}}.",
-    "source": "80d748cd44",
+    "text": "Sie haben jetzt {balance}.",
+    "source": "2d55a5736f",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.captureFailed": {
-    "text": "Ihre Credits sind noch nicht gutgeschrieben",
-    "source": "d54425dbcc",
+    "text": "Ihre Aufladung ist noch nicht gutgeschrieben",
+    "source": "0eb6feeef2",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.captureFailedBody": {
-    "text": "Hat PayPal die Zahlung eingezogen, erscheinen die Credits hier, sobald PayPal sie bestätigt.",
-    "source": "9a24a328fc",
+    "text": "Hat PayPal die Zahlung eingezogen, erscheint sie im KI-Guthaben, sobald PayPal sie bestätigt.",
+    "source": "e2889f69d9",
     "by": "ai",
     "reviewed": false
   },
@@ -1410,14 +1458,26 @@
     "reviewed": false
   },
   "account.creditActions.notPaidBody": {
-    "text": "Keine Credits gutgeschrieben, nichts berechnet. Versuchen Sie es erneut oder zahlen Sie in PayPal anders.",
-    "source": "7a2c91de3f",
+    "text": "Nichts aufgeladen, nichts berechnet. Versuchen Sie es erneut oder zahlen Sie in PayPal anders.",
+    "source": "12530c4a46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.creditActions.pending": {
+    "text": "PayPal prüft Ihre Zahlung noch",
+    "source": "9b2db9d61d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.creditActions.pendingBody": {
+    "text": "Ihr KI-Guthaben steigt, sobald sie durch ist. Sie müssen nichts tun.",
+    "source": "931952dedc",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.startFailed": {
-    "text": "Der Kauf konnte nicht gestartet werden",
-    "source": "c69deddbef",
+    "text": "Die Aufladung konnte nicht gestartet werden",
+    "source": "aa9c9abc71",
     "by": "ai",
     "reviewed": false
   },
@@ -1428,8 +1488,8 @@
     "reviewed": false
   },
   "account.creditActions.unavailable": {
-    "text": "Credits können hier nicht gekauft werden.",
-    "source": "9fc687d123",
+    "text": "Aufladen ist hier nicht möglich.",
+    "source": "865d83533c",
     "by": "ai",
     "reviewed": false
   },
@@ -2327,27 +2387,39 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.assistantChat": {
+    "text": "Tiledash AI: {title}",
+    "source": "52377a86bb",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.balance": {
-    "text": "{count, plural, one {# Credit} other {# Credits}}",
-    "source": "558299e91d",
+    "text": "{amount} übrig",
+    "source": "3152898f21",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buy": {
-    "text": "Credits kaufen",
-    "source": "fd70f8c19e",
+    "text": "Aufladen",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buyBody": {
-    "text": "Ein Credit ergibt ein Bild einer Hausseite oder eines Grundrisses; ein Hintergrundbild kostet zwei. Scheitert ein Versuch, gibt es die Credits zurück. Credits verfallen nicht.",
-    "source": "c8d7b89953",
+    "text": "Eine Chat-Nachricht kostet ein paar Cent, ein Bild {picture} und ein Hintergrundbild {wallpaper}. Ein fehlgeschlagener Versuch kostet nichts. Ihr Guthaben verfällt nicht.",
+    "source": "db2fc8fc57",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.buyBodyPictures": {
+    "text": "Ein Bild kostet {picture} und ein Hintergrundbild {wallpaper}. Ein fehlgeschlagener Versuch kostet nichts. Ihr Guthaben verfällt nicht.",
+    "source": "8af156c58e",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buyTitle": {
-    "text": "Credits kaufen",
-    "source": "fd70f8c19e",
+    "text": "Guthaben aufladen",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -2376,20 +2448,26 @@
     "reviewed": false
   },
   "account.houseCredits.historyLabel": {
-    "text": "Credit-Verlauf",
-    "source": "a38ff6ae4a",
+    "text": "Guthabenverlauf",
+    "source": "b7e0abe9dd",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.intro": {
-    "text": "Für Bilder mit KI: Häuser, Grundrisse, Hintergründe.",
-    "source": "7a1cc202e3",
+    "text": "Für Tiledash AI und mit KI erstellte Bilder.",
+    "source": "0f9de08035",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.introPictures": {
+    "text": "Für mit KI erstellte Bilder.",
+    "source": "c6fcfeeafe",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.noHistory": {
-    "text": "Noch keine Credits gekauft. Ihre Käufe erscheinen dann hier.",
-    "source": "31d92d6bff",
+    "text": "Noch nichts hier. Aufladungen und Ausgaben erscheinen hier.",
+    "source": "1f62e2aff6",
     "by": "ai",
     "reviewed": false
   },
@@ -2400,38 +2478,20 @@
     "reviewed": false
   },
   "account.houseCredits.outTitle": {
-    "text": "Keine Credits mehr",
-    "source": "e4abf11f7d",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.pack10": {
-    "text": "Ein Haus, vorn und hinten, mit ein paar Versuchen",
-    "source": "d11453eb55",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.pack25": {
-    "text": "Mehrere Häuser oder alle Stile",
-    "source": "5117f189da",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.packCredits": {
-    "text": "{count, plural, one {# Credit} other {# Credits}}",
-    "source": "558299e91d",
+    "text": "Ihr KI-Guthaben ist leer",
+    "source": "f722d2ffd9",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.packsLabel": {
-    "text": "Paket",
-    "source": "80dc21673e",
+    "text": "Betrag",
+    "source": "49e96d7cdf",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.purchase": {
-    "text": "{count, plural, one {# Credit gekauft} other {# Credits gekauft}} · PayPal",
-    "source": "08da9e8989",
+    "text": "Aufgeladen · PayPal",
+    "source": "b70830fb48",
     "by": "ai",
     "reviewed": false
   },
@@ -2466,8 +2526,8 @@
     "reviewed": false
   },
   "account.houseCredits.title": {
-    "text": "AI-Credits",
-    "source": "75813321db",
+    "text": "KI-Guthaben",
+    "source": "5e7a5772db",
     "by": "ai",
     "reviewed": false
   },
@@ -2478,14 +2538,14 @@
     "reviewed": false
   },
   "account.houseCredits.trial": {
-    "text": "Ihr Probe-Credit",
-    "source": "944d8f32ae",
+    "text": "Ihr Startgeschenk",
+    "source": "b24b6a9a47",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.unavailable": {
-    "text": "Credits können hier nicht gekauft werden.",
-    "source": "9fc687d123",
+    "text": "Aufladen ist hier nicht möglich.",
+    "source": "865d83533c",
     "by": "ai",
     "reviewed": false
   },
@@ -5100,8 +5160,8 @@
     "reviewed": false
   },
   "account.plans.creditsToStart": {
-    "text": "{count} zum Start",
-    "source": "d19656560f",
+    "text": "{amount} zum Start",
+    "source": "08b264ef6f",
     "by": "ai",
     "reviewed": false
   },
@@ -5202,8 +5262,8 @@
     "reviewed": false
   },
   "account.plans.rowCredits": {
-    "text": "AI-Credits",
-    "source": "75813321db",
+    "text": "KI-Guthaben",
+    "source": "5e7a5772db",
     "by": "ai",
     "reviewed": false
   },
@@ -6167,6 +6227,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.settingsPage.assistantsBalance": {
+    "text": "{amount} übrig",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.settingsPage.calendarCount": {
     "text": "{count, plural, =0 {Noch keine} one {# Kalender} other {# Kalender}}",
     "source": "36f6e12bc8",
@@ -6986,6 +7052,198 @@
   "account.supportAccess.week": {
     "text": "7 Tage",
     "source": "7f920bb639",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.add": {
+    "text": "Hinzufügen",
+    "source": "12626d65b2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.balanceLeft": {
+    "text": "{amount} übrig",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.cancel": {
+    "text": "Abbrechen",
+    "source": "19766ed6cc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.check": {
+    "text": "Prüfen und speichern",
+    "source": "f7cb029ffe",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.checking": {
+    "text": "Wird bei {provider} geprüft…",
+    "source": "c0def00b8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.confirmAction": {
+    "text": "Ihren {provider}-Schlüssel hinzufügen",
+    "source": "03faeb1e11",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.defaultModel": {
+    "text": "Neue Chats starten mit",
+    "source": "a2ce9e9710",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyBroken": {
+    "text": "Endet auf {last} · funktioniert nicht mehr",
+    "source": "c765d0b3c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyLabel": {
+    "text": "Ihr {provider}-API-Schlüssel",
+    "source": "9a0fd8089f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyMissing": {
+    "text": "Nicht hinzugefügt",
+    "source": "2460c620be",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyOk": {
+    "text": "Endet auf {last} · geprüft {date}",
+    "source": "e2f7a057bf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keySafe": {
+    "text": "Schlüssel werden verschlüsselt gespeichert, nur für Ihre Chats genutzt und nie mehr angezeigt, weder Ihnen noch uns. Zum Hinzufügen oder Ersetzen melden Sie sich neu an.",
+    "source": "dd6b114e6d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyWhere": {
+    "text": "Erstellen Sie einen in Ihrem {provider}-Konto unter „API keys“.",
+    "source": "dd95ea55d9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.lead": {
+    "text": "Der Chat neben jeder Seite, der mit Ihnen Ihre Dashboards erstellt und ändert. Bezahlen Sie aus Ihrem KI-Guthaben oder mit eigenem Schlüssel bei Anthropic oder OpenAI.",
+    "source": "a48af4c510",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.needsKey": {
+    "text": "Fügen Sie dafür Ihren {provider}-Schlüssel hinzu.",
+    "source": "ed431b7377",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payAnthropic": {
+    "text": "Anthropic-Schlüssel",
+    "source": "222569d107",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payCredits": {
+    "text": "KI-Guthaben",
+    "source": "5e7a5772db",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payCreditsNote": {
+    "text": "Jede Nachricht kostet ein paar Cent aus Ihrem KI-Guthaben. Der Chat zeigt, was jede Antwort gekostet hat.",
+    "source": "c9591c070d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payKeyNote": {
+    "text": "Nachrichten gehen an Ihr eigenes {provider}-Konto und werden dort berechnet; Ihr KI-Guthaben bleibt unberührt. Eine zweizeilige Zusammenfassung pro Nachricht kostet einen Bruchteil eines Cents.",
+    "source": "2e69e068e0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payOpenai": {
+    "text": "OpenAI-Schlüssel",
+    "source": "e5f618390a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payWith": {
+    "text": "Bezahlen mit",
+    "source": "fbccc2394f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.refused": {
+    "text": "{provider} lehnt diesen Schlüssel ab. Prüfen Sie, ob er vollständig kopiert ist.",
+    "source": "74c2c25c57",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.remove": {
+    "text": "Entfernen",
+    "source": "c3812fc4ac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.removed": {
+    "text": "Ihr {provider}-Schlüssel wurde entfernt",
+    "source": "a081a81066",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.replace": {
+    "text": "Ersetzen",
+    "source": "95e154398a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.saveFailed": {
+    "text": "Nicht gespeichert. Versuchen Sie es erneut.",
+    "source": "f80e8d3eb4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.saved": {
+    "text": "Ihr {provider}-Schlüssel funktioniert und ist gespeichert",
+    "source": "2e5f277df5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.subscription": {
+    "text": "Sie zahlen schon für Claude oder ChatGPT? Es baut dasselbe aus Ihrer eigenen App, hier ohne Kosten.",
+    "source": "ff852ce140",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.subscriptionLink": {
+    "text": "Verbinden Sie es unter {tab}",
+    "source": "49e775567a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.title": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.topUp": {
+    "text": "Aufladen",
+    "source": "79f52e0ce6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.unchecked": {
+    "text": "{provider} war für die Prüfung nicht erreichbar. Versuchen Sie es in einer Minute erneut.",
+    "source": "9b140bd325",
     "by": "ai",
     "reviewed": false
   },

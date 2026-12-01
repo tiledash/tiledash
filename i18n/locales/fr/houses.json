@@ -420,8 +420,8 @@
     "reviewed": false
   },
   "houses.generation.another": {
-    "text": "Affiner ou refaire · 1 crédit",
-    "source": "042333f719",
+    "text": "Affiner ou refaire · {cost}",
+    "source": "1bc5cdc309",
     "by": "ai",
     "reviewed": false
   },
@@ -438,8 +438,8 @@
     "reviewed": false
   },
   "houses.generation.credits": {
-    "text": "{count, plural, one {# crédit} many {# crédits} other {# crédits}}",
-    "source": "558299e91d",
+    "text": "{balance}",
+    "source": "445811fdd9",
     "by": "ai",
     "reviewed": false
   },
@@ -468,8 +468,8 @@
     "reviewed": false
   },
   "houses.generation.failedText": {
-    "text": "{status, select, refused {Le modèle d’image a refusé de la créer à partir de cette photo ou de ce prompt. Votre crédit vous est rendu.} other {Un problème est survenu pendant sa création. Votre crédit vous est rendu.}}",
-    "source": "2949a0112d",
+    "text": "{status, select, refused {Le modèle d’image a refusé de la créer à partir de cette photo ou de ce prompt. Son prix vous est rendu.} other {Un problème est survenu pendant sa création. Son prix vous est rendu.}}",
+    "source": "d676a88343",
     "by": "ai",
     "reviewed": false
   },
@@ -480,8 +480,8 @@
     "reviewed": false
   },
   "houses.generation.givenBack": {
-    "text": "Tiledash vous a rendu votre crédit : {reason}",
-    "source": "13905f70c5",
+    "text": "Tiledash vous a rendu son prix : {reason}",
+    "source": "e145d6295f",
     "by": "ai",
     "reviewed": false
   },
@@ -570,8 +570,8 @@
     "reviewed": false
   },
   "houses.generation.thanks": {
-    "text": "Merci. Nous examinons chaque avis négatif ; si l’image est de notre faute, votre crédit vous est rendu.",
-    "source": "4d9b730af0",
+    "text": "Merci. Nous examinons chaque avis négatif ; si l’image est de notre faute, son prix vous est rendu.",
+    "source": "7137bae903",
     "by": "ai",
     "reviewed": false
   },
@@ -600,8 +600,8 @@
     "reviewed": false
   },
   "houses.generation.wayCost": {
-    "text": "1 crédit · vous avez {count}",
-    "source": "5c0514d1cf",
+    "text": "{cost} · vous avez {balance}",
+    "source": "2ff527badc",
     "by": "ai",
     "reviewed": false
   },

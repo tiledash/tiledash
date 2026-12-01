@@ -431,6 +431,54 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.aiAssistantsTab.own": {
+    "text": "Jouw eigen AI",
+    "source": "f8dad9a98a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiAssistantsTab.tabsLabel": {
+    "text": "Welke assistent",
+    "source": "3f550ebfff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiAssistantsTab.tiledash": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.back": {
+    "text": "Terug",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.now": {
+    "text": "Je hebt nu {amount}.",
+    "source": "f9c40f80b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.pay": {
+    "text": "Betaal {amount}",
+    "source": "1ab5a76b5b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.pictures": {
+    "text": "{count, plural, one {Genoeg voor # afbeelding} other {Genoeg voor # afbeeldingen}}",
+    "source": "40cb0767c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.title": {
+    "text": "Jouw AI-tegoed opwaarderen",
+    "source": "ab0d4ec226",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.alertRules.always": {
     "text": "Altijd",
     "source": "de9f057a47",
@@ -1362,26 +1410,26 @@
     "reviewed": false
   },
   "account.creditActions.added": {
-    "text": "{count, plural, one {# credit toegevoegd} other {# credits toegevoegd}}",
-    "source": "da0ab87927",
+    "text": "{amount} toegevoegd aan jouw AI-tegoed",
+    "source": "95df63a9e9",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.addedBody": {
-    "text": "Je hebt nu {balance, plural, one {# credit} other {# credits}}.",
-    "source": "80d748cd44",
+    "text": "Je hebt nu {balance}.",
+    "source": "2d55a5736f",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.captureFailed": {
-    "text": "We konden jouw credits nog niet toevoegen",
-    "source": "d54425dbcc",
+    "text": "We konden jouw opwaardering nog niet toevoegen",
+    "source": "0eb6feeef2",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.captureFailedBody": {
-    "text": "Heeft PayPal de betaling afgeschreven, dan staan de credits hier zodra PayPal die bevestigt.",
-    "source": "9a24a328fc",
+    "text": "Heeft PayPal de betaling afgeschreven, dan komt die op jouw AI-tegoed zodra PayPal hem bevestigt.",
+    "source": "e2889f69d9",
     "by": "ai",
     "reviewed": false
   },
@@ -1410,14 +1458,26 @@
     "reviewed": false
   },
   "account.creditActions.notPaidBody": {
-    "text": "Er zijn geen credits toegevoegd en je hebt niets betaald. Probeer het opnieuw of betaal anders bij PayPal.",
-    "source": "7a2c91de3f",
+    "text": "Er is niets toegevoegd en je hebt niets betaald. Probeer het opnieuw of betaal anders bij PayPal.",
+    "source": "12530c4a46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.creditActions.pending": {
+    "text": "PayPal controleert je betaling nog",
+    "source": "9b2db9d61d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.creditActions.pendingBody": {
+    "text": "Jouw AI-tegoed gaat omhoog zodra de betaling rond is. Je hoeft niets te doen.",
+    "source": "931952dedc",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.startFailed": {
-    "text": "Jouw aankoop kon niet starten",
-    "source": "c69deddbef",
+    "text": "Opwaarderen kon niet starten",
+    "source": "aa9c9abc71",
     "by": "ai",
     "reviewed": false
   },
@@ -1428,8 +1488,8 @@
     "reviewed": false
   },
   "account.creditActions.unavailable": {
-    "text": "Credits kopen kan hier niet.",
-    "source": "9fc687d123",
+    "text": "Opwaarderen kan hier niet.",
+    "source": "865d83533c",
     "by": "ai",
     "reviewed": false
   },
@@ -2327,27 +2387,39 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.assistantChat": {
+    "text": "Tiledash AI: {title}",
+    "source": "52377a86bb",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.balance": {
-    "text": "{count, plural, one {# credit} other {# credits}}",
-    "source": "558299e91d",
+    "text": "{amount} over",
+    "source": "3152898f21",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buy": {
-    "text": "Credits kopen",
-    "source": "fd70f8c19e",
+    "text": "Opwaarderen",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buyBody": {
-    "text": "Eén credit maakt een afbeelding van een huiskant of een plattegrond; een achtergrond kost er twee. Mislukt een poging, dan krijg je de credits terug. Credits verlopen niet.",
-    "source": "c8d7b89953",
+    "text": "Een chatbericht kost een paar cent, een afbeelding {picture} en een achtergrond {wallpaper}. Een mislukte poging kost niets. Jouw tegoed verloopt niet.",
+    "source": "db2fc8fc57",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.buyBodyPictures": {
+    "text": "Een afbeelding kost {picture} en een achtergrond {wallpaper}. Een mislukte poging kost niets. Jouw tegoed verloopt niet.",
+    "source": "8af156c58e",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buyTitle": {
-    "text": "Credits kopen",
-    "source": "fd70f8c19e",
+    "text": "Opwaarderen",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -2376,20 +2448,26 @@
     "reviewed": false
   },
   "account.houseCredits.historyLabel": {
-    "text": "Creditgeschiedenis",
-    "source": "a38ff6ae4a",
+    "text": "Tegoedgeschiedenis",
+    "source": "b7e0abe9dd",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.intro": {
-    "text": "Voor AI-afbeeldingen: huizen, plattegronden, achtergronden.",
-    "source": "7a1cc202e3",
+    "text": "Voor Tiledash AI en afbeeldingen gemaakt met AI.",
+    "source": "0f9de08035",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.introPictures": {
+    "text": "Voor afbeeldingen gemaakt met AI.",
+    "source": "c6fcfeeafe",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.noHistory": {
-    "text": "Nog geen credits gekocht. Ze verschijnen hier zodra je dat doet.",
-    "source": "31d92d6bff",
+    "text": "Nog niets. Opwaarderingen en wat je uitgeeft, zie je hier.",
+    "source": "1f62e2aff6",
     "by": "ai",
     "reviewed": false
   },
@@ -2400,38 +2478,20 @@
     "reviewed": false
   },
   "account.houseCredits.outTitle": {
-    "text": "Jouw credits zijn op",
-    "source": "e4abf11f7d",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.pack10": {
-    "text": "Eén huis, voor- en achterkant, met wat pogingen",
-    "source": "d11453eb55",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.pack25": {
-    "text": "Een paar huizen, of elke stijl",
-    "source": "5117f189da",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.packCredits": {
-    "text": "{count, plural, one {# credit} other {# credits}}",
-    "source": "558299e91d",
+    "text": "Jouw AI-tegoed is op",
+    "source": "f722d2ffd9",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.packsLabel": {
-    "text": "Pakket",
-    "source": "80dc21673e",
+    "text": "Bedrag",
+    "source": "49e96d7cdf",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.purchase": {
-    "text": "{count, plural, one {# credit} other {# credits}} gekocht · PayPal",
-    "source": "08da9e8989",
+    "text": "Opgewaardeerd · PayPal",
+    "source": "b70830fb48",
     "by": "ai",
     "reviewed": false
   },
@@ -2466,8 +2526,8 @@
     "reviewed": false
   },
   "account.houseCredits.title": {
-    "text": "AI-credits",
-    "source": "75813321db",
+    "text": "AI-tegoed",
+    "source": "5e7a5772db",
     "by": "ai",
     "reviewed": false
   },
@@ -2478,14 +2538,14 @@
     "reviewed": false
   },
   "account.houseCredits.trial": {
-    "text": "Jouw proefcredit",
-    "source": "944d8f32ae",
+    "text": "Jouw startcadeau",
+    "source": "b24b6a9a47",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.unavailable": {
-    "text": "Credits kopen kan hier niet.",
-    "source": "9fc687d123",
+    "text": "Opwaarderen kan hier niet.",
+    "source": "865d83533c",
     "by": "ai",
     "reviewed": false
   },
@@ -5100,8 +5160,8 @@
     "reviewed": false
   },
   "account.plans.creditsToStart": {
-    "text": "{count} als begin",
-    "source": "d19656560f",
+    "text": "{amount} als begin",
+    "source": "08b264ef6f",
     "by": "ai",
     "reviewed": false
   },
@@ -5202,8 +5262,8 @@
     "reviewed": false
   },
   "account.plans.rowCredits": {
-    "text": "AI-credits",
-    "source": "75813321db",
+    "text": "AI-tegoed",
+    "source": "5e7a5772db",
     "by": "ai",
     "reviewed": false
   },
@@ -6167,6 +6227,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.settingsPage.assistantsBalance": {
+    "text": "{amount} over",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.settingsPage.calendarCount": {
     "text": "{count, plural, =0 {Nog geen} one {# agenda} other {# agenda’s}}",
     "source": "36f6e12bc8",
@@ -6986,6 +7052,198 @@
   "account.supportAccess.week": {
     "text": "7 dagen",
     "source": "7f920bb639",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.add": {
+    "text": "Toevoegen",
+    "source": "12626d65b2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.balanceLeft": {
+    "text": "{amount} over",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.cancel": {
+    "text": "Annuleren",
+    "source": "19766ed6cc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.check": {
+    "text": "Controleren en opslaan",
+    "source": "f7cb029ffe",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.checking": {
+    "text": "Controleren bij {provider}…",
+    "source": "c0def00b8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.confirmAction": {
+    "text": "Jouw {provider}-sleutel toevoegen",
+    "source": "03faeb1e11",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.defaultModel": {
+    "text": "Nieuwe chats beginnen met",
+    "source": "a2ce9e9710",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyBroken": {
+    "text": "Eindigt op {last} · werkt niet meer",
+    "source": "c765d0b3c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyLabel": {
+    "text": "Jouw API-sleutel van {provider}",
+    "source": "9a0fd8089f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyMissing": {
+    "text": "Niet toegevoegd",
+    "source": "2460c620be",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyOk": {
+    "text": "Eindigt op {last} · gecontroleerd {date}",
+    "source": "e2f7a057bf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keySafe": {
+    "text": "Sleutels bewaren we versleuteld, gebruiken we alleen voor jouw chats en tonen we nooit meer, aan jou of aan ons. Bij toevoegen of vervangen log je opnieuw in.",
+    "source": "dd6b114e6d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyWhere": {
+    "text": "Maak er een aan in jouw {provider}-account, onder API keys.",
+    "source": "dd95ea55d9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.lead": {
+    "text": "De chat naast elke pagina die jouw dashboards met je bouwt en aanpast. Betaal uit jouw AI-tegoed of met je eigen sleutel bij Anthropic of OpenAI.",
+    "source": "a48af4c510",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.needsKey": {
+    "text": "Voeg jouw {provider}-sleutel toe om ermee te betalen.",
+    "source": "ed431b7377",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payAnthropic": {
+    "text": "Anthropic-sleutel",
+    "source": "222569d107",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payCredits": {
+    "text": "AI-tegoed",
+    "source": "5e7a5772db",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payCreditsNote": {
+    "text": "Elk bericht kost een paar cent van jouw AI-tegoed. De chat laat zien wat elk antwoord kostte.",
+    "source": "c9591c070d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payKeyNote": {
+    "text": "Berichten gaan naar jouw eigen {provider}-account en kosten je daar geld; er gaat niets van je AI-tegoed af. Een samenvatting van twee regels na elk bericht kost ook een fractie van een cent.",
+    "source": "2e69e068e0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payOpenai": {
+    "text": "OpenAI-sleutel",
+    "source": "e5f618390a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payWith": {
+    "text": "Betalen met",
+    "source": "fbccc2394f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.refused": {
+    "text": "{provider} weigerde deze sleutel. Controleer of hij volledig is gekopieerd.",
+    "source": "74c2c25c57",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.remove": {
+    "text": "Verwijderen",
+    "source": "c3812fc4ac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.removed": {
+    "text": "Jouw {provider}-sleutel is verwijderd",
+    "source": "a081a81066",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.replace": {
+    "text": "Vervangen",
+    "source": "95e154398a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.saveFailed": {
+    "text": "Dat is niet opgeslagen. Probeer het opnieuw.",
+    "source": "f80e8d3eb4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.saved": {
+    "text": "Jouw {provider}-sleutel werkt en is opgeslagen",
+    "source": "2e5f277df5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.subscription": {
+    "text": "Betaal je al voor Claude of ChatGPT? Dat bouwt hetzelfde vanuit jouw eigen app, zonder kosten hier.",
+    "source": "ff852ce140",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.subscriptionLink": {
+    "text": "Koppel die onder {tab}",
+    "source": "49e775567a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.title": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.topUp": {
+    "text": "Opwaarderen",
+    "source": "79f52e0ce6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.unchecked": {
+    "text": "Kon {provider} niet bereiken om de sleutel te controleren. Probeer het zo opnieuw.",
+    "source": "9b140bd325",
     "by": "ai",
     "reviewed": false
   },

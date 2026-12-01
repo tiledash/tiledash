@@ -1,0 +1,626 @@
+{
+  "assistant.host.changeAdded": {
+    "text": "{count, plural, one {Tilføjede et felt} other {Tilføjede # felter}}",
+    "source": "b874dd16e4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeChanged": {
+    "text": "{count, plural, one {Ændrede et felt} other {Ændrede # felter}}",
+    "source": "482b13f866",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeDashboard": {
+    "text": "Ændrer dashboardet",
+    "source": "e65b685a1c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeOptions": {
+    "text": "Ændrede navn eller indstillinger",
+    "source": "7342b748a1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeOther": {
+    "text": "Laver en ændring",
+    "source": "0c6664f3c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changeRemoved": {
+    "text": "{count, plural, one {Fjernede et felt} other {Fjernede # felter}}",
+    "source": "6121cf9203",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.changedSince": {
+    "text": "Dashboardet er ændret siden, så det blev ikke fortrudt. Historikken har stadig versionen fra før.",
+    "source": "074e1ca42b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmDelete": {
+    "text": "Slet {kind, select, widget {en af dine widgets} partial {en af dine partials} theme {et af dine temaer} model {en af dine 3D-modeller} device {en af dine testenheder} other {et af dine elementer}} for altid",
+    "source": "0fdcde862c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmDeleteDashboard": {
+    "text": "Slet dette dashboard. Det ligger i Slettet for nylig i 7 dage.",
+    "source": "7fdd5a85ff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmInstall": {
+    "text": "Installér et element fra Community",
+    "source": "f37cbb185d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmPublish": {
+    "text": "Udgiv din 3D-model i Community",
+    "source": "5a9d55ed3f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.confirmSidebar": {
+    "text": "Omorganisér dit sidepanel",
+    "source": "69f3da4513",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.deleteFailed": {
+    "text": "Chatten kunne ikke slettes. Prøv igen.",
+    "source": "217513a020",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.deletedDashboard": {
+    "text": "Dashboard slettet",
+    "source": "4ce8e26e5f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.failed": {
+    "text": "Noget gik galt. Prøv igen, eller start en ny chat.",
+    "source": "051a4d42ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.failedBusy": {
+    "text": "Modellen har meget travlt lige nu. Prøv igen om et minut.",
+    "source": "f26fa27e38",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.failedKey": {
+    "text": "API-nøglen blev afvist. Tjek den under Indstillinger › AI-assistenter.",
+    "source": "84e45d638b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.newDashboard": {
+    "text": "Et nyt dashboard",
+    "source": "8f3d00dafd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.noKey": {
+    "text": "Denne chat kører på din egen nøgle, og du har ikke tilføjet en endnu. Tilføj den under Indstillinger › AI-assistenter.",
+    "source": "aa7d97deb6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.openPage": {
+    "text": "Åbner siden",
+    "source": "1b90098064",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.paused": {
+    "text": "Tiledash AI er sat på pause lige nu.",
+    "source": "c23ffe57ff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readCommunity": {
+    "text": "Søger i Community",
+    "source": "75494ba8c5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readDashboard": {
+    "text": "Kigger på dashboardet",
+    "source": "488d4a4649",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readDevices": {
+    "text": "Kigger på dine enheder",
+    "source": "445a4083bb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readFloorPlan": {
+    "text": "Kigger på din plantegning",
+    "source": "1d6cdd7b72",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readGuide": {
+    "text": "Læser op på hvordan det virker",
+    "source": "251397bc04",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readOther": {
+    "text": "Slår noget op",
+    "source": "6d6f653d0e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readThemes": {
+    "text": "Kigger på dine temaer",
+    "source": "7667401762",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.readWidgets": {
+    "text": "Kigger på dine widgets",
+    "source": "c173c04992",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.running": {
+    "text": "Denne chat svarer i et andet vindue.",
+    "source": "d9444be85e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.tooMany": {
+    "text": "Det er mange beskeder. Prøv igen om lidt.",
+    "source": "9f71d25f68",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.undone": {
+    "text": "{name} er tilbage som før",
+    "source": "a12d8309a0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.host.untitled": {
+    "text": "En ny chat",
+    "source": "f08af531e5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.allow": {
+    "text": "Tillad",
+    "source": "e213c161d5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.allowed": {
+    "text": "Tilladt",
+    "source": "1bb201d188",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.applied": {
+    "text": "Anvendt",
+    "source": "0c79a9c222",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.apply": {
+    "text": "Anvend",
+    "source": "31e392d1c0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.back": {
+    "text": "Tilbage til chatten",
+    "source": "d3a4824104",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.balance": {
+    "text": "{amount} tilbage",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.button": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.changedDashboard": {
+    "text": "Ændrede {name}",
+    "source": "92a4a2316e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.chatCost": {
+    "text": "{amount} for denne chat",
+    "source": "642ad7f15f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.close": {
+    "text": "Luk chatten",
+    "source": "2725d37100",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.confirmTitle": {
+    "text": "Må jeg?",
+    "source": "ce1fe864d0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.continue": {
+    "text": "Fortsæt",
+    "source": "31fbef1625",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deleteAsk": {
+    "text": "Slet denne chat?",
+    "source": "848dad9ba0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deleteChat": {
+    "text": "Slet chat",
+    "source": "93291d9c41",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deleteNo": {
+    "text": "Behold",
+    "source": "183f00f483",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deleteYes": {
+    "text": "Slet",
+    "source": "e2d0a54968",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.denied": {
+    "text": "Ikke tilladt",
+    "source": "f0406a0e7e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.deny": {
+    "text": "Lad være",
+    "source": "a7e1ae2bb2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.discard": {
+    "text": "Kassér",
+    "source": "eb1a70e392",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.discarded": {
+    "text": "Kasseret",
+    "source": "7fb156411a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.draftTitle": {
+    "text": "Kladde: {name}",
+    "source": "0d5e0c28a8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.gone": {
+    "text": "{name} er siden blevet slettet. Du kan stadig fortsætte her.",
+    "source": "b5cda12a28",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.hintBody": {
+    "text": "Bed Tiledash AI om et felt eller et helt dashboard. Den ændrer siden du har åben, og Fortryd sætter den tilbage. Dine første par beskeder giver vi.",
+    "source": "72aadcd757",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.hintDismiss": {
+    "text": "Forstået",
+    "source": "5ad3dbd124",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.hintShow": {
+    "text": "Prøv det",
+    "source": "fe69511137",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.hintTitle": {
+    "text": "Byg det ved at chatte",
+    "source": "f6453ff2a6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.history": {
+    "text": "Tidligere chats",
+    "source": "7fa8ca6f70",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.historyEmpty": {
+    "text": "Ingen tidligere chats endnu. De gemmes i 90 dage.",
+    "source": "9b7c10b85d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.historyKept": {
+    "text": "Chats gemmes i 90 dage efter deres sidste besked, eller indtil du sletter dem.",
+    "source": "a5222b194c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.model": {
+    "text": "Model",
+    "source": "5e2c614c23",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.name": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.newChat": {
+    "text": "Ny chat",
+    "source": "db18382a24",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.onPage": {
+    "text": "På {name}",
+    "source": "0245f21fc7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.onYourKey": {
+    "text": "Med din nøgle",
+    "source": "879ed60d2c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.outBody": {
+    "text": "Jeg stoppede før næste trin, så intet er halvt færdigt. Tank op, så fortsætter jeg hvor jeg slap.",
+    "source": "c976d8cc7b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.outLabel": {
+    "text": "For lav saldo",
+    "source": "02717ba706",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.outTitle": {
+    "text": "For lav AI-saldo",
+    "source": "0720588bb8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.ownKey": {
+    "text": "Din {provider}-nøgle",
+    "source": "5a1b544410",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.packsLabel": {
+    "text": "Beløb",
+    "source": "49e96d7cdf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.partlyUndone": {
+    "text": "Fortrudt, undtagen felter du har ændret siden",
+    "source": "2d7fba853a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.payCredits": {
+    "text": "AI-saldo",
+    "source": "5e7a5772db",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.payKey": {
+    "text": "Din {provider}-nøgle",
+    "source": "5a1b544410",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.payWith": {
+    "text": "Betal med",
+    "source": "fbccc2394f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.perMessage": {
+    "text": "≈ {amount} pr. besked",
+    "source": "efe5e67c54",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.placeholder": {
+    "text": "Bed om et felt, et dashboard, en ændring…",
+    "source": "d08885f5a6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.privacy": {
+    "text": "Dine beskeder sendes til {provider} for at blive besvaret. Tiledash gemmer et resumé på to linjer uden navne, som vores administratorer kan læse; selve chatten kun du.",
+    "source": "38869860ca",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.proLink": {
+    "text": "Se Pro",
+    "source": "5fb2bb5f23",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.proTitle": {
+    "text": "Det kræver Pro",
+    "source": "d6473a4ec4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.redo": {
+    "text": "Gentag",
+    "source": "74273989b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.send": {
+    "text": "Send",
+    "source": "f6f4688ff2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.settings": {
+    "text": "AI-indstillinger",
+    "source": "377c481d3c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.spent": {
+    "text": "{amount}",
+    "source": "ae74d4a6cb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.stay": {
+    "text": "Bliv her",
+    "source": "ef8d633e03",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.stepRunning": {
+    "text": "Arbejder…",
+    "source": "5474eef8d0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.stop": {
+    "text": "Stop",
+    "source": "cae7d57bc0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.switch": {
+    "text": "Skift",
+    "source": "39921a740b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.switchBody": {
+    "text": "Skift derover og fortsæt hvor du slap?",
+    "source": "c8798f6229",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.switchTitle": {
+    "text": "Denne chat handlede om {name}",
+    "source": "b505cc11a6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.turnCost": {
+    "text": "{amount} for dette svar",
+    "source": "f748321d9c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.undo": {
+    "text": "Fortryd",
+    "source": "a8283ade31",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.undone": {
+    "text": "Fortrudt",
+    "source": "dcccf568df",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.useKey": {
+    "text": "Brug din egen nøgle",
+    "source": "d287bf193f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.waitingOnYou": {
+    "text": "Venter på dig",
+    "source": "57dccc5db9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.welcomeBody": {
+    "text": "Jeg kan bygge og ændre dine dashboards, widgets og temaer. Alle ændringer kan fortrydes, og jeg spørger før jeg sletter noget.",
+    "source": "6cc1328688",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.panel.welcomeTitle": {
+    "text": "Hvad skal vi lave?",
+    "source": "f776c08cb6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.dashboardPhone": {
+    "text": "Få dette dashboard til at virke på min telefon",
+    "source": "fa8f99e35f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.dashboardTidy": {
+    "text": "Ryd op: grupper lamperne efter rum",
+    "source": "ef16fe1506",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.dashboardTile": {
+    "text": "Tilføj et vejrfelt øverst",
+    "source": "d9324c1cfb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.newEnergy": {
+    "text": "Byg et energidashboard til mig",
+    "source": "9376765f01",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.themeChange": {
+    "text": "Gør dette tema varmere til aftenen",
+    "source": "29113b0b47",
+    "by": "ai",
+    "reviewed": false
+  },
+  "assistant.starters.widgetChange": {
+    "text": "Vis de sidste 24 timer som en lille graf",
+    "source": "f55d31cc2d",
+    "by": "ai",
+    "reviewed": false
+  }
+}

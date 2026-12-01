@@ -77,15 +77,24 @@ terms:
       preferred: [ruta, rutor, rutan]
     da:
       preferred: [felt, felter]
-  - term: credit
-    meaning: What generating a house picture in Tiledash costs (35.9), one each, bought in packs.
-    nl: { preferred: credit }
-    de: { preferred: Credit }
-    es: { preferred: crédito }
-    fr: { preferred: crédit }
-    nb: { preferred: kreditt }
-    sv: { preferred: kredit }
-    da: { preferred: kredit }
+  - term: AI balance
+    meaning: The money a person has for what Tiledash does with AI, in euros, topped up with PayPal (97.11, was AI credits); a picture costs €0.50, a wallpaper €1.00, a Tiledash AI message a few cents. Never call it credits.
+    nl: { preferred: AI-tegoed, avoid: credit }
+    de: { preferred: KI-Guthaben, avoid: Credit }
+    es: { preferred: saldo de IA, avoid: crédito }
+    fr: { preferred: solde IA, avoid: crédit }
+    nb: { preferred: KI-saldo, avoid: kreditt }
+    sv: { preferred: AI-saldo, avoid: kredit }
+    da: { preferred: AI-saldo, avoid: kredit }
+  - term: top up
+    meaning: Adding money to the AI balance with PayPal (97.11), the button "Top up" and "a top-up"; it replaced buying credit packs.
+    nl: { preferred: opwaarderen, notes: 'a top-up: opwaardering' }
+    de: { preferred: aufladen, notes: 'a top-up: Aufladung' }
+    es: { preferred: recargar, notes: 'a top-up: recarga' }
+    fr: { preferred: recharger, notes: 'a top-up: recharge' }
+    nb: { preferred: fyll på, avoid: kjøp, notes: 'a top-up: påfylling' }
+    sv: { preferred: fyll på, avoid: köp, notes: 'a top-up: påfyllning' }
+    da: { preferred: tank op, notes: 'a top-up: optankning' }
   - term: widget
     meaning: A custom or built-in piece of content (a clock, a graph, a button) shown in a tile.
     nl: { preferred: widget }
@@ -418,6 +427,8 @@ terms:
       - account.configImport.syncingDetail
       - account.importDialog.reading
       - editor.timelineValues.loadingTitle
+      # Tiledash AI reading up on how something works.
+      - assistant.host.readGuide
       # A meter's register reading: Zählerstand, meterstand, index du compteur.
       - widgets.builtin.theMeterSReading
     nl: { preferred: meetwaarde }
@@ -458,7 +469,7 @@ terms:
         showcase.site.aboutModels,
         # What goes when a Homey is removed (its floor plans among it).
         account.removeHomey.body,
-        # A credit spent on a picture of a floor plan (F20).
+        # The price of a picture of a floor plan, spent from the AI balance (F20).
         account.houseCredits.spendFloorPlan,
         # A Floor plan tile's live plan, beside its picture (F20).
         editor.configSections.live,
@@ -632,7 +643,15 @@ terms:
     da: { preferred: [stak, stable] }
   - term: summary
     meaning: The small live figures beside a dashboard's or heading's name (lights on, power, average temperature).
-    except: [community.listing.*, community.publishing.fieldSummary, community.drafts.*]
+    # Tiledash AI's two-line summary of a chat is a plain summary, not these figures.
+    except:
+      [
+        community.listing.*,
+        community.publishing.fieldSummary,
+        community.drafts.*,
+        assistant.*,
+        account.tiledashAi.*,
+      ]
     nl: { preferred: samenvatting }
     de: { preferred: Übersicht }
     es: { preferred: resumen }

@@ -4506,14 +4506,14 @@
     "reviewed": false
   },
   "editor.housePrompt.balance": {
-    "text": "{count, plural, one {Je hebt # credit} other {Je hebt # credits}}",
-    "source": "3051c63f2f",
+    "text": "Je hebt {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.housePrompt.buy": {
-    "text": "Credits kopen",
-    "source": "fd70f8c19e",
+    "text": "Opwaarderen",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -4590,8 +4590,8 @@
     "reviewed": false
   },
   "editor.housePrompt.generate": {
-    "text": "Genereren · 1 credit",
-    "source": "fb5d0a2016",
+    "text": "Genereren · {cost}",
+    "source": "e269d61989",
     "by": "ai",
     "reviewed": false
   },
@@ -4644,8 +4644,8 @@
     "reviewed": false
   },
   "editor.housePrompt.makeHereHint": {
-    "text": "{photo, select, yes {Met deze prompt en jouw foto’s. De plekken worden voor je geplaatst, en mislukt het, dan krijg je jouw credit terug.} other {Met deze prompt. De plekken worden voor je geplaatst, en mislukt het, dan krijg je jouw credit terug.}}",
-    "source": "33b6e49b12",
+    "text": "{photo, select, yes {Met deze prompt en jouw foto’s. De plekken worden voor je geplaatst, en een mislukte poging kost niets.} other {Met deze prompt. De plekken worden voor je geplaatst, en een mislukte poging kost niets.}}",
+    "source": "c998fc8767",
     "by": "ai",
     "reviewed": false
   },
@@ -12144,26 +12144,26 @@
     "reviewed": false
   },
   "editor.wallpaperMake.again": {
-    "text": "{count, plural, one {Opnieuw · # credit} other {Opnieuw · # credits}}",
-    "source": "4f71d711be",
+    "text": "Opnieuw · {cost}",
+    "source": "78928d9455",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.balance": {
-    "text": "{count, plural, one {Je hebt # credit} other {Je hebt # credits}}",
-    "source": "3051c63f2f",
+    "text": "Je hebt {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.buy": {
-    "text": "Credits kopen",
-    "source": "fd70f8c19e",
+    "text": "Opwaarderen",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.failed": {
-    "text": "{why, select, refused {Het beeldmodel heeft deze geweigerd. Jouw credits zijn terug.} busy {Er wordt al een achtergrondafbeelding gemaakt. Probeer het opnieuw als die klaar is.} other {Dit is niet gelukt. Jouw credits zijn terug.}}",
-    "source": "4ad8d9d92e",
+    "text": "{why, select, refused {Het beeldmodel heeft deze geweigerd. Je hebt het bedrag terug.} busy {Er wordt al een achtergrondafbeelding gemaakt. Probeer het opnieuw als die klaar is.} other {Dit is niet gelukt. Je hebt het bedrag terug.}}",
+    "source": "90505ed096",
     "by": "ai",
     "reviewed": false
   },
@@ -12228,8 +12228,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.makeIt": {
-    "text": "{count, plural, one {Maken · # credit} other {Maken · # credits}}",
-    "source": "f129ef57ad",
+    "text": "Maken · {cost}",
+    "source": "998d7f0dbd",
     "by": "ai",
     "reviewed": false
   },
@@ -12246,8 +12246,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.noCredits": {
-    "text": "Het kost {cost} credits, en je hebt er {count}.",
-    "source": "102f864c21",
+    "text": "Het kost {cost} en jouw AI-tegoed is {balance}.",
+    "source": "69e9a0e4ae",
     "by": "ai",
     "reviewed": false
   },

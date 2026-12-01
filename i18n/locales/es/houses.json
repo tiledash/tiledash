@@ -420,8 +420,8 @@
     "reviewed": false
   },
   "houses.generation.another": {
-    "text": "Retocar o rehacer · 1 crédito",
-    "source": "042333f719",
+    "text": "Retocar o rehacer · {cost}",
+    "source": "1bc5cdc309",
     "by": "ai",
     "reviewed": false
   },
@@ -438,8 +438,8 @@
     "reviewed": false
   },
   "houses.generation.credits": {
-    "text": "{count, plural, one {# crédito} other {# créditos}}",
-    "source": "558299e91d",
+    "text": "{balance}",
+    "source": "445811fdd9",
     "by": "ai",
     "reviewed": false
   },
@@ -468,8 +468,8 @@
     "reviewed": false
   },
   "houses.generation.failedText": {
-    "text": "{status, select, refused {El modelo de imagen no quiso crearla con esta foto o este prompt. Recuperas tu crédito.} other {Algo falló al crearla. Recuperas tu crédito.}}",
-    "source": "2949a0112d",
+    "text": "{status, select, refused {El modelo de imagen no quiso crearla con esta foto o este prompt. Te devolvimos lo que costó.} other {Algo falló al crearla. Te devolvimos lo que costó.}}",
+    "source": "d676a88343",
     "by": "ai",
     "reviewed": false
   },
@@ -480,8 +480,8 @@
     "reviewed": false
   },
   "houses.generation.givenBack": {
-    "text": "Tiledash te devolvió el crédito: {reason}",
-    "source": "13905f70c5",
+    "text": "Tiledash te devolvió lo que costó: {reason}",
+    "source": "e145d6295f",
     "by": "ai",
     "reviewed": false
   },
@@ -570,8 +570,8 @@
     "reviewed": false
   },
   "houses.generation.thanks": {
-    "text": "Gracias. Revisamos cada «no me gusta»; si la imagen falló por nuestra culpa, te devolvemos el crédito.",
-    "source": "4d9b730af0",
+    "text": "Gracias. Revisamos cada «no me gusta»; si la imagen falló por nuestra culpa, te devolvemos lo que costó.",
+    "source": "7137bae903",
     "by": "ai",
     "reviewed": false
   },
@@ -600,8 +600,8 @@
     "reviewed": false
   },
   "houses.generation.wayCost": {
-    "text": "1 crédito · tienes {count}",
-    "source": "5c0514d1cf",
+    "text": "{cost} · tienes {balance}",
+    "source": "2ff527badc",
     "by": "ai",
     "reviewed": false
   },

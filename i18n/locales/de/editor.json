@@ -4506,14 +4506,14 @@
     "reviewed": false
   },
   "editor.housePrompt.balance": {
-    "text": "{count, plural, one {Sie haben # Credit} other {Sie haben # Credits}}",
-    "source": "3051c63f2f",
+    "text": "Sie haben {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.housePrompt.buy": {
-    "text": "Credits kaufen",
-    "source": "fd70f8c19e",
+    "text": "Aufladen",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -4590,8 +4590,8 @@
     "reviewed": false
   },
   "editor.housePrompt.generate": {
-    "text": "Erstellen · 1 Credit",
-    "source": "fb5d0a2016",
+    "text": "Erstellen · {cost}",
+    "source": "e269d61989",
     "by": "ai",
     "reviewed": false
   },
@@ -4644,8 +4644,8 @@
     "reviewed": false
   },
   "editor.housePrompt.makeHereHint": {
-    "text": "{photo, select, yes {Mit diesem Prompt und Ihren Fotos. Die Stellen werden für Sie platziert; geht es schief, erhalten Sie den Credit zurück.} other {Mit diesem Prompt. Die Stellen werden für Sie platziert; geht es schief, erhalten Sie den Credit zurück.}}",
-    "source": "33b6e49b12",
+    "text": "{photo, select, yes {Mit diesem Prompt und Ihren Fotos. Die Stellen werden für Sie platziert; ein Fehlversuch kostet nichts.} other {Mit diesem Prompt. Die Stellen werden für Sie platziert; ein Fehlversuch kostet nichts.}}",
+    "source": "c998fc8767",
     "by": "ai",
     "reviewed": false
   },
@@ -12144,26 +12144,26 @@
     "reviewed": false
   },
   "editor.wallpaperMake.again": {
-    "text": "{count, plural, one {Neuer Versuch · # Credit} other {Neuer Versuch · # Credits}}",
-    "source": "4f71d711be",
+    "text": "Neuer Versuch · {cost}",
+    "source": "78928d9455",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.balance": {
-    "text": "{count, plural, one {Sie haben # Credit} other {Sie haben # Credits}}",
-    "source": "3051c63f2f",
+    "text": "Sie haben {balance}",
+    "source": "0f190a740e",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.buy": {
-    "text": "Credits kaufen",
-    "source": "fd70f8c19e",
+    "text": "Aufladen",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "editor.wallpaperMake.failed": {
-    "text": "{why, select, refused {Das Bildmodell hat dies abgelehnt. Ihre Credits wurden zurückgebucht.} busy {Es wird bereits ein Hintergrundbild erstellt. Versuchen Sie es danach erneut.} other {Das hat nicht geklappt. Ihre Credits wurden zurückgebucht.}}",
-    "source": "4ad8d9d92e",
+    "text": "{why, select, refused {Das Bildmodell hat dies abgelehnt. Der Betrag wurde zurückgebucht.} busy {Es wird bereits ein Hintergrundbild erstellt. Versuchen Sie es danach erneut.} other {Das hat nicht geklappt. Der Betrag wurde zurückgebucht.}}",
+    "source": "90505ed096",
     "by": "ai",
     "reviewed": false
   },
@@ -12228,8 +12228,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.makeIt": {
-    "text": "{count, plural, one {Erstellen · # Credit} other {Erstellen · # Credits}}",
-    "source": "f129ef57ad",
+    "text": "Erstellen · {cost}",
+    "source": "998d7f0dbd",
     "by": "ai",
     "reviewed": false
   },
@@ -12246,8 +12246,8 @@
     "reviewed": false
   },
   "editor.wallpaperMake.noCredits": {
-    "text": "Dafür sind {cost} Credits nötig, Sie haben {count}.",
-    "source": "102f864c21",
+    "text": "Es kostet {cost}, Ihr KI-Guthaben beträgt {balance}.",
+    "source": "69e9a0e4ae",
     "by": "ai",
     "reviewed": false
   },

@@ -1,0 +1,680 @@
+{
+  "assistant.host.changeAdded": {
+    "en": "{count, plural, one {Added a tile} other {Added # tiles}}",
+    "context": "On a change card in the chat, what the assistant did to a dashboard; shown with the next ones, separated by a dot.",
+    "params": {
+      "count": "How many tiles it added."
+    },
+    "maxLength": 40,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.changeChanged": {
+    "en": "{count, plural, one {Changed a tile} other {Changed # tiles}}",
+    "context": "On a change card in the chat, what the assistant did to a dashboard.",
+    "params": {
+      "count": "How many tiles it changed."
+    },
+    "maxLength": 40,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.changeDashboard": {
+    "en": "Changing the dashboard",
+    "context": "A quiet row in the chat: the assistant changes or makes a dashboard.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.changeOptions": {
+    "en": "Changed its name or options",
+    "context": "On a change card in the chat: the assistant changed the dashboard’s own name, icon, theme or options.",
+    "maxLength": 40,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.changeOther": {
+    "en": "Making a change",
+    "context": "A quiet row in the chat: the assistant changes a widget, theme or something else.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.changeRemoved": {
+    "en": "{count, plural, one {Removed a tile} other {Removed # tiles}}",
+    "context": "On a change card in the chat, what the assistant did to a dashboard.",
+    "params": {
+      "count": "How many tiles it removed."
+    },
+    "maxLength": 40,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.changedSince": {
+    "en": "The dashboard changed since, so it wasn’t undone. Its History still has the version from before.",
+    "context": "Message after pressing Undo on a change card, when the dashboard was changed again later. History is the dashboard’s list of earlier versions.",
+    "maxLength": 140,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.confirmDelete": {
+    "en": "Delete one of your {kind, select, widget {widgets} partial {partials} theme {themes} model {3D models} device {test devices} other {items}} for good",
+    "context": "On a card in the chat where the assistant asks permission before it deletes something; the person answers Allow or Don’t.",
+    "params": {
+      "kind": "What it deletes: widget, partial, theme, model, device or something else."
+    },
+    "maxLength": 90,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.confirmDeleteDashboard": {
+    "en": "Delete this dashboard. It stays in Recently deleted for 7 days.",
+    "context": "On a card in the chat where the assistant asks permission before it deletes a dashboard; the person answers Allow or Don’t. Recently deleted is the list in the app where deleted dashboards can be brought back.",
+    "maxLength": 90,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.confirmInstall": {
+    "en": "Install an item from the Community",
+    "context": "On a card in the chat where the assistant asks permission before installing a widget or theme from the Community.",
+    "maxLength": 90,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.confirmPublish": {
+    "en": "Publish your 3D model on the Community",
+    "context": "On a card in the chat where the assistant asks permission before publishing the person’s 3D model for everyone.",
+    "maxLength": 90,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.confirmSidebar": {
+    "en": "Reorganise your sidebar",
+    "context": "On a card in the chat where the assistant asks permission before moving dashboards into other folders in the sidebar.",
+    "maxLength": 90,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.deleteFailed": {
+    "en": "That chat couldn’t be deleted. Try again.",
+    "context": "Message when deleting a chat from the list of earlier chats failed.",
+    "maxLength": 80,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.deletedDashboard": {
+    "en": "Dashboard deleted",
+    "context": "On a change card in the chat: what the assistant did was delete a dashboard (it can be undone).",
+    "maxLength": 60,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.failed": {
+    "en": "Something went wrong. Try again, or start a new chat.",
+    "context": "Error in the chat when a reply failed for another reason.",
+    "maxLength": 120,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.failedBusy": {
+    "en": "The model is very busy right now. Try again in a minute.",
+    "context": "Error in the chat: the AI provider answered that it is overloaded.",
+    "maxLength": 120,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.failedKey": {
+    "en": "The API key was refused. Check it in Settings › AI assistants.",
+    "context": "Error in the chat: the person’s own Anthropic or OpenAI key did not work. Settings › AI assistants is a place in the app.",
+    "maxLength": 120,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.newDashboard": {
+    "en": "A new dashboard",
+    "context": "On a change card in the chat: what the assistant did was make a new dashboard.",
+    "maxLength": 60,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.noKey": {
+    "en": "This chat runs on your own key, and there isn’t one yet. Add it in Settings › AI assistants.",
+    "context": "Error in the chat: the person picked paying with their own Anthropic or OpenAI key but never added one. Settings › AI assistants is a place in the app.",
+    "maxLength": 140,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.openPage": {
+    "en": "Opening the page",
+    "context": "A quiet row in the chat: the assistant takes the person to another page of the app.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.paused": {
+    "en": "Tiledash AI is paused right now.",
+    "context": "Error in the chat: the assistant is switched off by Tiledash for the moment.",
+    "maxLength": 120,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.readCommunity": {
+    "en": "Searching the Community",
+    "context": "A quiet row in the chat: the assistant searches the Community, Tiledash’s shared library of widgets and themes.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.readDashboard": {
+    "en": "Looking at the dashboard",
+    "context": "A quiet row in the chat: the assistant is reading one of the person’s dashboards.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.readDevices": {
+    "en": "Looking at your devices",
+    "context": "A quiet row in the chat: the assistant is reading the person’s smart home devices.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.readFloorPlan": {
+    "en": "Looking at your floor plan",
+    "context": "A quiet row in the chat: the assistant reads the person’s floor plan or 3D models.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.readGuide": {
+    "en": "Reading up on how it works",
+    "context": "A quiet row in the chat: the assistant reads Tiledash’s own guide on dashboards, widgets or themes before changing something.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.readOther": {
+    "en": "Looking something up",
+    "context": "A quiet row in the chat: the assistant reads something else in the app.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.readThemes": {
+    "en": "Looking at your themes",
+    "context": "A quiet row in the chat: the assistant reads the person’s themes.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.readWidgets": {
+    "en": "Looking at your widgets",
+    "context": "A quiet row in the chat: the assistant reads the person’s own widgets.",
+    "maxLength": 50,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.running": {
+    "en": "This chat is answering in another window.",
+    "context": "Error in the chat: the same conversation is already busy on another device or tab.",
+    "maxLength": 120,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.tooMany": {
+    "en": "That’s a lot of messages. Try again in a little while.",
+    "context": "Error in the chat: the person sent too many messages in a short time.",
+    "maxLength": 120,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.undone": {
+    "en": "{name} is back as it was",
+    "context": "Short message after Undo put a dashboard back.",
+    "params": {
+      "name": "The dashboard’s name."
+    },
+    "maxLength": 60,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.host.untitled": {
+    "en": "A new chat",
+    "context": "Title of an earlier chat in the chat history before it got a title of its own.",
+    "maxLength": 40,
+    "file": "apps/web/src/assistant/assistantHost.messages.ts"
+  },
+  "assistant.panel.allow": {
+    "en": "Allow",
+    "context": "Button on the assistant’s permission card: go ahead.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.allowed": {
+    "en": "Allowed",
+    "context": "Small label on a permission card after the person allowed it.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.applied": {
+    "en": "Applied",
+    "context": "Small label on a floor plan draft card after it was applied.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.apply": {
+    "en": "Apply",
+    "context": "Button on a floor plan draft card that puts the draft on the real floor plan.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.back": {
+    "en": "Back to the chat",
+    "context": "Button at the top of the list of earlier chats that goes back to the open one.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.balance": {
+    "en": "{amount} left",
+    "context": "Chip in the chat’s header: how much of the AI balance the person has left, such as \"€4.85 left\".",
+    "params": {
+      "amount": "An amount of money, such as \"€4.85\"."
+    },
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.button": {
+    "en": "Tiledash AI",
+    "context": "The button in the sidebar and the phone’s top bar that opens the chat.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.changedDashboard": {
+    "en": "Changed {name}",
+    "context": "Title of a card in the chat after the assistant changed a dashboard, widget or theme.",
+    "params": {
+      "name": "The name of what was changed."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.chatCost": {
+    "en": "{amount} for this chat",
+    "context": "Next to that line, after a dot: what the whole chat has cost until now, such as \"€0.21 for this chat\".",
+    "params": {
+      "amount": "An amount of money, such as \"€0.21\"."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.close": {
+    "en": "Close the chat",
+    "context": "Spoken label of the button that closes the chat panel.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.confirmTitle": {
+    "en": "May I?",
+    "context": "Title of a card where the assistant asks permission before doing something that can’t simply be undone, such as deleting.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.continue": {
+    "en": "Continue",
+    "context": "Button on that card after topping up: the chat picks up where it stopped.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.deleteAsk": {
+    "en": "Delete this chat?",
+    "context": "Asked in place of a chat in the list of earlier chats after its bin button was pressed.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.deleteChat": {
+    "en": "Delete chat",
+    "context": "Label of the bin button on a chat in the list of earlier chats (read out, not shown).",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.deleteNo": {
+    "en": "Keep",
+    "context": "Button that keeps the chat, after Delete this chat?",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.deleteYes": {
+    "en": "Delete",
+    "context": "Button that deletes the chat for good, after Delete this chat?",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.denied": {
+    "en": "Not allowed",
+    "context": "Small label on a permission card after the person said no.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.deny": {
+    "en": "Don’t",
+    "context": "Button on the assistant’s permission card: don’t do it.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.discard": {
+    "en": "Discard",
+    "context": "Button on a floor plan draft card that throws the draft away.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.discarded": {
+    "en": "Discarded",
+    "context": "Small label on a floor plan draft card after it was thrown away.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.draftTitle": {
+    "en": "Draft: {name}",
+    "context": "Title of a card with a picture of a floor plan the assistant drew as a draft, not applied yet.",
+    "params": {
+      "name": "The floor plan’s name."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.gone": {
+    "en": "{name} was deleted since. You can still carry on here.",
+    "context": "Line at the top of an earlier chat whose dashboard or item no longer exists.",
+    "params": {
+      "name": "The dashboard’s or item’s name."
+    },
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.hintBody": {
+    "en": "Ask Tiledash AI for a tile or a whole dashboard. It changes the page you have open, and Undo puts it back. Your first few messages are on us.",
+    "context": "Text of that one-time tip.",
+    "maxLength": 160,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.hintDismiss": {
+    "en": "Got it",
+    "context": "Button in that tip that closes it.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.hintShow": {
+    "en": "Try it",
+    "context": "Button in that tip that opens the chat.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.hintTitle": {
+    "en": "Build it by chatting",
+    "context": "Title of a one-time tip pointing at the new Tiledash AI button: you can ask the assistant to build dashboards.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.history": {
+    "en": "Earlier chats",
+    "context": "Button in the chat’s header that shows the list of earlier conversations.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.historyEmpty": {
+    "en": "No earlier chats yet. They are kept for 90 days.",
+    "context": "Shown in the list of earlier chats when there are none.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.historyKept": {
+    "en": "Chats are kept for 90 days after their last message, or until you delete them.",
+    "context": "Small line under the list of earlier chats.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.model": {
+    "en": "Model",
+    "context": "Label of the picker under the message box that chooses which AI model answers.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.name": {
+    "en": "Tiledash AI",
+    "context": "Name of the AI assistant, at the top of its chat panel. Keep it as it is.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.newChat": {
+    "en": "New chat",
+    "context": "Button in the chat’s header that starts a new, empty conversation.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.onPage": {
+    "en": "On {name}",
+    "context": "Small line under the assistant’s name: the page the chat is about now, such as \"On Living room\" for a dashboard.",
+    "params": {
+      "name": "The name of the dashboard, widget, theme or page that is open."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.onYourKey": {
+    "en": "On your key",
+    "context": "Next to a model in the picker when the chat runs on the person’s own API key: it costs them nothing at Tiledash.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.outBody": {
+    "en": "I stopped before the next step, so nothing is half done. Top up and I’ll carry on where I was.",
+    "context": "Text on that card, in the assistant’s voice.",
+    "maxLength": 140,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.outLabel": {
+    "en": "Balance too low",
+    "context": "Label on an earlier chat that stopped when the AI balance ran short.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.outTitle": {
+    "en": "AI balance too low",
+    "context": "Title of the card where the chat stopped because too little of the person’s AI balance is left for the next step.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.ownKey": {
+    "en": "Your {provider} key",
+    "context": "Chip in the chat’s header instead of the balance when the chat runs on the person’s own API key, such as \"Your Anthropic key\".",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 26,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.packsLabel": {
+    "en": "Amount",
+    "context": "Spoken label of the choice between the amounts to add to the AI balance, on the chat’s card where the balance ran short (a radio group).",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.partlyUndone": {
+    "en": "Undone, except tiles you changed since",
+    "context": "Small label on a change card when Undo left tiles alone that the person had changed by hand after the assistant.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.payCredits": {
+    "en": "AI balance",
+    "context": "Choice in the model picker: the chat is paid from the person’s AI balance.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.payKey": {
+    "en": "Your {provider} key",
+    "context": "Choice in the model picker: the chat runs on the person’s own API key.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 26,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.payWith": {
+    "en": "Pay with",
+    "context": "Heading in the model picker above the choice of what pays for the chat.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.perMessage": {
+    "en": "≈ {amount} a message",
+    "context": "Next to each model in the picker: roughly what one message costs, such as \"≈ €0.03 a message\".",
+    "params": {
+      "amount": "An amount of money, such as \"€0.03\"."
+    },
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.placeholder": {
+    "en": "Ask for a tile, a dashboard, a change…",
+    "context": "Grey hint in the empty message box at the bottom of the chat.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.privacy": {
+    "en": "Your messages go to {provider} to be answered. Tiledash keeps a two-line summary without names that our admins can read; the chat itself only you.",
+    "context": "Small print under an empty chat, shown until the first message: where messages go and what Tiledash keeps.",
+    "params": {
+      "provider": "Anthropic or OpenAI."
+    },
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.proLink": {
+    "en": "See Pro",
+    "context": "Link on that card to the page about the Pro plan.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.proTitle": {
+    "en": "That needs Pro",
+    "context": "Title of a card when the assistant ran into something only the paid Pro plan can do.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.redo": {
+    "en": "Redo",
+    "context": "Button on a change card after Undo, that makes the assistant’s change again.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.send": {
+    "en": "Send",
+    "context": "Spoken label of the button that sends the typed message.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.settings": {
+    "en": "AI settings",
+    "context": "Button in the chat’s header that opens Tiledash AI’s settings: how it is paid, the model, own keys and topping up the AI balance.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.spent": {
+    "en": "{amount}",
+    "context": "In the list of earlier chats: what a chat cost, such as \"€0.42\". Keep it the amount alone unless your language needs more.",
+    "params": {
+      "amount": "An amount of money, such as \"€0.42\"."
+    },
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.stay": {
+    "en": "Stay here",
+    "context": "Button that keeps the page as it is and carries on in the chat.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.stepRunning": {
+    "en": "Working…",
+    "context": "Spoken text of a step that is still running, for screen readers.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.stop": {
+    "en": "Stop",
+    "context": "Button that stops the assistant while it is answering or working. What it already changed stays.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.switch": {
+    "en": "Switch",
+    "context": "Button that opens the dashboard or item the earlier chat was about.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.switchBody": {
+    "en": "Switch to it to carry on where you left off?",
+    "context": "Line under that question.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.switchTitle": {
+    "en": "This chat was about {name}",
+    "context": "Question at the top of an earlier chat that was about another dashboard or item than the open page.",
+    "params": {
+      "name": "The dashboard’s or item’s name."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.turnCost": {
+    "en": "{amount} for this answer",
+    "context": "Small line under an answer in the chat: what that answer cost from the AI balance, such as \"€0.04 for this answer\".",
+    "params": {
+      "amount": "An amount of money, such as \"€0.04\"."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.undo": {
+    "en": "Undo",
+    "context": "Button on a change card that puts back how it was before the assistant’s change.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.undone": {
+    "en": "Undone",
+    "context": "Small label on a change card after its change was undone.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.useKey": {
+    "en": "Use your own key",
+    "context": "Link on that card to Settings, where the person can add their own API key instead.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.waitingOnYou": {
+    "en": "Waiting on you",
+    "context": "Label on an earlier chat that stopped to ask permission.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.welcomeBody": {
+    "en": "I can build and change your dashboards, widgets and themes. Every change can be undone, and I ask before I delete anything.",
+    "context": "Line under the heading of an empty chat: what the assistant can do, in its own voice.",
+    "maxLength": 170,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.panel.welcomeTitle": {
+    "en": "What shall we make?",
+    "context": "Heading of an empty chat, above a few suggested things to ask. Friendly, short.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.starters.dashboardPhone": {
+    "en": "Make this dashboard work on my phone",
+    "context": "Suggested first message in an empty chat opened on a dashboard.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.starters.dashboardTidy": {
+    "en": "Tidy it up: group the lights by room",
+    "context": "Suggested first message in an empty chat opened on a dashboard.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.starters.dashboardTile": {
+    "en": "Add a weather tile at the top",
+    "context": "Suggested first message in an empty chat opened on a dashboard.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.starters.newEnergy": {
+    "en": "Build me an energy dashboard",
+    "context": "Suggested first message in an empty chat opened on a page that isn’t a dashboard.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.starters.themeChange": {
+    "en": "Make this theme warmer for the evening",
+    "context": "Suggested first message in an empty chat opened in the theme editor.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  },
+  "assistant.starters.widgetChange": {
+    "en": "Show the last 24 hours as a small chart",
+    "context": "Suggested first message in an empty chat opened in the widget editor.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant/AssistantPanel.messages.ts"
+  }
+}

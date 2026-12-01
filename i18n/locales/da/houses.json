@@ -420,8 +420,8 @@
     "reviewed": false
   },
   "houses.generation.another": {
-    "text": "Forfin eller lav ny · 1 kredit",
-    "source": "042333f719",
+    "text": "Forfin eller lav ny · {cost}",
+    "source": "1bc5cdc309",
     "by": "ai",
     "reviewed": false
   },
@@ -438,8 +438,8 @@
     "reviewed": false
   },
   "houses.generation.credits": {
-    "text": "{count, plural, one {# kredit} other {# kreditter}}",
-    "source": "558299e91d",
+    "text": "{balance}",
+    "source": "445811fdd9",
     "by": "ai",
     "reviewed": false
   },
@@ -468,8 +468,8 @@
     "reviewed": false
   },
   "houses.generation.failedText": {
-    "text": "{status, select, refused {Billedmodellen ville ikke lave det ud fra dette foto eller denne prompt. Du har fået din kredit igen.} other {Noget gik galt da det blev lavet. Du har fået din kredit igen.}}",
-    "source": "2949a0112d",
+    "text": "{status, select, refused {Billedmodellen ville ikke lave det ud fra dette foto eller denne prompt. Du har fået beløbet tilbage.} other {Noget gik galt da det blev lavet. Du har fået beløbet tilbage.}}",
+    "source": "d676a88343",
     "by": "ai",
     "reviewed": false
   },
@@ -480,8 +480,8 @@
     "reviewed": false
   },
   "houses.generation.givenBack": {
-    "text": "Tiledash gav dig din kredit igen: {reason}",
-    "source": "13905f70c5",
+    "text": "Tiledash gav dig beløbet tilbage: {reason}",
+    "source": "e145d6295f",
     "by": "ai",
     "reviewed": false
   },
@@ -570,8 +570,8 @@
     "reviewed": false
   },
   "houses.generation.thanks": {
-    "text": "Tak. Vi ser på hver tommelfinger ned; når billedet er vores fejl, får du kreditten igen.",
-    "source": "4d9b730af0",
+    "text": "Tak. Vi ser på hver tommelfinger ned; når billedet er vores fejl, får du beløbet tilbage.",
+    "source": "7137bae903",
     "by": "ai",
     "reviewed": false
   },
@@ -600,8 +600,8 @@
     "reviewed": false
   },
   "houses.generation.wayCost": {
-    "text": "1 kredit · du har {count}",
-    "source": "5c0514d1cf",
+    "text": "{cost} · du har {balance}",
+    "source": "2ff527badc",
     "by": "ai",
     "reviewed": false
   },

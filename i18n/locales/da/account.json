@@ -431,6 +431,54 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.aiAssistantsTab.own": {
+    "text": "Din egen AI",
+    "source": "f8dad9a98a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiAssistantsTab.tabsLabel": {
+    "text": "Hvilken assistent",
+    "source": "3f550ebfff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiAssistantsTab.tiledash": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.back": {
+    "text": "Tilbage",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.now": {
+    "text": "Du har {amount} nu.",
+    "source": "f9c40f80b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.pay": {
+    "text": "Betal {amount}",
+    "source": "1ab5a76b5b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.pictures": {
+    "text": "{count, plural, one {Nok til # billede} other {Nok til # billeder}}",
+    "source": "40cb0767c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.title": {
+    "text": "Tank op på din AI-saldo",
+    "source": "ab0d4ec226",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.alertRules.always": {
     "text": "Altid",
     "source": "de9f057a47",
@@ -1362,26 +1410,26 @@
     "reviewed": false
   },
   "account.creditActions.added": {
-    "text": "{count, plural, one {# kredit tilføjet} other {# kreditter tilføjet}}",
-    "source": "da0ab87927",
+    "text": "{amount} er sat ind på din AI-saldo",
+    "source": "95df63a9e9",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.addedBody": {
-    "text": "Du har nu {balance, plural, one {# kredit} other {# kreditter}}.",
-    "source": "80d748cd44",
+    "text": "Du har nu {balance}.",
+    "source": "2d55a5736f",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.captureFailed": {
-    "text": "Vi kunne ikke tilføje dine kreditter endnu",
-    "source": "d54425dbcc",
+    "text": "Vi kunne ikke tilføje din optankning endnu",
+    "source": "0eb6feeef2",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.captureFailedBody": {
-    "text": "Hvis PayPal har trukket betalingen, vises kreditterne her, så snart den er bekræftet.",
-    "source": "9a24a328fc",
+    "text": "Hvis PayPal har trukket betalingen, kommer den på din AI-saldo så snart PayPal bekræfter den.",
+    "source": "e2889f69d9",
     "by": "ai",
     "reviewed": false
   },
@@ -1410,14 +1458,26 @@
     "reviewed": false
   },
   "account.creditActions.notPaidBody": {
-    "text": "Ingen kreditter tilføjet, og du blev ikke trukket for dem. Prøv igen, eller betal på en anden måde hos PayPal.",
-    "source": "7a2c91de3f",
+    "text": "Intet blev tilføjet, og du blev ikke trukket. Prøv igen, eller betal på en anden måde hos PayPal.",
+    "source": "12530c4a46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.creditActions.pending": {
+    "text": "PayPal tjekker stadig din betaling",
+    "source": "9b2db9d61d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.creditActions.pendingBody": {
+    "text": "Din AI-saldo stiger, så snart den er gået igennem. Du behøver ikke gøre noget.",
+    "source": "931952dedc",
     "by": "ai",
     "reviewed": false
   },
   "account.creditActions.startFailed": {
-    "text": "Kunne ikke starte dit køb",
-    "source": "c69deddbef",
+    "text": "Kunne ikke starte din optankning",
+    "source": "aa9c9abc71",
     "by": "ai",
     "reviewed": false
   },
@@ -1428,8 +1488,8 @@
     "reviewed": false
   },
   "account.creditActions.unavailable": {
-    "text": "Køb af kreditter er ikke muligt her.",
-    "source": "9fc687d123",
+    "text": "Det er ikke muligt at tanke op her.",
+    "source": "865d83533c",
     "by": "ai",
     "reviewed": false
   },
@@ -2327,27 +2387,39 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.assistantChat": {
+    "text": "Tiledash AI: {title}",
+    "source": "52377a86bb",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.balance": {
-    "text": "{count, plural, one {# kredit} other {# kreditter}}",
-    "source": "558299e91d",
+    "text": "{amount} tilbage",
+    "source": "3152898f21",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buy": {
-    "text": "Køb kreditter",
-    "source": "fd70f8c19e",
+    "text": "Tank op",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buyBody": {
-    "text": "Én kredit laver et billede af en side af et hus eller en plantegning; et baggrundsbillede koster to. Et forsøg der mislykkes, giver sine kreditter tilbage. Kreditter udløber ikke.",
-    "source": "c8d7b89953",
+    "text": "En chatbesked koster et par cent, et billede {picture} og et baggrundsbillede {wallpaper}. Et mislykket forsøg koster intet. Din saldo udløber ikke.",
+    "source": "db2fc8fc57",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.buyBodyPictures": {
+    "text": "Et billede koster {picture} og et baggrundsbillede {wallpaper}. Et mislykket forsøg koster intet. Din saldo udløber ikke.",
+    "source": "8af156c58e",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.buyTitle": {
-    "text": "Køb kreditter",
-    "source": "fd70f8c19e",
+    "text": "Tank op",
+    "source": "79f52e0ce6",
     "by": "ai",
     "reviewed": false
   },
@@ -2376,20 +2448,26 @@
     "reviewed": false
   },
   "account.houseCredits.historyLabel": {
-    "text": "Kredithistorik",
-    "source": "a38ff6ae4a",
+    "text": "Saldohistorik",
+    "source": "b7e0abe9dd",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.intro": {
-    "text": "Til billeder lavet med AI: huse, plantegninger, baggrunde.",
-    "source": "7a1cc202e3",
+    "text": "Til Tiledash AI og billeder lavet med AI.",
+    "source": "0f9de08035",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.introPictures": {
+    "text": "Til billeder lavet med AI.",
+    "source": "c6fcfeeafe",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.noHistory": {
-    "text": "Ingen kreditter købt endnu. De vises her, når du gør.",
-    "source": "31d92d6bff",
+    "text": "Intet her endnu. Optankninger og forbrug vises her.",
+    "source": "1f62e2aff6",
     "by": "ai",
     "reviewed": false
   },
@@ -2400,38 +2478,20 @@
     "reviewed": false
   },
   "account.houseCredits.outTitle": {
-    "text": "Du har ikke flere kreditter",
-    "source": "e4abf11f7d",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.pack10": {
-    "text": "Et hus, for og bag, med et par forsøg",
-    "source": "d11453eb55",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.pack25": {
-    "text": "Et par huse, eller alle stilarter",
-    "source": "5117f189da",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.houseCredits.packCredits": {
-    "text": "{count, plural, one {# kredit} other {# kreditter}}",
-    "source": "558299e91d",
+    "text": "Din AI-saldo er tom",
+    "source": "f722d2ffd9",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.packsLabel": {
-    "text": "Pakke",
-    "source": "80dc21673e",
+    "text": "Beløb",
+    "source": "49e96d7cdf",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.purchase": {
-    "text": "Købt {count, plural, one {# kredit} other {# kreditter}} · PayPal",
-    "source": "08da9e8989",
+    "text": "Tanket op · PayPal",
+    "source": "b70830fb48",
     "by": "ai",
     "reviewed": false
   },
@@ -2466,8 +2526,8 @@
     "reviewed": false
   },
   "account.houseCredits.title": {
-    "text": "AI-kreditter",
-    "source": "75813321db",
+    "text": "AI-saldo",
+    "source": "5e7a5772db",
     "by": "ai",
     "reviewed": false
   },
@@ -2478,14 +2538,14 @@
     "reviewed": false
   },
   "account.houseCredits.trial": {
-    "text": "Din prøvekredit",
-    "source": "944d8f32ae",
+    "text": "Din startgave",
+    "source": "b24b6a9a47",
     "by": "ai",
     "reviewed": false
   },
   "account.houseCredits.unavailable": {
-    "text": "Køb af kreditter er ikke muligt her.",
-    "source": "9fc687d123",
+    "text": "Det er ikke muligt at tanke op her.",
+    "source": "865d83533c",
     "by": "ai",
     "reviewed": false
   },
@@ -5100,8 +5160,8 @@
     "reviewed": false
   },
   "account.plans.creditsToStart": {
-    "text": "{count} til start",
-    "source": "d19656560f",
+    "text": "{amount} til start",
+    "source": "08b264ef6f",
     "by": "ai",
     "reviewed": false
   },
@@ -5202,8 +5262,8 @@
     "reviewed": false
   },
   "account.plans.rowCredits": {
-    "text": "AI-kreditter",
-    "source": "75813321db",
+    "text": "AI-saldo",
+    "source": "5e7a5772db",
     "by": "ai",
     "reviewed": false
   },
@@ -6167,6 +6227,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.settingsPage.assistantsBalance": {
+    "text": "{amount} tilbage",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.settingsPage.calendarCount": {
     "text": "{count, plural, =0 {Ingen endnu} one {# kalender} other {# kalendere}}",
     "source": "36f6e12bc8",
@@ -6986,6 +7052,198 @@
   "account.supportAccess.week": {
     "text": "7 dage",
     "source": "7f920bb639",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.add": {
+    "text": "Tilføj nøgle",
+    "source": "12626d65b2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.balanceLeft": {
+    "text": "{amount} tilbage",
+    "source": "3152898f21",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.cancel": {
+    "text": "Annuller",
+    "source": "19766ed6cc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.check": {
+    "text": "Tjek og gem",
+    "source": "f7cb029ffe",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.checking": {
+    "text": "Tjekker med {provider}…",
+    "source": "c0def00b8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.confirmAction": {
+    "text": "Tilføj din {provider}-nøgle",
+    "source": "03faeb1e11",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.defaultModel": {
+    "text": "Nye chats starter med",
+    "source": "a2ce9e9710",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyBroken": {
+    "text": "Slutter på {last} · virker ikke længere",
+    "source": "c765d0b3c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyLabel": {
+    "text": "Din API-nøgle fra {provider}",
+    "source": "9a0fd8089f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyMissing": {
+    "text": "Ikke tilføjet",
+    "source": "2460c620be",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyOk": {
+    "text": "Slutter på {last} · tjekket {date}",
+    "source": "e2f7a057bf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keySafe": {
+    "text": "Nøgler gemmes krypteret, bruges kun til dine chats og vises aldrig igen, hverken for dig eller os. Når du tilføjer eller erstatter en, skal du logge ind igen.",
+    "source": "dd6b114e6d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.keyWhere": {
+    "text": "Lav en i din {provider}-konto under API keys.",
+    "source": "dd95ea55d9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.lead": {
+    "text": "Chatten ved siden af hver side, der bygger og ændrer dine dashboards sammen med dig. Betal fra din AI-saldo eller med din egen nøgle hos Anthropic eller OpenAI.",
+    "source": "a48af4c510",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.needsKey": {
+    "text": "Tilføj din {provider}-nøgle for at betale med den.",
+    "source": "ed431b7377",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payAnthropic": {
+    "text": "Anthropic-nøgle",
+    "source": "222569d107",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payCredits": {
+    "text": "AI-saldo",
+    "source": "5e7a5772db",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payCreditsNote": {
+    "text": "Hver besked koster et par cent fra din AI-saldo. Chatten viser hvad hvert svar kostede.",
+    "source": "c9591c070d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payKeyNote": {
+    "text": "Beskeder går til din egen {provider}-konto og koster dig dér; intet trækkes fra din AI-saldo. Et resumé på to linjer efter hver besked koster også en brøkdel af en cent.",
+    "source": "2e69e068e0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payOpenai": {
+    "text": "OpenAI-nøgle",
+    "source": "e5f618390a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.payWith": {
+    "text": "Betal med",
+    "source": "fbccc2394f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.refused": {
+    "text": "{provider} accepterede ikke nøglen. Tjek at den blev kopieret helt.",
+    "source": "74c2c25c57",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.remove": {
+    "text": "Fjern",
+    "source": "c3812fc4ac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.removed": {
+    "text": "Din {provider}-nøgle er fjernet",
+    "source": "a081a81066",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.replace": {
+    "text": "Erstat",
+    "source": "95e154398a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.saveFailed": {
+    "text": "Det blev ikke gemt. Prøv igen.",
+    "source": "f80e8d3eb4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.saved": {
+    "text": "Din {provider}-nøgle virker og er gemt",
+    "source": "2e5f277df5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.subscription": {
+    "text": "Betaler du allerede for Claude eller ChatGPT? Den bygger de samme ting fra din egen app, gratis her.",
+    "source": "ff852ce140",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.subscriptionLink": {
+    "text": "Forbind den under {tab}",
+    "source": "49e775567a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.title": {
+    "text": "Tiledash AI",
+    "source": "2dc49c8b77",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.topUp": {
+    "text": "Tank op",
+    "source": "79f52e0ce6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.tiledashAi.unchecked": {
+    "text": "Kunne ikke nå {provider} for at tjekke nøglen. Prøv igen om et minut.",
+    "source": "9b140bd325",
     "by": "ai",
     "reviewed": false
   },

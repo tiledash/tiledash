@@ -2730,8 +2730,8 @@
     "reviewed": false
   },
   "floorplans.picture.dayAndNight": {
-    "text": "Jour et nuit · 2 crédits",
-    "source": "3e9618f494",
+    "text": "Jour et nuit · {cost}",
+    "source": "90599f53fd",
     "by": "ai",
     "reviewed": false
   },
@@ -2742,8 +2742,8 @@
     "reviewed": false
   },
   "floorplans.picture.dayOnly": {
-    "text": "Jour · 1 crédit",
-    "source": "a19b2077fa",
+    "text": "Jour · {cost}",
+    "source": "850f094d3c",
     "by": "ai",
     "reviewed": false
   },
@@ -2766,14 +2766,14 @@
     "reviewed": false
   },
   "floorplans.picture.failed": {
-    "text": "{why, select, refused {Le modèle d’image a refusé celle-ci. Vos crédits vous sont rendus.} other {Celle-ci n’a pas abouti. Vos crédits vous sont rendus.}}",
-    "source": "ee3284cf6a",
+    "text": "{why, select, refused {Le modèle d’image a refusé celle-ci. Son prix vous est rendu.} other {Celle-ci n’a pas abouti. Son prix vous est rendu.}}",
+    "source": "6dcffd04a5",
     "by": "ai",
     "reviewed": false
   },
   "floorplans.picture.generate": {
-    "text": "{count, plural, one {Créer · # crédit} many {Créer · # crédits} other {Créer · # crédits}}",
-    "source": "f129ef57ad",
+    "text": "Créer · {cost}",
+    "source": "998d7f0dbd",
     "by": "ai",
     "reviewed": false
   },
@@ -2952,8 +2952,8 @@
     "reviewed": false
   },
   "floorplans.picture.single": {
-    "text": "Nuit · 1 crédit",
-    "source": "9476cb3dc5",
+    "text": "Nuit · {cost}",
+    "source": "d32e660953",
     "by": "ai",
     "reviewed": false
   },
