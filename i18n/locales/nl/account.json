@@ -845,6 +845,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.billingActions.invoiceFailed": {
+    "text": "De factuur kon niet worden gedownload",
+    "source": "dae1ff94ed",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveFailed": {
+    "text": "Stripe kon niet worden geopend",
+    "source": "ec644ee732",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveOutdated": {
+    "text": "De voorwaarden zijn gewijzigd. Herlaad de pagina en lees ze opnieuw.",
+    "source": "a5cd12d31c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveStopped": {
+    "text": "Je betaalt nog via PayPal",
+    "source": "7b4c721017",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveStoppedBody": {
+    "text": "Er is niets veranderd. Je kunt later overstappen naar Stripe.",
+    "source": "9c6aa737d0",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.billingActions.portalFailed": {
     "text": "De betaalpagina kon niet worden geopend",
     "source": "ea18685827",
@@ -2495,6 +2525,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.purchaseStripe": {
+    "text": "Opgewaardeerd · Stripe",
+    "source": "3f7f395780",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.refund": {
     "text": "Teruggenomen bij terugbetaling",
     "source": "9f328e652e",
@@ -2550,8 +2586,8 @@
     "reviewed": false
   },
   "account.houseCredits.vat": {
-    "text": "Prijzen inclusief btw. Je krijgt een betaalbewijs per e-mail.",
-    "source": "7cc3d193ff",
+    "text": "Er wordt geen btw gerekend. Je krijgt een betaalbewijs per e-mail.",
+    "source": "207f12bc64",
     "by": "ai",
     "reviewed": false
   },
@@ -2840,6 +2876,102 @@
   "account.importDialog.wallPanels": {
     "text": "Wandpanelen",
     "source": "bee64c8441",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.amount": {
+    "text": "Bedrag",
+    "source": "49e96d7cdf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.date": {
+    "text": "Datum",
+    "source": "99c40ab405",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsBody": {
+    "text": "De naam en het adres op jouw facturen en je betaalmethode wijzig je bij Stripe. Een wijziging geldt vanaf de volgende factuur; facturen die al zijn gemaakt, blijven zoals ze zijn.",
+    "source": "f6e22785d6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsButton": {
+    "text": "Wijzigen bij Stripe",
+    "source": "037a52c7ac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsTitle": {
+    "text": "Factuurgegevens",
+    "source": "7c928c715a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.download": {
+    "text": "Downloaden",
+    "source": "d6eafe8235",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.downloadLabel": {
+    "text": "Factuur {number} downloaden",
+    "source": "8e7b303567",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.intro": {
+    "text": "Een factuur voor elke betaling via Stripe, hier voor je bewaard.",
+    "source": "c2f83f7354",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.item": {
+    "text": "{what, select, month {Pro, maandelijks} year {Pro, jaarlijks} other {AI-tegoed}}",
+    "source": "5b81f430ed",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.none": {
+    "text": "Nog geen facturen. Elke betaling via Stripe krijgt er hier een.",
+    "source": "02c92c4efc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.number": {
+    "text": "Nummer",
+    "source": "bd82cf1669",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.paypalNote": {
+    "text": "Voor betalingen via PayPal staan de bewijzen in PayPal.",
+    "source": "d11ef05b46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.refunded": {
+    "text": "Terugbetaald: creditnota {number}",
+    "source": "36bd833675",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.refundedPart": {
+    "text": "{amount} terugbetaald: creditnota {number}",
+    "source": "7ee3be891a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.title": {
+    "text": "Facturen",
+    "source": "b803557509",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.what": {
+    "text": "Voor",
+    "source": "ca15ebc05a",
     "by": "ai",
     "reviewed": false
   },
@@ -3479,6 +3611,180 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.moveMail.checkoutNote": {
+    "text": "Er wordt vandaag niets afgeschreven. Je abonnement is via PayPal al betaald tot {date}; daarna schrijft Stripe {price} af.",
+    "source": "ea74b764e6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.hello": {
+    "text": "Hoi,",
+    "source": "bc50944723",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.helloName": {
+    "text": "Hoi {name},",
+    "source": "9f7b52b0f2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.moveLink": {
+    "text": "Zet je betaling hier over:",
+    "source": "f420c798c3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedBody": {
+    "text": "Jouw betaling voor Tiledash Pro loopt nu via Stripe. Je eerste betaling via Stripe is {price} op {date}, als je betaalde PayPal-periode afloopt. Er is vandaag niets afgeschreven.",
+    "source": "ab5db688c9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedPaypal": {
+    "text": "We hebben jouw PayPal-abonnement opgezegd, dus PayPal schrijft niets meer af. Pro loopt zonder onderbreking door.",
+    "source": "59f77268ab",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedSubject": {
+    "text": "Jouw Tiledash-betaling loopt nu via Stripe",
+    "source": "4ac68476fc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.planLink": {
+    "text": "Jouw plan en facturen staan op je planpagina:",
+    "source": "0b5dba505a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.price": {
+    "text": "{interval, select, month {{amount} per maand} other {{amount} per jaar}}",
+    "source": "a0b0efce1b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderBody": {
+    "text": "Vanaf {cutoff} verlengt PayPal geen Tiledash-abonnementen meer. Wil je Pro houden na je laatste PayPal-periode, zet je betaling dan over naar Stripe op je planpagina. Je betaalde PayPal-tijd blijft behouden en je betaalt dezelfde prijs.",
+    "source": "7f47d1e468",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderNothing": {
+    "text": "Stap je niet over, dan stopt Pro als je laatste PayPal-periode afloopt en gaat jouw account terug naar Free. Er wordt niets verwijderd.",
+    "source": "d9de1739f6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderSubject": {
+    "text": "Zet jouw Tiledash-betaling over naar Stripe",
+    "source": "06d8fba765",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.agree": {
+    "text": "Ik ga ermee akkoord dat ik voortaan alleen via Stripe betaal, vanaf {date}.",
+    "source": "03c698b0d8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.body": {
+    "text": "Vanaf <b>{cutoff}</b> verlengt PayPal geen Tiledash-abonnementen meer. Stap nu over en Pro loopt zonder onderbreking door: je betaalde PayPal-tijd blijft behouden en Stripe neemt het over voor dezelfde prijs.",
+    "source": "0cf9302d26",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.cancel": {
+    "text": "Niet nu",
+    "source": "a0e63d7c71",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.continue": {
+    "text": "Verder naar Stripe",
+    "source": "0c45ad0c9a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.dialogIntro": {
+    "text": "Dit verandert er:",
+    "source": "437b904750",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.dialogTitle": {
+    "text": "Zet jouw betaling over naar Stripe",
+    "source": "e4a7a7a724",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.lastDays": {
+    "text": "{days, plural, one {Overstappen kan nog # dag} other {Overstappen kan nog # dagen}}",
+    "source": "9ffa8b3b33",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.move": {
+    "text": "Overstappen naar Stripe",
+    "source": "d3527cf760",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.movedBody": {
+    "text": "Je eerste betaling via Stripe is {price} op {date}. Jouw PayPal-abonnement is opgezegd en PayPal schrijft niets meer af.",
+    "source": "c7fbf94e38",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.movedTitle": {
+    "text": "Jouw betaling loopt nu via Stripe",
+    "source": "817e85b1dc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointBreak": {
+    "text": "Pro loopt zonder onderbreking door.",
+    "source": "1281d5a6d6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointCancel": {
+    "text": "Zodra Stripe is ingesteld, zeggen we jouw PayPal-abonnement op. PayPal schrijft daarna niets meer af.",
+    "source": "29deac0fbd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointFirst": {
+    "text": "Je eerste betaling via Stripe is <b>{price} op {date}</b>, als je betaalde PayPal-periode afloopt. Vandaag wordt er niets afgeschreven.",
+    "source": "980ea0b820",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointOnly": {
+    "text": "Vanaf nu betaal je <b>alleen via Stripe</b>.",
+    "source": "e349e05dda",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.stopNote": {
+    "text": "Stop je bij Stripe, dan verandert er niets: PayPal loopt gewoon door en je kunt later overstappen.",
+    "source": "770d35a22f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.title": {
+    "text": "Zet jouw betaling over naar Stripe",
+    "source": "e4a7a7a724",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.ways": {
+    "text": "Met kaart, iDEAL, Bancontact, Apple Pay of Google Pay. Je facturen vind je hier.",
+    "source": "320f063e1f",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.alertsFailed": {
     "text": "De meldingsregels zijn niet opgeslagen",
     "source": "5a6d5aed36",
@@ -3602,12 +3908,6 @@
   "account.page.tryAgain": {
     "text": "Opnieuw proberen",
     "source": "d8b8392e2c",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.page.welcomePro": {
-    "text": "Welkom bij Pro",
-    "source": "86e148d1df",
     "by": "ai",
     "reviewed": false
   },
@@ -4733,6 +5033,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.checkoutCancelled": {
+    "text": "<b>Je hebt de betaling geannuleerd.</b> Er is niets betaald en je zit nog op Free.",
+    "source": "edb92d10e6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.checkoutSucceeded": {
+    "text": "<b>Welkom bij Pro.</b> Jouw betaling is gelukt.",
+    "source": "af3df3a1f8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.compareTitle": {
     "text": "De plannen naast elkaar",
     "source": "c129187e36",
@@ -4742,6 +5054,12 @@
   "account.plan.compareWhat": {
     "text": "Wat je krijgt",
     "source": "41a1acbef2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.dismiss": {
+    "text": "Sluiten",
+    "source": "7d9eb7acb1",
     "by": "ai",
     "reviewed": false
   },
@@ -4781,18 +5099,6 @@
     "by": "ai",
     "reviewed": false
   },
-  "account.plan.fullBody": {
-    "text": "Free heeft ruimte voor {free}; Pro voor {pro}, met jaren geschiedenis.",
-    "source": "ce96475d8e",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.plan.fullTitle": {
-    "text": "{what, select, recordings {Al jouw vastgelegde meetwaarden zijn in gebruik} other {Al jouw dashboards zijn in gebruik}}",
-    "source": "3ea2608a4c",
-    "by": "ai",
-    "reviewed": false
-  },
   "account.plan.given": {
     "text": "Van Tiledash gekregen: je betaalt niets.",
     "source": "dd5490aeb7",
@@ -4826,12 +5132,6 @@
   "account.plan.keepPro": {
     "text": "Pro houden",
     "source": "91328b86b8",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.plan.kept": {
-    "text": "Bewaart {kept}.",
-    "source": "e175e66115",
     "by": "ai",
     "reviewed": false
   },
@@ -4925,12 +5225,6 @@
     "by": "ai",
     "reviewed": false
   },
-  "account.plan.stripeManage": {
-    "text": "Facturen, jouw kaart, maandelijks of jaarlijks, en opzeggen: bij Stripe.",
-    "source": "16ec7d18cb",
-    "by": "ai",
-    "reviewed": false
-  },
   "account.plan.stripeNote": {
     "text": "Betaling via Stripe. Jouw kaart komt nooit bij Tiledash.",
     "source": "13d6abc447",
@@ -4986,8 +5280,8 @@
     "reviewed": false
   },
   "account.plan.vatIncluded": {
-    "text": "Inclusief btw.",
-    "source": "e043586caf",
+    "text": "Geen btw.",
+    "source": "45d2f49c38",
     "by": "ai",
     "reviewed": false
   },

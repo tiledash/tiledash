@@ -1643,6 +1643,15 @@
     "maxLength": 50,
     "file": "packages/ui/src/screens/store/storeManage.messages.ts"
   },
+  "community.manage.modelDevices": {
+    "en": "It is the 3D model of {devices}, which will then show it as gone.",
+    "context": "Uninstall dialog of a 3D model that devices use as their own model (such as a car shown as it): those devices then say their model is gone. After the line about floor plans.",
+    "params": {
+      "devices": "Their names, already joined as a list, such as \"Enyaq and Model Y\". Not translated."
+    },
+    "maxLength": 140,
+    "file": "packages/ui/src/screens/store/storeManage.messages.ts"
+  },
   "community.manage.modelUnused": {
     "en": "No floor plan uses it; it leaves the furniture.",
     "context": "Uninstall dialog of a 3D model no floor plan uses: it leaves the floor plan editor’s furniture.",

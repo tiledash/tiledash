@@ -192,6 +192,12 @@
     "maxLength": 12,
     "file": "packages/ui/src/elements/messages.ts"
   },
+  "widgets.elements.awayNow": {
+    "en": "Away",
+    "context": "A car drawn as its 3D model is on the road, not at home. Tile, very short.",
+    "maxLength": 12,
+    "file": "packages/ui/src/elements/messages.ts"
+  },
   "widgets.elements.blue": {
     "en": "blue",
     "context": "A colour said in words by a screen reader, in lower case.",
@@ -289,6 +295,12 @@
   "widgets.elements.chargeUnplugged": {
     "en": "Not plugged in",
     "context": "Screen reader text of a drawn car charger: no car is plugged in.",
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.charging": {
+    "en": "Charging",
+    "context": "A car or e-bike drawn as its 3D model is charging now. Tile, very short.",
+    "maxLength": 12,
     "file": "packages/ui/src/elements/messages.ts"
   },
   "widgets.elements.chartEmpty": {
@@ -857,6 +869,22 @@
     "context": "Line under that heading on a model tile.",
     "file": "packages/ui/src/elements/messages.ts"
   },
+  "widgets.elements.modelNone": {
+    "en": "No model yet",
+    "context": "Heading on a tile that shows a device’s own 3D model when the device has none.",
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.modelNoneShort": {
+    "en": "No model",
+    "context": "That heading on a small tile.",
+    "maxLength": 16,
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.modelNoneText": {
+    "en": "Give the device one in its drawer on the Devices page.",
+    "context": "Line under that heading.",
+    "file": "packages/ui/src/elements/messages.ts"
+  },
   "widgets.elements.modelTurnDrag": {
     "en": "Drag to turn it",
     "context": "Tooltip on the small turn icon of a model tile.",
@@ -925,6 +953,12 @@
   "widgets.elements.open": {
     "en": "Open",
     "context": "A door, window or cover is open. Also a button that opens a cover, on a floor plan.",
+    "maxLength": 12,
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.openNow": {
+    "en": "Open",
+    "context": "A door, boot or window of a car drawn as its 3D model is open. Tile, very short.",
     "maxLength": 12,
     "file": "packages/ui/src/elements/messages.ts"
   },

@@ -1495,6 +1495,164 @@
     "maxLength": 70,
     "file": "packages/ui/src/screens/DeviceDetailDrawer.messages.ts"
   },
+  "viewer.deviceModel.change": {
+    "en": "Change",
+    "context": "Button in the \"3D model\" section: pick another model for this device.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.colours": {
+    "en": "Colours",
+    "context": "Button in the \"3D model\" section: set the model’s colours and finishes for this device (the paint of a car), used everywhere it is drawn.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.from": {
+    "en": "{from, select, own {Yours} installed {From the Community} kit {Tiledash} other {}}",
+    "context": "Small label beside the model’s name: where the model comes from. \"Yours\" for one the user uploaded or made, \"From the Community\" for one installed from Tiledash’s community, \"Tiledash\" for one of Tiledash’s own furniture models.",
+    "params": {
+      "from": "own, installed or kit"
+    },
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.gone": {
+    "en": "“{name}” is no longer in your library.",
+    "context": "Shown in place of the model when the device’s model was deleted, uninstalled or blocked. {name} is the model’s last known name.",
+    "params": {
+      "name": "The model’s name, such as \"Enyaq RS\"."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.goneHelp": {
+    "en": "Until you pick another, floor plans show its plain shape and its Model tiles say the model is gone.",
+    "context": "Line under that notice, saying what the user sees meanwhile.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.goneUnnamed": {
+    "en": "Its model is no longer in your library.",
+    "context": "Shown in place of the model when the device’s model was deleted, uninstalled or blocked, and its name isn’t known any more.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.heading": {
+    "en": "3D model",
+    "context": "Heading of a section in a device’s detail drawer: the 3D model this device is shown as, such as a model of the user’s own car.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.hintBody": {
+    "en": "Give your {product} its model once, and every tile, floor plan and house picture shows it.",
+    "context": "Text of that tip. {product} is what the device is, such as \"Škoda Enyaq\" or \"Sonos Arc Ultra\".",
+    "params": {
+      "product": "The device’s brand and product, such as \"Škoda Enyaq\"."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.hintDismiss": {
+    "en": "Got it",
+    "context": "Button that closes that tip for good.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.hintTitle": {
+    "en": "Did you know? Your devices can have a 3D model",
+    "context": "Title of a one-time tip pointing at the \"3D model\" section, shown the first time a device that has fitting models is opened.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.lede": {
+    "en": "Shown wherever this device is drawn: its tiles, floor plans and house pictures.",
+    "context": "Line under the heading \"3D model\" in a device’s detail drawer, saying what it is for.",
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.ledeMember": {
+    "en": "Shown wherever this device is drawn. {owner} chose it.",
+    "context": "The same line for someone who uses another person’s Homey: only the Homey’s owner picks a device’s model. {owner} is the owner’s name.",
+    "params": {
+      "owner": "The name of the Homey’s owner, such as \"Alex\"."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.make": {
+    "en": "Make one with your AI assistant",
+    "context": "Link in the \"3D model\" section: opens the guide to building a model with an AI assistant through Tiledash’s MCP server.",
+    "maxLength": 44,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.none": {
+    "en": "No 3D model yet.",
+    "context": "Shown in the \"3D model\" section when the device has no model.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.noneMember": {
+    "en": "No 3D model yet. The Homey’s owner can give it one.",
+    "context": "Shown in the \"3D model\" section, for someone using another person’s Homey, when the device has none.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.pick": {
+    "en": "Pick a model",
+    "context": "Button in the \"3D model\" section: opens the model library (Tiledash’s models, your own, from the community) to choose this device’s model.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.pickAnother": {
+    "en": "Pick another",
+    "context": "Button under the notice that the device’s model is gone.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.remove": {
+    "en": "Remove",
+    "context": "Button in the \"3D model\" section: the device no longer has a model of its own. Tiles and floor plans that picked their own model keep it.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.upload": {
+    "en": "Upload one",
+    "context": "Button in the \"3D model\" section: upload a 3D model file (GLB, OBJ, USDZ) to use as this device’s model.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModel.usedOn": {
+    "en": "{tiles, plural, =0 {} one {On # tile} other {On # tiles}}{both, select, yes { and } other {}}{plans, plural, =0 {} one {# floor plan} other {# floor plans}}",
+    "context": "Line under the model’s name: how many dashboard tiles and floor plans show this device as its model. Examples: \"On 2 tiles and 1 floor plan\", \"On 3 tiles\", \"1 floor plan\".",
+    "params": {
+      "both": "\"yes\" when there are both tiles and floor plans.",
+      "plans": "How many floor plans show it.",
+      "tiles": "How many tiles show it."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/DeviceModelSection.messages.ts"
+  },
+  "viewer.deviceModelHost.removeFailed": {
+    "en": "Couldn’t remove the device’s model.",
+    "context": "Red message (toast) when taking a device’s 3D model off failed.",
+    "maxLength": 60,
+    "file": "apps/web/src/devices/DeviceModelHost.messages.ts"
+  },
+  "viewer.deviceModelHost.set": {
+    "en": "{device} has its 3D model",
+    "context": "Green message (toast) after a 3D model was picked for a device, such as a model of the user’s car. {device} is the device’s name.",
+    "params": {
+      "device": "The device’s name, such as \"Enyaq\"."
+    },
+    "maxLength": 60,
+    "file": "apps/web/src/devices/DeviceModelHost.messages.ts"
+  },
+  "viewer.deviceModelHost.setFailed": {
+    "en": "Couldn’t give the device this model.",
+    "context": "Red message (toast) when picking a 3D model for a device failed.",
+    "maxLength": 60,
+    "file": "apps/web/src/devices/DeviceModelHost.messages.ts"
+  },
   "viewer.devicePopup.pinSaveFailed": {
     "en": "Couldn’t save which actions ask for the PIN.",
     "context": "Red message (toast) when switching an action of a device (such as Unlock) to ask for the PIN, or back, couldn’t be saved.",

@@ -963,6 +963,36 @@
     "maxLength": 140,
     "file": "apps/web/src/account/billingActions.messages.ts"
   },
+  "account.billingActions.invoiceFailed": {
+    "en": "Couldn’t download the invoice",
+    "context": "Title of a red message when downloading an invoice (or a refund’s credit note) as a PDF failed.",
+    "maxLength": 50,
+    "file": "apps/web/src/account/billingActions.messages.ts"
+  },
+  "account.billingActions.moveFailed": {
+    "en": "Couldn’t open Stripe",
+    "context": "Title of a red message when moving the payment from PayPal to Stripe couldn’t start. Keep \"Stripe\".",
+    "maxLength": 50,
+    "file": "apps/web/src/account/billingActions.messages.ts"
+  },
+  "account.billingActions.moveOutdated": {
+    "en": "The terms changed. Reload the page and read them again.",
+    "context": "Text under \"Couldn’t open Stripe\" when the text the person agreed to was changed meanwhile.",
+    "maxLength": 80,
+    "file": "apps/web/src/account/billingActions.messages.ts"
+  },
+  "account.billingActions.moveStopped": {
+    "en": "You still pay through PayPal",
+    "context": "Title of a message after the person left Stripe’s page without finishing the move. Keep \"PayPal\".",
+    "maxLength": 50,
+    "file": "apps/web/src/account/billingActions.messages.ts"
+  },
+  "account.billingActions.moveStoppedBody": {
+    "en": "Nothing changed. You can move to Stripe later.",
+    "context": "Text under \"You still pay through PayPal\". Keep \"Stripe\".",
+    "maxLength": 80,
+    "file": "apps/web/src/account/billingActions.messages.ts"
+  },
   "account.billingActions.portalFailed": {
     "en": "Couldn’t open billing",
     "context": "Title of a red message when the payment provider’s billing page couldn’t be opened.",
@@ -2795,6 +2825,12 @@
     "maxLength": 50,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
+  "account.houseCredits.purchaseStripe": {
+    "en": "Topped up · Stripe",
+    "context": "Line in the balance history for money added to the AI balance, paid through Stripe. Stripe is the payment provider’s name; keep it as is. The amount shows next to it.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+  },
   "account.houseCredits.refund": {
     "en": "Taken back with a refund",
     "context": "Line in the balance history when a payment was refunded and what was left of that top-up was taken back.",
@@ -2853,7 +2889,7 @@
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.vat": {
-    "en": "Prices include VAT. You get a receipt by email.",
+    "en": "No VAT is charged. You get a receipt by email.",
     "context": "Small print under the amounts to add. The receipt comes from the payment provider.",
     "maxLength": 70,
     "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
@@ -3186,6 +3222,115 @@
     "context": "Heading of the backup’s wall panels to choose from.",
     "maxLength": 30,
     "file": "packages/ui/src/screens/account/ImportConfigDialog.messages.ts"
+  },
+  "account.invoices.amount": {
+    "en": "Amount",
+    "context": "Column header: the invoice’s total.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.date": {
+    "en": "Date",
+    "context": "Column header: the day the invoice was issued.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.detailsBody": {
+    "en": "The name and address on your invoices, and your payment method, are changed at Stripe. A change is used from the next invoice; invoices already made stay as they are.",
+    "context": "Text explaining where billing details are changed and that issued invoices never change.",
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.detailsButton": {
+    "en": "Change at Stripe",
+    "context": "Button that opens Stripe’s page for billing details (it opens in the same tab and comes back).",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.detailsTitle": {
+    "en": "Billing details",
+    "context": "Heading of the part about the name and address on invoices.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.download": {
+    "en": "Download",
+    "context": "Button that downloads the invoice as a PDF.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.downloadLabel": {
+    "en": "Download invoice {number}",
+    "context": "Spoken name of the download button, for screen readers.",
+    "params": {
+      "number": "The invoice number, such as TD-0012."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.intro": {
+    "en": "An invoice for every payment through Stripe, kept here for you.",
+    "context": "Line under the heading of the invoices list.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.item": {
+    "en": "{what, select, month {Pro, monthly} year {Pro, yearly} other {AI balance}}",
+    "context": "What an invoice is for: a month or a year of Pro (the paid plan), or a top-up of the AI balance (prepaid credit for AI features).",
+    "params": {
+      "what": "\"month\", \"year\" or \"topup\"."
+    },
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.none": {
+    "en": "No invoices yet. Each payment through Stripe gets one here.",
+    "context": "Shown in place of the list before the first payment through Stripe.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.number": {
+    "en": "Number",
+    "context": "Column header: the invoice number, such as TD-0012.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.paypalNote": {
+    "en": "Payments through PayPal have their receipts in PayPal.",
+    "context": "Small line under the list for someone who has paid through PayPal before.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.refunded": {
+    "en": "Refunded: credit note {number}",
+    "context": "Under a refunded invoice: the credit note that cancels it, which can be downloaded too.",
+    "params": {
+      "number": "The credit note’s number, such as TD-0012-CN-01."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.refundedPart": {
+    "en": "{amount} refunded: credit note {number}",
+    "context": "Under an invoice of which part was refunded: how much, and the credit note for it, which can be downloaded too. The invoice’s own amount stays as it is.",
+    "params": {
+      "amount": "The amount refunded, such as €10.",
+      "number": "The credit note’s number, such as TD-0012-CN-01."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.title": {
+    "en": "Invoices",
+    "context": "Heading of the list of invoices on Settings → Plan.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.what": {
+    "en": "For",
+    "context": "Column header: what the invoice is for (Pro monthly, Pro yearly, AI balance).",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
   },
   "account.keepChoices.daysAgo": {
     "en": "Opened {count} days ago",
@@ -3900,6 +4045,215 @@
     "maxLength": 50,
     "file": "packages/ui/src/screens/members/MemberAccessEditor.messages.ts"
   },
+  "account.moveMail.checkoutNote": {
+    "en": "Nothing is charged today. Your subscription is already paid for through PayPal until {date}; from then, Stripe charges {price}.",
+    "context": "Shown on Stripe’s payment page above its button, when a PayPal subscriber moves their payment to Stripe. Not a trial: the time until {date} was paid through PayPal. Keep \"PayPal\" and \"Stripe\".",
+    "params": {
+      "date": "When the paid PayPal period ends and Stripe first charges, such as \"14 March 2027\".",
+      "price": "The price with how often, such as \"€49 a year\"."
+    },
+    "maxLength": 220,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.hello": {
+    "en": "Hi,",
+    "context": "First line of a mail, when the person’s name is not known.",
+    "maxLength": 20,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.helloName": {
+    "en": "Hi {name},",
+    "context": "First line of a mail.",
+    "params": {
+      "name": "The person’s first name."
+    },
+    "maxLength": 30,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.moveLink": {
+    "en": "Move your payment here:",
+    "context": "Line above the link to the plan page, where the move starts.",
+    "maxLength": 60,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.movedBody": {
+    "en": "Your Tiledash Pro payment now goes through Stripe. Your first Stripe payment is {price} on {date}, when your paid PayPal period ends. Nothing was charged today.",
+    "context": "Main text of the mail after moving the payment to Stripe.",
+    "params": {
+      "date": "The first Stripe payment’s date, such as \"14 March 2027\".",
+      "price": "The price with how often, such as \"€49 a year\"."
+    },
+    "maxLength": 260,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.movedPaypal": {
+    "en": "We cancelled your PayPal subscription, so PayPal won’t charge you again. Pro carries on without a break.",
+    "context": "Second paragraph of the mail after moving: PayPal is cancelled, no gap in Pro.",
+    "maxLength": 160,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.movedSubject": {
+    "en": "Your Tiledash payment moved to Stripe",
+    "context": "Subject of the mail sent once a PayPal subscriber has set up Stripe and PayPal is cancelled.",
+    "maxLength": 70,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.planLink": {
+    "en": "Your plan and invoices are on your plan page:",
+    "context": "Line above the link to the plan page in Tiledash.",
+    "maxLength": 90,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.price": {
+    "en": "{interval, select, month {{amount} a month} other {{amount} a year}}",
+    "context": "A price with how often it is paid, inside a sentence of the mail.",
+    "params": {
+      "amount": "The amount with its currency, such as \"€4.99\".",
+      "interval": "month or year."
+    },
+    "maxLength": 30,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.reminderBody": {
+    "en": "PayPal stops renewing Tiledash subscriptions on {cutoff}. To keep Pro after your last PayPal period, move your payment to Stripe on your plan page. Your paid PayPal time is kept and you pay the same price.",
+    "context": "Main text of the reminder mail.",
+    "params": {
+      "cutoff": "The date PayPal renewals end, such as \"2 March 2027\"."
+    },
+    "maxLength": 280,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.reminderNothing": {
+    "en": "If you don’t move, Pro ends when your last PayPal period ends and your account goes back to Free. Nothing is deleted.",
+    "context": "Last paragraph of the reminder mail: what happens without moving.",
+    "maxLength": 180,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveMail.reminderSubject": {
+    "en": "Move your Tiledash payment to Stripe",
+    "context": "Subject of the one reminder to a PayPal subscriber that PayPal renewals of Tiledash end soon.",
+    "maxLength": 70,
+    "file": "apps/api/src/modules/billing/moveMail.messages.ts"
+  },
+  "account.moveToStripe.agree": {
+    "en": "I agree to be billed only through Stripe from now on, from {date}.",
+    "context": "Checkbox the person must tick before going to Stripe; their agreement is recorded.",
+    "params": {
+      "date": "The first Stripe payment’s date, such as \"14 March 2027\"."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.body": {
+    "en": "PayPal stops renewing Tiledash subscriptions on <b>{cutoff}</b>. Move now and Pro carries on without a break: your paid PayPal time is kept, and Stripe takes over at the same price.",
+    "context": "Text of the card. The date is when PayPal renewals end. The part in <b> is shown bold.",
+    "params": {
+      "cutoff": "A date, such as \"2 March 2027\"."
+    },
+    "maxLength": 220,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.cancel": {
+    "en": "Not now",
+    "context": "Button that closes the step without moving.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.continue": {
+    "en": "Continue to Stripe",
+    "context": "Button that opens Stripe to set up the payment; enabled once the box is ticked.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.dialogIntro": {
+    "en": "Here is what changes:",
+    "context": "Line above the list of what happens when moving to Stripe.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.dialogTitle": {
+    "en": "Move your payment to Stripe",
+    "context": "Title of the step that explains the move and asks for agreement, before Stripe opens.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.lastDays": {
+    "en": "{days, plural, one {# day left} other {# days left}} to move",
+    "context": "Badge on the card close to the date PayPal stops renewing.",
+    "params": {
+      "days": "Days until that date."
+    },
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.move": {
+    "en": "Move to Stripe",
+    "context": "Button on the card that opens the step explaining the move.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.movedBody": {
+    "en": "Your first Stripe payment is {price} on {date}. Your PayPal subscription is cancelled and PayPal won’t charge you again.",
+    "context": "Text of the card after the move is done.",
+    "params": {
+      "date": "A date, such as \"14 March 2027\".",
+      "price": "The price, such as \"€49\"."
+    },
+    "maxLength": 180,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.movedTitle": {
+    "en": "Your payment moved to Stripe",
+    "context": "Title of the card after the move is done.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.pointBreak": {
+    "en": "Pro carries on without a break.",
+    "context": "Fourth point: no gap in the paid plan.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.pointCancel": {
+    "en": "Once Stripe is set up, we cancel your PayPal subscription. PayPal won’t charge you again.",
+    "context": "Third point: PayPal is cancelled only after Stripe is set up.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.pointFirst": {
+    "en": "Your first Stripe payment is <b>{price} on {date}</b>, when your paid PayPal period ends. Nothing is charged today.",
+    "context": "Second point: when Stripe charges first, and how much (the same price as now).",
+    "params": {
+      "date": "A date, such as \"14 March 2027\".",
+      "price": "The price with its interval, such as \"€49 a year\"."
+    },
+    "maxLength": 160,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.pointOnly": {
+    "en": "From now on you’re billed <b>only through Stripe</b>.",
+    "context": "First point of the list. The part in <b> is bold.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.stopNote": {
+    "en": "If you stop at Stripe, nothing changes: PayPal keeps running and you can move later.",
+    "context": "Small text under the checkbox.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.title": {
+    "en": "Move your payment to Stripe",
+    "context": "Title of the card asking PayPal subscribers to move their Pro payment to Stripe.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
+  "account.moveToStripe.ways": {
+    "en": "Card, iDEAL, Bancontact, Apple Pay or Google Pay, with invoices kept here.",
+    "context": "Small line on the card: the ways to pay through Stripe, and that invoices show on this page.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/account/moveToStripe.messages.ts"
+  },
   "account.page.alertsFailed": {
     "en": "Couldn’t save the alert rules",
     "context": "Title of a red message when the alert rules (which devices raise an alert on the screens) couldn’t be saved.",
@@ -4033,12 +4387,6 @@
     "en": "Try again",
     "context": "Button under \"Couldn’t load your account\" that loads it again.",
     "maxLength": 20,
-    "file": "apps/web/src/account/AccountPage.messages.ts"
-  },
-  "account.page.welcomePro": {
-    "en": "Welcome to Pro",
-    "context": "Green message when Pro, the paid plan, has started after paying.",
-    "maxLength": 40,
     "file": "apps/web/src/account/AccountPage.messages.ts"
   },
   "account.pairScreen.aScreen": {
@@ -5372,6 +5720,18 @@
     "maxLength": 20,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
+  "account.plan.checkoutCancelled": {
+    "en": "<b>You cancelled the payment.</b> Nothing was paid, and you’re still on Free.",
+    "context": "Notice at the top of the plan page after someone left the payment page (Stripe’s) without paying for Pro. The first sentence is bold.",
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.checkoutSucceeded": {
+    "en": "<b>Welcome to Pro.</b> Your payment went through.",
+    "context": "Notice at the top of the plan page once Pro, the paid plan, has started after paying. The first sentence is bold.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
   "account.plan.compareTitle": {
     "en": "The plans side by side",
     "context": "Heading of the table comparing what Free and Pro give.",
@@ -5382,6 +5742,12 @@
     "en": "What you get",
     "context": "Header of the table’s first column (the row names), read out by screen readers.",
     "maxLength": 30,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.dismiss": {
+    "en": "Close",
+    "context": "Label for screen readers on the × button that closes the notice about a payment (made or cancelled).",
+    "maxLength": 20,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.ending": {
@@ -5435,25 +5801,6 @@
     "maxLength": 60,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
-  "account.plan.fullBody": {
-    "en": "Free has room for {free}; Pro for {pro}, with years of history.",
-    "context": "Text of the box about a full limit, comparing Free and Pro.",
-    "params": {
-      "free": "How many Free allows.",
-      "pro": "How many Pro allows."
-    },
-    "maxLength": 90,
-    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
-  },
-  "account.plan.fullTitle": {
-    "en": "{what, select, recordings {All your recorded readings are in use} other {All your dashboards are in use}}",
-    "context": "Title of a box on the Free plan when a limit is reached: every recorded reading, or every dashboard, the plan allows is used.",
-    "params": {
-      "what": "\"recordings\" or \"dashboards\"."
-    },
-    "maxLength": 60,
-    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
-  },
   "account.plan.given": {
     "en": "Given to you by Tiledash: nothing to pay.",
     "context": "Line on the plan page when Tiledash gave the person Pro for free.",
@@ -5494,15 +5841,6 @@
     "en": "Keep Pro",
     "context": "Button after cancelling Pro: subscribe again, so Pro doesn’t end.",
     "maxLength": 20,
-    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
-  },
-  "account.plan.kept": {
-    "en": "History is kept {kept}.",
-    "context": "Line under the plan’s name: how long recorded history is kept, such as \"History is kept detailed for 2 days, hourly for 30 days, daily for 1 year.\"",
-    "params": {
-      "kept": "The list of how long each kind of history is kept, already translated."
-    },
-    "maxLength": 140,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.manageBilling": {
@@ -5617,12 +5955,6 @@
     "maxLength": 170,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
-  "account.plan.stripeManage": {
-    "en": "Invoices, your card, monthly or yearly, and cancelling: at Stripe.",
-    "context": "Small text under \"Manage billing\": what can be done at Stripe.",
-    "maxLength": 90,
-    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
-  },
   "account.plan.stripeNote": {
     "en": "Payment by Stripe. Your card never reaches Tiledash.",
     "context": "Small text under the button that pays for Pro through Stripe.",
@@ -5681,8 +6013,8 @@
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.vatIncluded": {
-    "en": "Including VAT.",
-    "context": "Small text under the price: the price includes VAT. Use the language’s usual abbreviation.",
+    "en": "No VAT charged.",
+    "context": "Small text under the price: no VAT is charged on it. Use the language’s usual abbreviation for VAT.",
     "maxLength": 30,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },

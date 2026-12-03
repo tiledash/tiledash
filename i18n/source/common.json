@@ -581,6 +581,21 @@
     "maxLength": 40,
     "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
   },
+  "common.stripeTopUp.note": {
+    "en": "Payment by Stripe. Your card never reaches Tiledash.",
+    "context": "Small text under the button that pays for a top-up of the AI balance through Stripe.",
+    "maxLength": 70,
+    "file": "apps/web/src/account/StripeTopUpButton.messages.ts"
+  },
+  "common.stripeTopUp.pay": {
+    "en": "Pay {amount}",
+    "context": "Button that goes to Stripe’s payment page for the top-up of the AI balance chosen above, such as \"Pay €10\".",
+    "params": {
+      "amount": "An amount of money, such as \"€10\"."
+    },
+    "maxLength": 30,
+    "file": "apps/web/src/account/StripeTopUpButton.messages.ts"
+  },
   "common.theme.autoDescription": {
     "en": "Light by day and dark at night, as the device is set.",
     "context": "One-line description of a built-in theme that follows the device: it is light or dark depending on what the device is set to (the phone, tablet or computer, not a smart-home device).",

@@ -2622,6 +2622,15 @@
     "maxLength": 110,
     "file": "packages/ui/src/screens/floorplan/models/models.messages.ts"
   },
+  "floorplans.models.deleteDevices": {
+    "en": "{count, plural, one {# device has it as its own model and will show it as gone.} other {# devices have it as their own model and will show it as gone.}}",
+    "context": "After the text of the dialog that asks before deleting one of your own 3D models: how many of your devices (such as your car) use it as their own 3D model, and that they will then say it is gone. Only shown when there are some.",
+    "params": {
+      "count": "How many devices, 1 or more."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/floorplan/models/models.messages.ts"
+  },
   "floorplans.models.deleteText": {
     "en": "{count, plural, =0 {It isn’t on any floor plan.} one {It’s on # floor plan, which shows a plain piece in its place.} other {It’s on # floor plans, which show a plain piece in its place.}}",
     "context": "Text of the dialog that asks before deleting one of your own 3D models: what happens to the plans it is on.",

@@ -845,6 +845,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.billingActions.invoiceFailed": {
+    "text": "Kunne ikke laste ned fakturaen",
+    "source": "dae1ff94ed",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveFailed": {
+    "text": "Kunne ikke åpne Stripe",
+    "source": "ec644ee732",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveOutdated": {
+    "text": "Vilkårene er endret. Last inn siden på nytt og les dem igjen.",
+    "source": "a5cd12d31c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveStopped": {
+    "text": "Du betaler fortsatt via PayPal",
+    "source": "7b4c721017",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveStoppedBody": {
+    "text": "Ingenting er endret. Du kan flytte til Stripe senere.",
+    "source": "9c6aa737d0",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.billingActions.portalFailed": {
     "text": "Kunne ikke åpne betaling",
     "source": "ea18685827",
@@ -2495,6 +2525,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.purchaseStripe": {
+    "text": "Fylt på · Stripe",
+    "source": "3f7f395780",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.refund": {
     "text": "Tatt tilbake ved refusjon",
     "source": "9f328e652e",
@@ -2550,8 +2586,8 @@
     "reviewed": false
   },
   "account.houseCredits.vat": {
-    "text": "Prisene inkluderer mva. Du får en kvittering på e-post.",
-    "source": "7cc3d193ff",
+    "text": "Det beregnes ikke mva. Du får en kvittering på e-post.",
+    "source": "207f12bc64",
     "by": "ai",
     "reviewed": false
   },
@@ -2840,6 +2876,102 @@
   "account.importDialog.wallPanels": {
     "text": "Veggpaneler",
     "source": "bee64c8441",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.amount": {
+    "text": "Beløp",
+    "source": "49e96d7cdf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.date": {
+    "text": "Dato",
+    "source": "99c40ab405",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsBody": {
+    "text": "Navnet og adressen på fakturaene dine, og betalingsmåten din, endrer du hos Stripe. En endring gjelder fra neste faktura; fakturaer som allerede er laget, forblir som de er.",
+    "source": "f6e22785d6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsButton": {
+    "text": "Endre hos Stripe",
+    "source": "037a52c7ac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsTitle": {
+    "text": "Faktureringsdetaljer",
+    "source": "7c928c715a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.download": {
+    "text": "Last ned",
+    "source": "d6eafe8235",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.downloadLabel": {
+    "text": "Last ned faktura {number}",
+    "source": "8e7b303567",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.intro": {
+    "text": "En faktura for hver betaling via Stripe, oppbevart her for deg.",
+    "source": "c2f83f7354",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.item": {
+    "text": "{what, select, month {Pro, månedlig} year {Pro, årlig} other {KI-saldo}}",
+    "source": "5b81f430ed",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.none": {
+    "text": "Ingen fakturaer ennå. Hver betaling via Stripe får en her.",
+    "source": "02c92c4efc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.number": {
+    "text": "Nummer",
+    "source": "bd82cf1669",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.paypalNote": {
+    "text": "Kvitteringer for betalinger via PayPal finner du i PayPal.",
+    "source": "d11ef05b46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.refunded": {
+    "text": "Refundert: kreditnota {number}",
+    "source": "36bd833675",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.refundedPart": {
+    "text": "{amount} refundert: kreditnota {number}",
+    "source": "7ee3be891a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.title": {
+    "text": "Fakturaer",
+    "source": "b803557509",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.what": {
+    "text": "Gjelder",
+    "source": "ca15ebc05a",
     "by": "ai",
     "reviewed": false
   },
@@ -3479,6 +3611,180 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.moveMail.checkoutNote": {
+    "text": "Ingenting belastes i dag. Abonnementet ditt er allerede betalt via PayPal til {date}; deretter belaster Stripe {price}.",
+    "source": "ea74b764e6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.hello": {
+    "text": "Hei,",
+    "source": "bc50944723",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.helloName": {
+    "text": "Hei {name},",
+    "source": "9f7b52b0f2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.moveLink": {
+    "text": "Flytt betalingen din her:",
+    "source": "f420c798c3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedBody": {
+    "text": "Betalingen for Tiledash Pro går nå via Stripe. Den første Stripe-betalingen din er {price} den {date}, når den betalte PayPal-perioden din er over. Ingenting ble belastet i dag.",
+    "source": "ab5db688c9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedPaypal": {
+    "text": "Vi har avsluttet PayPal-abonnementet ditt, så PayPal belaster deg ikke igjen. Pro fortsetter uten avbrudd.",
+    "source": "59f77268ab",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedSubject": {
+    "text": "Tiledash-betalingen din er flyttet til Stripe",
+    "source": "4ac68476fc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.planLink": {
+    "text": "Abonnementet og fakturaene dine finner du på abonnementssiden:",
+    "source": "0b5dba505a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.price": {
+    "text": "{interval, select, month {{amount} i måneden} other {{amount} i året}}",
+    "source": "a0b0efce1b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderBody": {
+    "text": "PayPal slutter å fornye Tiledash-abonnementer den {cutoff}. For å beholde Pro etter den siste PayPal-perioden din, flytter du betalingen til Stripe på abonnementssiden. Tiden du har betalt for via PayPal beholdes, og du betaler samme pris.",
+    "source": "7f47d1e468",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderNothing": {
+    "text": "Hvis du ikke flytter, slutter Pro når den siste PayPal-perioden din er over, og kontoen din går tilbake til Free. Ingenting slettes.",
+    "source": "d9de1739f6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderSubject": {
+    "text": "Flytt Tiledash-betalingen din til Stripe",
+    "source": "06d8fba765",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.agree": {
+    "text": "Jeg godtar at jeg fra nå av bare faktureres via Stripe, første gang den {date}.",
+    "source": "03c698b0d8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.body": {
+    "text": "PayPal slutter å fornye Tiledash-abonnementer den <b>{cutoff}</b>. Flytt nå, så fortsetter Pro uten avbrudd: tiden du har betalt for via PayPal beholdes, og Stripe tar over til samme pris.",
+    "source": "0cf9302d26",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.cancel": {
+    "text": "Ikke nå",
+    "source": "a0e63d7c71",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.continue": {
+    "text": "Fortsett til Stripe",
+    "source": "0c45ad0c9a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.dialogIntro": {
+    "text": "Dette endres:",
+    "source": "437b904750",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.dialogTitle": {
+    "text": "Flytt betalingen til Stripe",
+    "source": "e4a7a7a724",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.lastDays": {
+    "text": "{days, plural, one {# dag igjen} other {# dager igjen}} til å flytte",
+    "source": "9ffa8b3b33",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.move": {
+    "text": "Flytt til Stripe",
+    "source": "d3527cf760",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.movedBody": {
+    "text": "Den første Stripe-betalingen din er {price} den {date}. PayPal-abonnementet ditt er avsluttet, og PayPal belaster deg ikke igjen.",
+    "source": "c7fbf94e38",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.movedTitle": {
+    "text": "Betalingen din er flyttet til Stripe",
+    "source": "817e85b1dc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointBreak": {
+    "text": "Pro fortsetter uten avbrudd.",
+    "source": "1281d5a6d6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointCancel": {
+    "text": "Når Stripe er satt opp, avslutter vi PayPal-abonnementet ditt. PayPal belaster deg ikke igjen.",
+    "source": "29deac0fbd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointFirst": {
+    "text": "Den første Stripe-betalingen din er <b>{price} den {date}</b>, når den betalte PayPal-perioden din er over. Ingenting belastes i dag.",
+    "source": "980ea0b820",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointOnly": {
+    "text": "Fra nå av faktureres du <b>bare via Stripe</b>.",
+    "source": "e349e05dda",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.stopNote": {
+    "text": "Hvis du avbryter hos Stripe, endres ingenting: PayPal fortsetter, og du kan flytte senere.",
+    "source": "770d35a22f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.title": {
+    "text": "Flytt betalingen til Stripe",
+    "source": "e4a7a7a724",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.ways": {
+    "text": "Kort, iDEAL, Bancontact, Apple Pay eller Google Pay, med fakturaene samlet her.",
+    "source": "320f063e1f",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.alertsFailed": {
     "text": "Kunne ikke lagre varslingsreglene",
     "source": "5a6d5aed36",
@@ -3602,12 +3908,6 @@
   "account.page.tryAgain": {
     "text": "Prøv igjen",
     "source": "d8b8392e2c",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.page.welcomePro": {
-    "text": "Velkommen til Pro",
-    "source": "86e148d1df",
     "by": "ai",
     "reviewed": false
   },
@@ -4733,6 +5033,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.checkoutCancelled": {
+    "text": "<b>Du avbrøt betalingen.</b> Ingenting ble betalt, og du er fortsatt på Free.",
+    "source": "edb92d10e6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.checkoutSucceeded": {
+    "text": "<b>Velkommen til Pro.</b> Betalingen gikk gjennom.",
+    "source": "af3df3a1f8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.compareTitle": {
     "text": "Abonnementene side om side",
     "source": "c129187e36",
@@ -4742,6 +5054,12 @@
   "account.plan.compareWhat": {
     "text": "Hva du får",
     "source": "41a1acbef2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.dismiss": {
+    "text": "Lukk",
+    "source": "7d9eb7acb1",
     "by": "ai",
     "reviewed": false
   },
@@ -4781,18 +5099,6 @@
     "by": "ai",
     "reviewed": false
   },
-  "account.plan.fullBody": {
-    "text": "Free har plass til {free}; Pro til {pro}, med flere års historikk.",
-    "source": "ce96475d8e",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.plan.fullTitle": {
-    "text": "{what, select, recordings {Alle registrerte måleverdier er i bruk} other {Alle dashbordene dine er i bruk}}",
-    "source": "3ea2608a4c",
-    "by": "ai",
-    "reviewed": false
-  },
   "account.plan.given": {
     "text": "Gitt til deg av Tiledash: ingenting å betale.",
     "source": "dd5490aeb7",
@@ -4826,12 +5132,6 @@
   "account.plan.keepPro": {
     "text": "Behold Pro",
     "source": "91328b86b8",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.plan.kept": {
-    "text": "Historikken tas vare på {kept}.",
-    "source": "e175e66115",
     "by": "ai",
     "reviewed": false
   },
@@ -4925,12 +5225,6 @@
     "by": "ai",
     "reviewed": false
   },
-  "account.plan.stripeManage": {
-    "text": "Fakturaer, kortet ditt, månedlig eller årlig, og avslutning: hos Stripe.",
-    "source": "16ec7d18cb",
-    "by": "ai",
-    "reviewed": false
-  },
   "account.plan.stripeNote": {
     "text": "Betaling via Stripe. Kortet ditt når aldri Tiledash.",
     "source": "13d6abc447",
@@ -4986,8 +5280,8 @@
     "reviewed": false
   },
   "account.plan.vatIncluded": {
-    "text": "Inkludert mva.",
-    "source": "e043586caf",
+    "text": "Uten mva.",
+    "source": "45d2f49c38",
     "by": "ai",
     "reviewed": false
   },

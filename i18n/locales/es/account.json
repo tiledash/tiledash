@@ -845,6 +845,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.billingActions.invoiceFailed": {
+    "text": "No se pudo descargar la factura",
+    "source": "dae1ff94ed",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveFailed": {
+    "text": "No se pudo abrir Stripe",
+    "source": "ec644ee732",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveOutdated": {
+    "text": "Las condiciones cambiaron. Recarga la página y vuelve a leerlas.",
+    "source": "a5cd12d31c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveStopped": {
+    "text": "Sigues pagando con PayPal",
+    "source": "7b4c721017",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billingActions.moveStoppedBody": {
+    "text": "No cambió nada. Puedes pasar tu pago a Stripe más tarde.",
+    "source": "9c6aa737d0",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.billingActions.portalFailed": {
     "text": "No se pudo abrir la facturación",
     "source": "ea18685827",
@@ -2495,6 +2525,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.purchaseStripe": {
+    "text": "Recarga · Stripe",
+    "source": "3f7f395780",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.refund": {
     "text": "Retirado por un reembolso",
     "source": "9f328e652e",
@@ -2550,8 +2586,8 @@
     "reviewed": false
   },
   "account.houseCredits.vat": {
-    "text": "Los precios incluyen IVA. Te llega un recibo por correo.",
-    "source": "7cc3d193ff",
+    "text": "No se cobra IVA. Te llega un recibo por correo.",
+    "source": "207f12bc64",
     "by": "ai",
     "reviewed": false
   },
@@ -2840,6 +2876,102 @@
   "account.importDialog.wallPanels": {
     "text": "Paneles de pared",
     "source": "bee64c8441",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.amount": {
+    "text": "Importe",
+    "source": "49e96d7cdf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.date": {
+    "text": "Fecha",
+    "source": "99c40ab405",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsBody": {
+    "text": "El nombre y la dirección de tus facturas, y tu método de pago, se cambian en Stripe. Un cambio se aplica desde la siguiente factura; las facturas ya emitidas no cambian.",
+    "source": "f6e22785d6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsButton": {
+    "text": "Cambiar en Stripe",
+    "source": "037a52c7ac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.detailsTitle": {
+    "text": "Datos de facturación",
+    "source": "7c928c715a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.download": {
+    "text": "Descargar",
+    "source": "d6eafe8235",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.downloadLabel": {
+    "text": "Descargar la factura {number}",
+    "source": "8e7b303567",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.intro": {
+    "text": "Una factura por cada pago a través de Stripe, guardada aquí para ti.",
+    "source": "c2f83f7354",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.item": {
+    "text": "{what, select, month {Pro, mensual} year {Pro, anual} other {Saldo de IA}}",
+    "source": "5b81f430ed",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.none": {
+    "text": "Aún no hay facturas. Cada pago a través de Stripe tendrá la suya aquí.",
+    "source": "02c92c4efc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.number": {
+    "text": "Número",
+    "source": "bd82cf1669",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.paypalNote": {
+    "text": "Los recibos de los pagos con PayPal están en PayPal.",
+    "source": "d11ef05b46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.refunded": {
+    "text": "Reembolsada: factura rectificativa {number}",
+    "source": "36bd833675",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.refundedPart": {
+    "text": "{amount} reembolsado: factura rectificativa {number}",
+    "source": "7ee3be891a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.title": {
+    "text": "Facturas",
+    "source": "b803557509",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.what": {
+    "text": "Concepto",
+    "source": "ca15ebc05a",
     "by": "ai",
     "reviewed": false
   },
@@ -3479,6 +3611,180 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.moveMail.checkoutNote": {
+    "text": "Hoy no se cobra nada. Tu suscripción ya está pagada a través de PayPal hasta el {date}; a partir de entonces, Stripe cobra {price}.",
+    "source": "ea74b764e6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.hello": {
+    "text": "Hola:",
+    "source": "bc50944723",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.helloName": {
+    "text": "Hola, {name}:",
+    "source": "9f7b52b0f2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.moveLink": {
+    "text": "Pasa tu pago a Stripe aquí:",
+    "source": "f420c798c3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedBody": {
+    "text": "Tu pago de Tiledash Pro ahora se hace con Stripe. Tu primer pago con Stripe es de {price} el {date}, cuando termina tu periodo pagado de PayPal. Hoy no se cobró nada.",
+    "source": "ab5db688c9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedPaypal": {
+    "text": "Cancelamos tu suscripción de PayPal, así que PayPal no volverá a cobrarte. Pro sigue sin interrupciones.",
+    "source": "59f77268ab",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.movedSubject": {
+    "text": "Tu pago de Tiledash pasó a Stripe",
+    "source": "4ac68476fc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.planLink": {
+    "text": "Tu plan y tus facturas están en la página de tu plan:",
+    "source": "0b5dba505a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.price": {
+    "text": "{interval, select, month {{amount} al mes} other {{amount} al año}}",
+    "source": "a0b0efce1b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderBody": {
+    "text": "PayPal deja de renovar las suscripciones de Tiledash el {cutoff}. Para seguir con Pro después de tu último periodo de PayPal, pasa tu pago a Stripe en la página de tu plan. Conservas el tiempo ya pagado en PayPal y pagas el mismo precio.",
+    "source": "7f47d1e468",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderNothing": {
+    "text": "Si no pasas tu pago a Stripe, Pro termina cuando acabe tu último periodo de PayPal y tu cuenta vuelve a Free. No se borra nada.",
+    "source": "d9de1739f6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveMail.reminderSubject": {
+    "text": "Pasa tu pago de Tiledash a Stripe",
+    "source": "06d8fba765",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.agree": {
+    "text": "Acepto que desde ahora se me facture solo a través de Stripe, a partir del {date}.",
+    "source": "03c698b0d8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.body": {
+    "text": "PayPal deja de renovar las suscripciones de Tiledash el <b>{cutoff}</b>. Hazlo ahora y Pro sigue sin interrupciones: conservas el tiempo pagado en PayPal y Stripe toma el relevo al mismo precio.",
+    "source": "0cf9302d26",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.cancel": {
+    "text": "Ahora no",
+    "source": "a0e63d7c71",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.continue": {
+    "text": "Continuar a Stripe",
+    "source": "0c45ad0c9a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.dialogIntro": {
+    "text": "Esto es lo que cambia:",
+    "source": "437b904750",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.dialogTitle": {
+    "text": "Pasa tu pago a Stripe",
+    "source": "e4a7a7a724",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.lastDays": {
+    "text": "{days, plural, one {Queda # día} many {Quedan # días} other {Quedan # días}} para cambiar",
+    "source": "9ffa8b3b33",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.move": {
+    "text": "Pasar a Stripe",
+    "source": "d3527cf760",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.movedBody": {
+    "text": "Tu primer pago con Stripe es de {price} el {date}. Tu suscripción de PayPal está cancelada y PayPal no volverá a cobrarte.",
+    "source": "c7fbf94e38",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.movedTitle": {
+    "text": "Tu pago pasó a Stripe",
+    "source": "817e85b1dc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointBreak": {
+    "text": "Pro sigue sin interrupciones.",
+    "source": "1281d5a6d6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointCancel": {
+    "text": "Cuando Stripe esté configurado, cancelamos tu suscripción de PayPal. PayPal no volverá a cobrarte.",
+    "source": "29deac0fbd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointFirst": {
+    "text": "Tu primer pago con Stripe es de <b>{price} el {date}</b>, cuando termina tu periodo pagado de PayPal. Hoy no se cobra nada.",
+    "source": "980ea0b820",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.pointOnly": {
+    "text": "A partir de ahora se te factura <b>solo a través de Stripe</b>.",
+    "source": "e349e05dda",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.stopNote": {
+    "text": "Si te detienes en Stripe, no cambia nada: PayPal sigue activo y puedes hacerlo más tarde.",
+    "source": "770d35a22f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.title": {
+    "text": "Pasa tu pago a Stripe",
+    "source": "e4a7a7a724",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.moveToStripe.ways": {
+    "text": "Tarjeta, iDEAL, Bancontact, Apple Pay o Google Pay, con las facturas guardadas aquí.",
+    "source": "320f063e1f",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.alertsFailed": {
     "text": "No se pudieron guardar las reglas de alerta",
     "source": "5a6d5aed36",
@@ -3602,12 +3908,6 @@
   "account.page.tryAgain": {
     "text": "Reintentar",
     "source": "d8b8392e2c",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.page.welcomePro": {
-    "text": "Te damos la bienvenida a Pro",
-    "source": "86e148d1df",
     "by": "ai",
     "reviewed": false
   },
@@ -4733,6 +5033,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.checkoutCancelled": {
+    "text": "<b>Has cancelado el pago.</b> No se ha cobrado nada y sigues en Free.",
+    "source": "edb92d10e6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.checkoutSucceeded": {
+    "text": "<b>Te damos la bienvenida a Pro.</b> Tu pago se ha completado.",
+    "source": "af3df3a1f8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.compareTitle": {
     "text": "Los planes, lado a lado",
     "source": "c129187e36",
@@ -4742,6 +5054,12 @@
   "account.plan.compareWhat": {
     "text": "Qué incluye",
     "source": "41a1acbef2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.dismiss": {
+    "text": "Cerrar",
+    "source": "7d9eb7acb1",
     "by": "ai",
     "reviewed": false
   },
@@ -4781,18 +5099,6 @@
     "by": "ai",
     "reviewed": false
   },
-  "account.plan.fullBody": {
-    "text": "Free tiene espacio para {free}; Pro para {pro}, con años de historial.",
-    "source": "ce96475d8e",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.plan.fullTitle": {
-    "text": "{what, select, recordings {Todas tus lecturas registradas están en uso} other {Todos tus dashboards están en uso}}",
-    "source": "3ea2608a4c",
-    "by": "ai",
-    "reviewed": false
-  },
   "account.plan.given": {
     "text": "Te lo regala Tiledash: no tienes que pagar nada.",
     "source": "dd5490aeb7",
@@ -4826,12 +5132,6 @@
   "account.plan.keepPro": {
     "text": "Mantener Pro",
     "source": "91328b86b8",
-    "by": "ai",
-    "reviewed": false
-  },
-  "account.plan.kept": {
-    "text": "El historial se guarda {kept}.",
-    "source": "e175e66115",
     "by": "ai",
     "reviewed": false
   },
@@ -4925,12 +5225,6 @@
     "by": "ai",
     "reviewed": false
   },
-  "account.plan.stripeManage": {
-    "text": "Facturas, tu tarjeta, pago mensual o anual y cancelación: en Stripe.",
-    "source": "16ec7d18cb",
-    "by": "ai",
-    "reviewed": false
-  },
   "account.plan.stripeNote": {
     "text": "Pago con Stripe. Tu tarjeta nunca llega a Tiledash.",
     "source": "13d6abc447",
@@ -4986,8 +5280,8 @@
     "reviewed": false
   },
   "account.plan.vatIncluded": {
-    "text": "IVA incluido.",
-    "source": "e043586caf",
+    "text": "Sin IVA.",
+    "source": "45d2f49c38",
     "by": "ai",
     "reviewed": false
   },

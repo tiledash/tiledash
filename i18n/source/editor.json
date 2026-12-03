@@ -4933,6 +4933,42 @@
     "maxLength": 80,
     "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
   },
+  "editor.housePrompt.carRender": {
+    "en": "Your {name} goes along",
+    "context": "Title beside a small picture of the user’s own 3D model of their car (phase 100), under the \"Which car?\" field: that picture is sent with the prompt so the house picture shows this very car. {name} is the model’s name.",
+    "params": {
+      "name": "The car model’s name, such as \"Enyaq RS\"."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
+  },
+  "editor.housePrompt.carRenderAlt": {
+    "en": "A render of the {name} model",
+    "context": "Alternative text of the small render of the car’s 3D model.",
+    "params": {
+      "name": "The car model’s name."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
+  },
+  "editor.housePrompt.carRenderAttach": {
+    "en": "Attach this render in your own chat too, so the picture draws this car.",
+    "context": "Line under that title when the user copies the prompt into their own AI chat: they should attach the render there too.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
+  },
+  "editor.housePrompt.carRenderDownload": {
+    "en": "Download the render",
+    "context": "Link under that line: saves the render of the car’s 3D model as a picture.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
+  },
+  "editor.housePrompt.carRenderSent": {
+    "en": "A render of its 3D model is sent to OpenAI with the prompt, so the picture draws this car. It costs nothing extra.",
+    "context": "Line under that title when Tiledash makes the picture: the render of the car’s model goes to OpenAI along with the prompt, at no extra cost.",
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/houses/housePrompt.messages.ts"
+  },
   "editor.housePrompt.consent": {
     "en": "Your photos and pictures are sent to our image model’s provider to make the picture. Tiledash keeps your photos for 30 days, so we can check the result, then deletes them.",
     "context": "Shown under the generate button when photos go with it: generating means agreeing to this.",
