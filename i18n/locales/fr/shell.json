@@ -731,6 +731,54 @@
     "by": "ai",
     "reviewed": false
   },
+  "shell.paypalStopped.free": {
+    "text": "Sans passage à Stripe, votre compte repasse au forfait Free ce jour-là. Vos tableaux de bord restent.",
+    "source": "c5edfe5139",
+    "by": "ai",
+    "reviewed": false
+  },
+  "shell.paypalStopped.kept": {
+    "text": "Vous gardez Pro jusqu’au <b>{date}</b>, la fin de l’année que vous avez payée.",
+    "source": "a4a05dae1a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "shell.paypalStopped.later": {
+    "text": "Plus tard",
+    "source": "73b6e48a1b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "shell.paypalStopped.lead": {
+    "text": "Si vite qu’il nous fallait un nouveau prestataire de paiement. Tiledash encaisse désormais les paiements via Stripe : carte, iDEAL, Bancontact, Apple Pay ou Google Pay, avec une facture pour chaque paiement.",
+    "source": "c6faf93fe1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "shell.paypalStopped.move": {
+    "text": "Passez à Stripe et Pro continue sans interruption, au même prix : {price}, premier prélèvement le {date}.",
+    "source": "9a4aaedc34",
+    "by": "ai",
+    "reviewed": false
+  },
+  "shell.paypalStopped.moveButton": {
+    "text": "Passer à Stripe",
+    "source": "d3527cf760",
+    "by": "ai",
+    "reviewed": false
+  },
+  "shell.paypalStopped.stopped": {
+    "text": "Nous avons arrêté le renouvellement de votre abonnement annuel PayPal. PayPal ne peut pas le transférer à Stripe, et ainsi PayPal ne vous prélèvera plus rien.",
+    "source": "0e05843458",
+    "by": "ai",
+    "reviewed": false
+  },
+  "shell.paypalStopped.title": {
+    "text": "Tiledash grandit, et vite",
+    "source": "21f6a612fc",
+    "by": "ai",
+    "reviewed": false
+  },
   "shell.releaseNotes.countFixed": {
     "text": "{count, plural, one {# correction} other {# corrections}}",
     "source": "b48d6dd1a9",

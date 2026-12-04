@@ -799,6 +799,61 @@
     "maxLength": 20,
     "file": "packages/ui/src/screens/account/PaymentFailedBanner.messages.ts"
   },
+  "shell.paypalStopped.free": {
+    "en": "Don’t move, and your account goes back to Free on that day. Your dashboards stay.",
+    "context": "Small line under the points: what happens without moving.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/account/paypalStopped.messages.ts"
+  },
+  "shell.paypalStopped.kept": {
+    "en": "You keep Pro until <b>{date}</b>, the end of the year you paid for.",
+    "context": "A point: nothing is lost. The part in <b> is shown bold.",
+    "params": {
+      "date": "The day their paid PayPal year ends, such as \"14 March 2027\"."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/account/paypalStopped.messages.ts"
+  },
+  "shell.paypalStopped.later": {
+    "en": "Later",
+    "context": "Button that closes the message; it doesn’t show again.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/paypalStopped.messages.ts"
+  },
+  "shell.paypalStopped.lead": {
+    "en": "So fast that we needed a new payment provider. Tiledash now takes payments through Stripe: a card, iDEAL, Bancontact, Apple Pay or Google Pay, with an invoice for every payment.",
+    "context": "First paragraph: why payments changed, and what paying through Stripe offers.",
+    "maxLength": 220,
+    "file": "packages/ui/src/screens/account/paypalStopped.messages.ts"
+  },
+  "shell.paypalStopped.move": {
+    "en": "Move to Stripe and Pro carries on without a break, at the same price: {price}, first charged on {date}.",
+    "context": "A point: what moving to Stripe means. Nothing is charged before that date.",
+    "params": {
+      "date": "The day their paid PayPal year ends, such as \"14 March 2027\".",
+      "price": "The price with its interval, such as \"€49 a year\"."
+    },
+    "maxLength": 160,
+    "file": "packages/ui/src/screens/account/paypalStopped.messages.ts"
+  },
+  "shell.paypalStopped.moveButton": {
+    "en": "Move to Stripe",
+    "context": "Button that goes to Settings › Plan, where the move starts.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/paypalStopped.messages.ts"
+  },
+  "shell.paypalStopped.stopped": {
+    "en": "We stopped your yearly PayPal subscription from renewing. PayPal can’t hand it over to Stripe, and this way it never charges you again.",
+    "context": "A point: what Tiledash did to the person’s PayPal subscription, and why.",
+    "maxLength": 180,
+    "file": "packages/ui/src/screens/account/paypalStopped.messages.ts"
+  },
+  "shell.paypalStopped.title": {
+    "en": "Tiledash is growing, fast",
+    "context": "Title of the message. Said with some pride, plainly: more and more people use Tiledash.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/account/paypalStopped.messages.ts"
+  },
   "shell.releaseNotes.countFixed": {
     "en": "{count, plural, other {# fixed}}",
     "context": "A small chip beside a release’s version: how many of its changes are fixes, such as “1 fixed”.",
