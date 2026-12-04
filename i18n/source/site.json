@@ -1136,6 +1136,17 @@
     "maxLength": 30,
     "file": "packages/ui/src/site/FloorPlanShowcase.messages.ts"
   },
+  "site.footer.address": {
+    "en": "{street}, {postcode} {town}, the Netherlands",
+    "context": "The seller’s address in the footer of the public site, as required for online sellers. {street}, {postcode} and {town} are filled in as they are (Dutch street, postcode and town); only “the Netherlands” is translated.",
+    "params": {
+      "postcode": "Dutch postcode, as is (8141 SG).",
+      "street": "Street and house number, as is (Pastorielaan 2).",
+      "town": "Town, as is (Heino)."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/site/SiteFooter.messages.ts"
+  },
   "site.footer.athom": {
     "en": "Tiledash is not affiliated with or endorsed by Athom. Homey is a trademark of Athom B.V.",
     "context": "Legal line at the very bottom of the public site: Tiledash is independent of Athom, the company that makes Homey. Tiledash, Athom, Homey and Athom B.V. are names.",
@@ -1158,6 +1169,24 @@
     "en": "Tiledash home",
     "context": "Screen reader label of the Tiledash logo in the footer of the public site: it links to the home page. Tiledash is the product name.",
     "maxLength": 40,
+    "file": "packages/ui/src/site/SiteFooter.messages.ts"
+  },
+  "site.footer.kvk": {
+    "en": "KvK {number}",
+    "context": "The seller’s Dutch Chamber of Commerce number in the footer of the public site. KvK (Kamer van Koophandel) is kept as it is in every language, as it is the register’s name; {number} is the number.",
+    "params": {
+      "number": "The Chamber of Commerce number, eight digits."
+    },
+    "maxLength": 30,
+    "file": "packages/ui/src/site/SiteFooter.messages.ts"
+  },
+  "site.footer.vat": {
+    "en": "VAT {number}",
+    "context": "The seller’s VAT identification number in the footer of the public site. {number} is the number (starts with NL). Use the language’s usual short name for VAT (btw, MwSt., IVA, TVA, MVA, moms).",
+    "params": {
+      "number": "The VAT identification number, starting with NL."
+    },
+    "maxLength": 30,
     "file": "packages/ui/src/site/SiteFooter.messages.ts"
   },
   "site.footer.write": {
@@ -2307,9 +2336,9 @@
     "file": "packages/ui/src/site/PricingTable.messages.ts"
   },
   "site.pricingTable.noteIncludingVat": {
-    "en": "No VAT is charged. Pay monthly or yearly with PayPal, and cancel any time. Going back to Free never deletes your dashboards.",
-    "context": "Note under the plans table: no VAT (value added tax) is charged, payment is with PayPal per month or year, and ending Pro deletes nothing. PayPal is a product name.",
-    "maxLength": 150,
+    "en": "No VAT is charged. Pay monthly or yearly by card, iDEAL, Bancontact, Apple Pay or Google Pay, and cancel any time. Going back to Free never deletes your dashboards.",
+    "context": "Note under the plans table: no VAT (value added tax) is charged, payment is per month or year with one of the listed payment methods, and ending Pro deletes nothing. iDEAL, Bancontact, Apple Pay and Google Pay are product names.",
+    "maxLength": 200,
     "file": "packages/ui/src/site/PricingTable.messages.ts"
   },
   "site.pricingTable.noteNoPrices": {
@@ -2319,9 +2348,9 @@
     "file": "packages/ui/src/site/PricingTable.messages.ts"
   },
   "site.pricingTable.notePlusVat": {
-    "en": "Plus VAT where it applies. Pay monthly or yearly with PayPal, and cancel any time. Going back to Free never deletes your dashboards.",
-    "context": "Note under the plans table: VAT (value added tax) is added to the prices where it applies, payment is with PayPal per month or year, and ending Pro deletes nothing. PayPal is a product name.",
-    "maxLength": 160,
+    "en": "Plus VAT where it applies. Pay monthly or yearly by card, iDEAL, Bancontact, Apple Pay or Google Pay, and cancel any time. Going back to Free never deletes your dashboards.",
+    "context": "Note under the plans table: VAT (value added tax) is added to the prices where it applies, payment is per month or year with one of the listed payment methods, and ending Pro deletes nothing. iDEAL, Bancontact, Apple Pay and Google Pay are product names.",
+    "maxLength": 210,
     "file": "packages/ui/src/site/PricingTable.messages.ts"
   },
   "site.reference.attribute": {

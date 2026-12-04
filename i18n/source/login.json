@@ -858,9 +858,9 @@
     "file": "packages/ui/src/screens/login/keptData.messages.ts"
   },
   "login.kept.proWhat": {
-    "en": "Your payment details stay with PayPal. Tiledash keeps your subscription: its plan, its status and PayPal’s reference for it.",
-    "context": "What is kept for paying customers, as one paragraph under \"If you take Pro\". PayPal is the payment company and stays as written.",
-    "maxLength": 160,
+    "en": "Your payment details stay with Stripe or PayPal. Tiledash keeps your subscription and a copy of your invoices, for 7 years as Dutch tax law requires.",
+    "context": "What is kept for paying customers, as one paragraph under \"If you take Pro\". Stripe and PayPal are the payment companies and stay as written; the invoices are kept 7 years because Dutch tax law requires it, also after the account is deleted.",
+    "maxLength": 170,
     "file": "packages/ui/src/screens/login/keptData.messages.ts"
   },
   "login.kept.proWhen": {
