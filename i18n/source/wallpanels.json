@@ -5,6 +5,12 @@
     "maxLength": 30,
     "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
   },
+  "wallpanels.setup.addSleepTime": {
+    "en": "Add a time",
+    "context": "Button under the \"By time of day\" list of a wall panel: adds a time (such as 19:00 to 07:00) with its own dashboard to show while asleep.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
   "wallpanels.setup.afterMinutes": {
     "en": "{minutes, plural, one {After # minute} other {After # minutes}}",
     "context": "Choice in a dropdown that sets a time: the panel falls asleep after this many minutes without a touch, such as \"After 5 minutes\".",
@@ -69,6 +75,12 @@
     "en": "when it falls asleep, what it shows then, dimming",
     "context": "Grey words beside the closed \"Custom\" fold: what it holds.",
     "maxLength": 70,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.darkBetween": {
+    "en": "Dark between",
+    "context": "Words before two time boxes once \"By the clock\" is chosen: \"Dark between 19:00 and 07:00\". Followed by a time box, \"and\" and another time box.",
+    "maxLength": 24,
     "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
   },
   "wallpanels.setup.dashboard": {
@@ -254,6 +266,36 @@
     "maxLength": 110,
     "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
   },
+  "wallpanels.setup.lightDarkClock": {
+    "en": "By the clock",
+    "context": "Second option of the \"Light and dark\" switch: Automatic themes turn dark between two set times and light outside them. The other option is \"Like the device\".",
+    "maxLength": 22,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.lightDarkClockHint": {
+    "en": "Dashboards with an Automatic theme are dark between these times and light outside them, whatever the tablet is set to.",
+    "context": "Help text under the times once \"By the clock\" is chosen for \"Light and dark\". An Automatic theme has a light and a dark half; other themes stay as they are.",
+    "maxLength": 160,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.lightDarkDevice": {
+    "en": "Like the device",
+    "context": "First option of the \"Light and dark\" switch: Automatic themes follow the light or dark setting of the tablet itself. The other option is \"By the clock\".",
+    "maxLength": 22,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.lightDarkDeviceHint": {
+    "en": "Dashboards with an Automatic theme turn light or dark as the tablet is set.",
+    "context": "Help text under the \"Light and dark\" switch while \"Like the device\" is chosen. An Automatic theme has a light and a dark half.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.lightDarkHeading": {
+    "en": "Light and dark",
+    "context": "Label above a two-option switch in the Screen tab of a wall panel: whether dashboards with an Automatic theme turn light or dark as the tablet is set, or by the clock.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
   "wallpanels.setup.linkHint": {
     "en": "Opening this link starts the panel straight away, so a tablet that opens it on start runs the panel on its own.",
     "context": "Help text under the panel’s link. Opening the link runs the panel at once, so a tablet set to open it at start-up becomes a wall panel by itself.",
@@ -294,6 +336,12 @@
     "en": "Never",
     "context": "Choice in a dropdown that sets a time (when the panel falls asleep, how often an e-ink screen clears itself, when popups close): it never happens.",
     "maxLength": 20,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.removeSleepTime": {
+    "en": "Remove this time",
+    "context": "Screen reader label (tooltip) of a small X button at the end of a row in the \"By time of day\" list. It removes that time and its dashboard.",
+    "maxLength": 40,
     "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
   },
   "wallpanels.setup.saveAndStart": {
@@ -419,6 +467,12 @@
     "maxLength": 110,
     "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
   },
+  "wallpanels.setup.sleepOtherTimes": {
+    "en": "At other times",
+    "context": "Grey words under \"Show while asleep\" once the panel has set times with their own sleep dashboard: this dashboard shows while asleep outside those times.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
   "wallpanels.setup.sleepScreenTag": {
     "en": "Sleep screen",
     "context": "Small text beside a dashboard in the list of dashboards to add to the panel: the panel shows this one while it sleeps, such as a big clock.",
@@ -435,6 +489,33 @@
     "en": "Show the time while asleep",
     "context": "Label of a switch in the sleep section, also its name for screen readers. The time shows above the sleep dashboard while the panel sleeps.",
     "maxLength": 40,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.sleepTimeDashboard": {
+    "en": "Dashboard at this time",
+    "context": "Name of the dropdown that picks the dashboard a sleeping panel shows at a set time, read out by screen readers. Not visible as text.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.sleepTimeShows": {
+    "en": "shows",
+    "context": "Word between a time (\"Between 19:00 and 07:00\") and a dropdown with a dashboard: at that time the sleeping panel shows that dashboard. Lower case.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.sleepTimesHeading": {
+    "en": "By time of day",
+    "context": "Small heading above a list of times, each with its own dashboard to show while the wall panel sleeps, such as a light clock by day and a dark one at night.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
+  },
+  "wallpanels.setup.sleepTimesHint": {
+    "en": "Show another dashboard while asleep at set times, such as a dark clock at night. The first time that matches wins; at other times it shows {name}.",
+    "context": "Help text under the \"By time of day\" heading in the sleep settings of a wall panel. \"Wins\": when two times overlap, the one higher in the list is used.",
+    "params": {
+      "name": "The name of the dashboard picked under \"Show while asleep\". Not translated."
+    },
+    "maxLength": 190,
     "file": "packages/ui/src/screens/WallPanelSetupDialog.messages.ts"
   },
   "wallpanels.setup.startsHere": {
