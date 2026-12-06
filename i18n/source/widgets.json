@@ -421,6 +421,14 @@
     "context": "Screen reader name of an electricity price chart.",
     "file": "packages/ui/src/elements/messages.ts"
   },
+  "widgets.elements.flowBack": {
+    "en": "Back to {name}",
+    "context": "Screen reader name of the button that zooms an energy flow drawing back out one level.",
+    "params": {
+      "name": "The level it goes back to: “Energy flow”, a zone’s name or “House”."
+    },
+    "file": "packages/ui/src/elements/messages.ts"
+  },
   "widgets.elements.flowBattery": {
     "en": "Battery",
     "context": "Caption in an energy flow drawing: the home battery, idle.",
@@ -467,6 +475,43 @@
     "en": "House",
     "context": "Caption in an energy flow drawing: the house using power.",
     "maxLength": 14,
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.flowLookInside": {
+    "en": "Look inside {name}",
+    "context": "Screen reader name of a node in an energy flow drawing that zooms in to what it is made of (a house, a floor, a room, a battery).",
+    "params": {
+      "name": "What it looks inside: “House”, “Battery” or a zone’s name from Homey."
+    },
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.flowMore": {
+    "en": "{count} more",
+    "context": "In an energy flow drawing, zoomed into a room or the house: a node holding the places or devices that did not fit.",
+    "params": {
+      "count": "How many places or devices it holds, a number."
+    },
+    "maxLength": 16,
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.flowNotMeasured": {
+    "en": "Not measured",
+    "context": "In an energy flow drawing, zoomed into the house: power the house uses that no device measures.",
+    "maxLength": 16,
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.flowOpenDevice": {
+    "en": "Open {name}",
+    "context": "Screen reader name of a device in an energy flow drawing; opens its controls.",
+    "params": {
+      "name": "The device’s name, as named in Homey."
+    },
+    "file": "packages/ui/src/elements/messages.ts"
+  },
+  "widgets.elements.flowOverview": {
+    "en": "Energy flow",
+    "context": "First step of the path shown while zoomed into an energy flow drawing; goes back to the whole picture.",
+    "maxLength": 18,
     "file": "packages/ui/src/elements/messages.ts"
   },
   "widgets.elements.flowSolar": {

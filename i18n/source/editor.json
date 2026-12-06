@@ -3591,6 +3591,12 @@
     "maxLength": 30,
     "file": "packages/ui/src/dashboard/HdEnergySettings.messages.ts"
   },
+  "editor.energySettings.addModule": {
+    "en": "Add a battery",
+    "context": "Quiet button under “Inside the battery”: it opens a picker to add a battery (its power reading) that sits inside the home battery.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdEnergySettings.messages.ts"
+  },
   "editor.energySettings.addReading": {
     "en": "Add a reading",
     "context": "Quiet button under the readings of a part: it opens a picker to add a power reading or variable. A reading is a measurement of a device.",
@@ -3657,6 +3663,12 @@
     "maxLength": 36,
     "file": "packages/ui/src/dashboard/HdEnergySettings.messages.ts"
   },
+  "editor.energySettings.findModules": {
+    "en": "Find them again",
+    "context": "Quiet button under “Inside the battery” once batteries were picked: Tiledash finds the batteries inside by itself again.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdEnergySettings.messages.ts"
+  },
   "editor.energySettings.followPart": {
     "en": "Follow my meters",
     "context": "Button on an energy part (solar, grid…) of a house that was given readings of its own: makes it follow the account’s energy meters again.",
@@ -3679,6 +3691,24 @@
     "en": "Grid",
     "context": "Name of the part of the Energy flow for the electricity grid (the public network). Also named in a note about parts that are set on the tile itself.",
     "maxLength": 20,
+    "file": "packages/ui/src/dashboard/HdEnergySettings.messages.ts"
+  },
+  "editor.energySettings.modulesFound": {
+    "en": "Found",
+    "context": "Small chip beside “Inside the battery” while the batteries inside are found by themselves rather than picked.",
+    "maxLength": 16,
+    "file": "packages/ui/src/dashboard/HdEnergySettings.messages.ts"
+  },
+  "editor.energySettings.modulesHint": {
+    "en": "Tap the battery on the tile to see these. Left alone, they are found: every battery the readings above don’t count.",
+    "context": "Grey hint under “Inside the battery”: tapping the battery on the Energy flow tile shows these batteries; without picking, Tiledash finds them itself as every battery device not already counted in the battery part.",
+    "maxLength": 150,
+    "file": "packages/ui/src/dashboard/HdEnergySettings.messages.ts"
+  },
+  "editor.energySettings.modulesTitle": {
+    "en": "Inside the battery",
+    "context": "Small heading in the home battery’s part of the Energy flow settings: the separate batteries (modules) inside the home battery, shown when someone taps the battery on the tile.",
+    "maxLength": 30,
     "file": "packages/ui/src/dashboard/HdEnergySettings.messages.ts"
   },
   "editor.energySettings.nothingPicked": {
