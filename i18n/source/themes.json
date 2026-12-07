@@ -1111,7 +1111,7 @@
     "en": "auto",
     "context": "Placeholder in the small field for the colour code (such as #1a2b3c) of a colour field in the theme editor, shown when the colour is not a plain code because it is worked out from other colours. Short, lower case, like \"automatic\".",
     "maxLength": 10,
-    "file": "packages/ui/src/components/HdColorField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColorField.messages.ts"
   },
   "themes.colours.accent": {
     "en": "Accent",
@@ -2197,7 +2197,7 @@
     "en": "A colour",
     "context": "Small button under the colours of a gradient in the theme editor, with a plus icon: it adds one more colour to the gradient. Read as \"(add) a colour\".",
     "maxLength": 16,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.colourLabel": {
     "en": "{label}: colour {number}",
@@ -2207,13 +2207,13 @@
       "number": "Which colour of the gradient it is, counted from 1."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.direction": {
     "en": "Direction",
     "context": "Name of the slider in a gradient fill of the theme editor that sets the angle along which the colours blend, in degrees.",
     "maxLength": 16,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.directionLabel": {
     "en": "{label}: direction",
@@ -2222,13 +2222,13 @@
       "label": "The name of the fill field, such as Background. Already translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.duplicate": {
     "en": "The same colour again as the next step",
     "context": "Tooltip of the small button next to a colour of a gradient in the theme editor: it adds a copy of that colour right after it. A command, in the sense of \"add the same colour again\".",
     "maxLength": 60,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.duplicateLabel": {
     "en": "Colour {number} again as the next step",
@@ -2237,7 +2237,7 @@
       "number": "Which colour of the gradient it is, counted from 1."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.kindLabel": {
     "en": "{label}: colour or gradient",
@@ -2246,25 +2246,25 @@
       "label": "The name of the fill field, such as Background. Already translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.kindLinear": {
     "en": "Gradient",
     "context": "Choice in the row of three (Colour, Gradient, Glow) in the theme editor that says what fills a surface: a smooth blend from one colour to another along a line.",
     "maxLength": 14,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.kindRadial": {
     "en": "Glow",
     "context": "Choice in the row of three (Colour, Gradient, Glow) in the theme editor that says what fills a surface: a blend that spreads out from a point, like a glow.",
     "maxLength": 14,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.kindSolid": {
     "en": "Colour",
     "context": "Choice in the row of three (Colour, Gradient, Glow) in the theme editor that says what fills a surface: one plain colour. Also the name of the colour field inside a fill that is a plain colour.",
     "maxLength": 14,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.positionLabel": {
     "en": "Where colour {number} sits",
@@ -2273,7 +2273,7 @@
       "number": "Which colour of the gradient it is, counted from 1."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.removeLabel": {
     "en": "Remove colour {number}",
@@ -2282,13 +2282,13 @@
       "number": "Which colour of the gradient it is, counted from 1."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.toGradient": {
     "en": "Make it a gradient",
     "context": "Tooltip of the small gradient button next to a colour field in the theme editor: it turns the plain colour into a gradient. A command.",
     "maxLength": 32,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fillField.toGradientLabel": {
     "en": "{label}: make it a gradient",
@@ -2297,43 +2297,43 @@
       "label": "The name of the colour field, such as Background. Already translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/components/HdFillField.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFillField.messages.ts"
   },
   "themes.fontPicker.categoryDisplay": {
     "en": "display",
     "context": "Small grey text after the name of a Google font that says what kind of font it is: a decorative font for big titles (display). Lower case, a typography word.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.categoryHandwriting": {
     "en": "handwriting",
     "context": "Small grey text after the name of a Google font that says what kind of font it is: letters that look handwritten. Lower case, a typography word.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.categoryMonospace": {
     "en": "monospace",
     "context": "Small grey text after the name of a Google font that says what kind of font it is: every letter has the same width, like in code (monospace). Lower case, a typography word.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.categorySans": {
     "en": "sans-serif",
     "context": "Small grey text after the name of a Google font that says what kind of letters it has: without the little feet on the letters (sans-serif). Lower case, a typography word.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.categorySerif": {
     "en": "serif",
     "context": "Small grey text after the name of a Google font that says what kind of letters it has: with little feet on the letters (serif). Lower case, a typography word.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.copyNote": {
     "en": "Picking a font copies it to Tiledash's server; it shows in the preview a moment later. Nobody looking at a dashboard talks to Google.",
     "context": "Small explanation under the list of Google fonts in the theme editor: when a font is picked, Tiledash copies it to its own server, so the preview takes a moment, and people who look at a dashboard never connect to Google (a privacy promise). Tiledash is the product name.",
     "maxLength": 170,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.current": {
     "en": "{label}: <b>{font}</b>",
@@ -2343,73 +2343,73 @@
       "label": "What the font is for, such as \"Big numbers and titles\". Already translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.dropLabel": {
     "en": "Add a font file (woff2, ttf or otf, up to 2 MB)",
     "context": "Text of the button with a plus icon in the theme editor that lets the person choose a font file from their computer. The file types and the size limit in the brackets stay as they are. A command.",
     "maxLength": 70,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.failedIt": {
     "en": "Couldn’t get it, pick it again",
     "context": "Small red text after the name of a Google font in the font list in the theme editor when copying that font failed. Picking the font again tries once more.",
     "maxLength": 44,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.gettingIt": {
     "en": "Getting it…",
     "context": "Small grey text after the name of a Google font in the font list in the theme editor while Tiledash copies that font, which takes a moment. A status.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.licence": {
     "en": "Only fonts you may use: you are responsible for the font's licence.",
     "context": "Small warning under the button that uploads a font file in the theme editor: only upload fonts that you are allowed to use, because the person is responsible for the licence of the font.",
     "maxLength": 90,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.limitedIt": {
     "en": "Too many new fonts today",
     "context": "Small red text after the name of a Google font in the font list in the theme editor when the limit of new fonts per day is reached, so this font cannot be added today.",
     "maxLength": 36,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.sample": {
     "en": "1.71 kW · Living room",
     "context": "Sample text after the name of each font in the list of fonts that come with Tiledash, to show how a number and a word look in that font. Demo content: a power reading and the name of a room, with a dot between them. Use the number style and the usual word for a living room of your language.",
     "maxLength": 40,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.searchHint": {
     "en": "Type a name to search Google’s fonts, such as “Fraunces” or “Space Grotesk”.",
     "context": "Small text under the search field before anything is typed: the person types a font name to search. The two example names are real fonts and stay as they are, in quotation marks of your language.",
     "maxLength": 100,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.searchNone": {
     "en": "No Google font is called that.",
     "context": "Small text under the search field when the search found no font: no font of Google has the name that was typed.",
     "maxLength": 50,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.searchPlaceholder": {
     "en": "Search Google Fonts",
     "context": "Placeholder in the search field above the list of Google fonts in the theme editor. Also the name of the field for screen readers. \"Google Fonts\" is a service name, not translated.",
     "maxLength": 32,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.sourceBundled": {
     "en": "With Tiledash",
     "context": "Choice in the row of three (With Tiledash, Google Fonts, Your own) above a font list in the theme editor: the fonts that come built into Tiledash. Tiledash is the product name.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.sourceGoogle": {
     "en": "Google Fonts",
     "context": "Choice in the row of three (With Tiledash, Google Fonts, Your own) above a font list in the theme editor: search the free fonts of Google. \"Google Fonts\" is a service name, not translated.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.sourceLabel": {
     "en": "{label}: where from",
@@ -2418,19 +2418,19 @@
       "label": "What the font is for, such as \"Big numbers and titles\". Already translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.sourceUpload": {
     "en": "Your own",
     "context": "Choice in the row of three (With Tiledash, Google Fonts, Your own) above a font list in the theme editor: font files that the person uploaded themselves. Short for \"your own fonts\".",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.fontPicker.uploaded": {
     "en": "uploaded",
     "context": "Small grey text after the name of a font file the person uploaded earlier, in the list of their own fonts in the theme editor. A status, lower case.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdFontPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdFontPicker.messages.ts"
   },
   "themes.pair.addDark": {
     "en": "Add dark…",

@@ -6654,7 +6654,7 @@
       "noun": "What the list holds: device, flow, mood or dashboard. A code, not translated; the message has a branch for each."
     },
     "maxLength": 300,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.allPicked": {
     "en": "Every {noun, select, device {device} flow {Flow} mood {Mood} dashboard {dashboard} other {item}} that fits is picked.",
@@ -6663,7 +6663,7 @@
       "noun": "What the list holds: device, flow, mood or dashboard. A code, not translated; the message has a branch for each."
     },
     "maxLength": 300,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.atLeast": {
     "en": "at least {min, number}",
@@ -6672,7 +6672,7 @@
       "min": "The least the list must hold. A number."
     },
     "maxLength": 30,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.atMost": {
     "en": "at most {max, number}",
@@ -6681,7 +6681,7 @@
       "max": "The most the list can hold. A number."
     },
     "maxLength": 30,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.atMostFull": {
     "en": "At most {max, number}",
@@ -6690,7 +6690,7 @@
       "max": "The most the list can hold. A number."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.count": {
     "en": "{noun, select, device {{count, plural, one {# device} other {# devices}}} flow {{count, plural, one {# Flow} other {# Flows}}} mood {{count, plural, one {# Mood} other {# Moods}}} dashboard {{count, plural, one {# dashboard} other {# dashboards}}} other {{count, plural, one {# item} other {# items}}}}",
@@ -6700,13 +6700,13 @@
       "noun": "What the list holds: device, flow, mood or dashboard. A code, not translated; the message has a branch for each."
     },
     "maxLength": 600,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.doneAdding": {
     "en": "Done adding",
     "context": "Small button under the search list that closes it again, after one or more were added. A command.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.moveDown": {
     "en": "Move {name} down",
@@ -6715,7 +6715,7 @@
       "name": "The name of the picked device, flow, mood or dashboard. Not translated."
     },
     "maxLength": 80,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.moveUp": {
     "en": "Move {name} up",
@@ -6724,13 +6724,13 @@
       "name": "The name of the picked device, flow, mood or dashboard. Not translated."
     },
     "maxLength": 80,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.noMatch": {
     "en": "Nothing matches.",
     "context": "Line in the list of what can still be added when the search finds nothing.",
     "maxLength": 40,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.noneYet": {
     "en": "{noun, select, device {No devices picked yet.} flow {No Flows picked yet.} mood {No Moods picked yet.} dashboard {No dashboards picked yet.} other {Nothing picked yet.}}",
@@ -6739,7 +6739,7 @@
       "noun": "What the list holds: device, flow, mood or dashboard. A code, not translated; the message has a branch for each."
     },
     "maxLength": 400,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.remove": {
     "en": "Remove {name}",
@@ -6748,19 +6748,19 @@
       "name": "The name of the picked device, flow, mood or dashboard. Not translated."
     },
     "maxLength": 80,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.removedName": {
     "en": "Removed from Homey",
     "context": "Name shown on a row of the picked list in place of a device, flow, mood or dashboard that no longer exists on the Homey (the smart-home hub). Under it a reason is shown. A status, not a command.",
     "maxLength": 40,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.removedReason": {
     "en": "No longer on this Homey",
     "context": "Reason shown in small warning text under a row of the picked list that no longer exists on the Homey (the smart-home hub).",
     "maxLength": 50,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.orderedPick.searchPlaceholder": {
     "en": "Search {noun, select, device {devices} flow {Flows} mood {Moods} dashboard {dashboards} other {items}}",
@@ -6769,7 +6769,7 @@
       "noun": "What the list holds: device, flow, mood or dashboard. A code, not translated; the message has a branch for each."
     },
     "maxLength": 300,
-    "file": "packages/ui/src/components/orderedPick.messages.ts"
+    "file": "packages/ui-kit/src/components/orderedPick.messages.ts"
   },
   "editor.ownSettings.chartNote": {
     "en": "Energy and prices chart as their own bars, {time}: no chart type, range or detail to choose.",
@@ -11537,13 +11537,13 @@
     "en": "Select tiles to style them.",
     "context": "Text on the stage of the style dialog when no tile is selected: the person should select tiles on the dashboard to change their style. A command.",
     "maxLength": 50,
-    "file": "packages/ui/src/dashboard/HdTileStage.messages.ts"
+    "file": "packages/ui-elements/src/render/HdTileStage.messages.ts"
   },
   "editor.tileStage.livePreview": {
     "en": "Live preview",
     "context": "Small label in the corner of a stage that shows the selected tiles as they look right now, with live values and the style being edited.",
     "maxLength": 24,
-    "file": "packages/ui/src/dashboard/HdTileStage.messages.ts"
+    "file": "packages/ui-elements/src/render/HdTileStage.messages.ts"
   },
   "editor.tilesField.arrange": {
     "en": "Arrange…",

@@ -773,7 +773,7 @@
     "en": "Choose",
     "context": "Button in the \"back to Free\" panel that opens the choice of which recordings, dashboards or Homey keep going on Free.",
     "maxLength": 16,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.dashboardsAllStay": {
     "en": "{count, plural, one {Your # dashboard stays} other {Your # dashboards stay}}",
@@ -782,7 +782,7 @@
       "count": "How many dashboards there are."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.dashboardsStay": {
     "en": "{limit, plural, one {# of your {total} dashboards stays} other {# of your {total} dashboards stay}}",
@@ -792,7 +792,7 @@
       "total": "How many dashboards there are."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.dashboardsStayText": {
     "en": "{paused, plural, one {Free has room for {limit}. Choose which; the other one is paused, kept as it is, and back with Pro.} other {Free has room for {limit}. Choose which; the other # are paused, kept as they are, and back with Pro.}}",
@@ -802,13 +802,13 @@
       "paused": "How many dashboards are paused."
     },
     "maxLength": 140,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.historyHidden": {
     "en": "Older history is hidden, not deleted",
     "context": "Line in the \"back to Free\" panel about recorded history beyond what Free keeps.",
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.historyHiddenText": {
     "en": "Free shows {detailed, plural, one {# day} other {# days}} in detail and {hourly, plural, one {# day} other {# days}} hourly. The rest is kept for {kept, plural, one {# day} other {# days}}, so it’s all back if you return to Pro.",
@@ -819,7 +819,7 @@
       "kept": "Days the hidden history is kept."
     },
     "maxLength": 180,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.homeysStay": {
     "en": "{limit, plural, one {# of your {total} Homeys stays connected} other {# of your {total} Homeys stay connected}}",
@@ -829,7 +829,7 @@
       "total": "How many Homeys there are."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.homeysStayText": {
     "en": "{paused, plural, one {Choose which; the other one is paused: its dashboards and recordings wait until you go Pro again.} other {Choose which; the other # are paused: their dashboards and recordings wait until you go Pro again.}}",
@@ -838,7 +838,7 @@
       "paused": "How many Homeys are paused."
     },
     "maxLength": 140,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.monthsFree": {
     "en": "{count, plural, one {# month free} other {# months free}}",
@@ -847,13 +847,13 @@
       "count": "How many months a year of Pro saves."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.nothingChanges": {
     "en": "Nothing changes about them.",
     "context": "Text under \"Your … dashboards stay\".",
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.price": {
     "en": "{interval, select, month {{price} a month} other {{price} a year}}",
@@ -863,7 +863,7 @@
       "price": "The amount with its currency, such as \"€4\"."
     },
     "maxLength": 30,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.recordingInterval": {
     "en": "{minute, select, yes {At most every minute, as Free records.} other {At most every {seconds} s, as Free records.}}",
@@ -873,13 +873,13 @@
       "seconds": "How many seconds apart, when not a minute."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.recordingSame": {
     "en": "Recording works the same",
     "context": "Line in the \"back to Free\" panel when the account records nothing: recording works on Free as before.",
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.recordingsKeepGoing": {
     "en": "{count, plural, one {Your # recording keeps going} other {All # recordings keep going}}",
@@ -888,7 +888,7 @@
       "count": "How many recordings there are."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.recordingsPause": {
     "en": "{over, plural, one {# recording of your {total} pauses} other {# recordings of your {total} pause}}",
@@ -898,7 +898,7 @@
       "total": "How many recordings there are in all."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.recordingsPauseText": {
     "en": "Free records {limit}. Choose which keep going; the others pause and keep their history.",
@@ -907,7 +907,7 @@
       "limit": "How many readings Free records: a bare number, so add the noun your language needs."
     },
     "maxLength": 120,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.save": {
     "en": "save {percent}",
@@ -916,7 +916,7 @@
       "percent": "The saving, as a percentage such as \"17%\"."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/billingViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billingActions.alreadyPro": {
     "en": "You already have Pro",
@@ -2701,7 +2701,7 @@
     "en": "Chat with Tiledash AI",
     "context": "Line in the balance history for a message in the chat with Tiledash’s AI assistant. Tiledash AI is the assistant’s name; keep it.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.assistantChat": {
     "en": "Tiledash AI: {title}",
@@ -2710,7 +2710,7 @@
       "title": "The chat’s title, a few words the assistant gave it."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.balance": {
     "en": "{amount} left",
@@ -2719,13 +2719,13 @@
       "amount": "An amount of money, such as \"€4.85\"."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.buy": {
     "en": "Top up",
     "context": "Button that opens the choice of an amount to add to the AI balance.",
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.buyBody": {
     "en": "A chat message costs a few cents, a picture {picture} and a wallpaper {wallpaper}. A try that fails costs nothing. Your balance doesn’t expire.",
@@ -2735,7 +2735,7 @@
       "wallpaper": "What a wallpaper costs, such as \"€1.00\"."
     },
     "maxLength": 180,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.buyBodyPictures": {
     "en": "A picture costs {picture} and a wallpaper {wallpaper}. A try that fails costs nothing. Your balance doesn’t expire.",
@@ -2745,19 +2745,19 @@
       "wallpaper": "What a wallpaper costs, such as \"€1.00\"."
     },
     "maxLength": 180,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.buyTitle": {
     "en": "Top up",
     "context": "Heading of the area where the person picks an amount to add to the AI balance and pays.",
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.givenBack": {
     "en": "Given back by Tiledash",
     "context": "Line in the balance history when Tiledash’s team gave a picture’s price back for a bad picture, without a reason.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.givenBackWhy": {
     "en": "Given back by Tiledash: {reason}",
@@ -2766,13 +2766,13 @@
       "reason": "The reason, written by Tiledash’s team in English, such as \"two front doors\"."
     },
     "maxLength": 120,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.granted": {
     "en": "Given by Tiledash",
     "context": "Line in the balance history when Tiledash’s team added to the balance as a gift or for support, without a reason.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.grantedWhy": {
     "en": "Given by Tiledash: {reason}",
@@ -2781,97 +2781,97 @@
       "reason": "The reason, written by Tiledash’s team in English, such as \"for the bug\"."
     },
     "maxLength": 120,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.historyLabel": {
     "en": "Balance history",
     "context": "Spoken label of the list of changes to the person’s AI balance.",
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.intro": {
     "en": "For Tiledash AI and pictures made with AI.",
     "context": "Line under the title of the AI balance card: what the balance pays for. Tiledash AI is the chat assistant’s name; keep it.",
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.introPictures": {
     "en": "For pictures made with AI.",
     "context": "Line under the title of the AI balance card: what the balance pays for, for an account that doesn’t have the chat assistant yet (it is rolling out).",
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.noHistory": {
     "en": "Nothing here yet. Top-ups and what you spend show up here.",
     "context": "Shown in place of the history on the AI balance card when nothing has changed the balance yet.",
     "maxLength": 70,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.notNow": {
     "en": "Not now",
     "context": "Button that closes the choice of an amount to add without paying.",
     "maxLength": 16,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.outTitle": {
     "en": "Your AI balance is empty",
     "context": "Heading of the area where the person tops up their AI balance, shown when nothing is left of it.",
     "maxLength": 30,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.packsLabel": {
     "en": "Amount",
     "context": "Spoken label of the choice between the amounts that can be added (a radio group).",
     "maxLength": 16,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.purchase": {
     "en": "Topped up · PayPal",
     "context": "Line in the balance history for money added to the AI balance, paid with PayPal. The amount shows next to it.",
     "maxLength": 50,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.purchaseStripe": {
     "en": "Topped up · Stripe",
     "context": "Line in the balance history for money added to the AI balance, paid through Stripe. Stripe is the payment provider’s name; keep it as is. The amount shows next to it.",
     "maxLength": 50,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.refund": {
     "en": "Taken back with a refund",
     "context": "Line in the balance history when a payment was refunded and what was left of that top-up was taken back.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.returned": {
     "en": "Couldn’t make it: given back",
     "context": "Line in the balance history when making a picture failed, so its price was given back automatically.",
     "maxLength": 50,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.spend": {
     "en": "Made a house picture",
     "context": "Line in the balance history for making a picture of a house.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.spendFloorPlan": {
     "en": "Made a floor plan picture",
     "context": "Line in the balance history for making a picture of a floor plan level.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.spendWallpaper": {
     "en": "Made a wallpaper",
     "context": "Line in the balance history for making a wallpaper (a day and a night picture) with AI.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.title": {
     "en": "AI balance",
     "context": "Title of the card on the account’s AI assistants settings page that shows how much money the person has left for what Tiledash does with AI (its chat assistant, pictures of houses and floor plans, wallpapers). Use the glossary’s word for \"AI balance\".",
     "maxLength": 30,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.today": {
     "en": "Today, {time}",
@@ -2880,31 +2880,31 @@
       "time": "A time of day, such as \"14:20\"."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.trial": {
     "en": "Your start gift",
     "context": "Line in the balance history: the small amount every account gets once, to try what Tiledash does with AI.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.unavailable": {
     "en": "Topping up isn’t available here.",
     "context": "Shown on the AI balance card instead of the top-up button when this Tiledash install can’t take payments.",
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.vat": {
     "en": "No VAT is charged. You get a receipt by email.",
     "context": "Small print under the amounts to add. The receipt comes from the payment provider.",
     "maxLength": 70,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.withPro": {
     "en": "With your Pro",
     "context": "Line in the balance history: the amount that comes with Pro, given once, the first time the person paid for Pro.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.houseCredits.yesterday": {
     "en": "Yesterday, {time}",
@@ -2913,7 +2913,7 @@
       "time": "A time of day, such as \"14:20\"."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/HouseCreditsSection.messages.ts"
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
   "account.importDialog.adds": {
     "en": "Adds to what you have; nothing here changes.",
@@ -6237,7 +6237,7 @@
       "amount": "An amount of money, such as \"€1.65\"."
     },
     "maxLength": 20,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.days": {
     "en": "{count, plural, one {# day} other {# days}}",
@@ -6246,13 +6246,13 @@
       "count": "The number of days."
     },
     "maxLength": 20,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.everyMinute": {
     "en": "Every minute",
     "context": "Cell of the plans table on the row \"Records at most\": once a minute.",
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.everyMinutes": {
     "en": "Every {count} min",
@@ -6261,7 +6261,7 @@
       "count": "The number of minutes."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.everySeconds": {
     "en": "Every {count} s",
@@ -6270,31 +6270,31 @@
       "count": "The number of seconds."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.groupFloorPlans": {
     "en": "Floor plans",
     "context": "Heading of a group of rows in the plans table: floor plans, 3D, your own 3D models and houses.",
     "maxLength": 30,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.groupHistory": {
     "en": "History",
     "context": "Heading of a group of rows in the plans table: how many readings are recorded and how long their history is kept.",
     "maxLength": 30,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.groupHome": {
     "en": "Your home",
     "context": "Heading of a group of rows in the plans table: Homeys, dashboards, share links and screens, calendars.",
     "maxLength": 30,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.groupMake": {
     "en": "Make and share",
     "context": "Heading of a group of rows in the plans table: making your own widgets and themes, publishing them to the Community, and building widgets with your AI.",
     "maxLength": 30,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.keptDaily": {
     "en": "daily for {time}",
@@ -6303,7 +6303,7 @@
       "time": "A length of time, such as \"1 year\"."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.keptDetailed": {
     "en": "detailed for {time}",
@@ -6312,7 +6312,7 @@
       "time": "A length of time, such as \"2 days\" or \"1 year\"."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.keptHourly": {
     "en": "hourly for {time}",
@@ -6321,157 +6321,157 @@
       "time": "A length of time, such as \"30 days\"."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.notKept": {
     "en": "Not kept",
     "context": "Cell of the plans table on a history row: this plan doesn’t keep that history.",
     "maxLength": 20,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.nothingYet": {
     "en": "Nothing yet",
     "context": "How much history a recorded reading has, on Account → Recordings, when no value has arrived yet.",
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowAi": {
     "en": "Build widgets with your AI",
     "context": "Row of the plans table: whether you may let your own AI assistant (such as Claude) build widgets for you.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowBackfill": {
     "en": "Fill history from Homey",
     "context": "Row of the plans table: whether a new recording can be filled with the history Homey already kept (Homey Insights).",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowCalendars": {
     "en": "Calendars",
     "context": "Row of the plans table: how many calendars (iCal links) the plan allows.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowCredits": {
     "en": "AI balance",
     "context": "Row of the plans table: money for what Tiledash does with AI (its chat assistant, pictures of your house and floor plans, wallpapers). Every account starts with a little; Pro comes with more, once. Use the glossary’s word for \"AI balance\".",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowDaily": {
     "en": "Daily history",
     "context": "Row of the plans table: how long one value per day is kept.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowDashboards": {
     "en": "Dashboards",
     "context": "Row of the plans table: how many dashboards the plan allows.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowDataFeeds": {
     "en": "Data feeds",
     "context": "Row of the plans table: how many data feeds (JSON sent to or fetched by Tiledash for chart tiles) the plan allows.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowDetailed": {
     "en": "Detailed history",
     "context": "Row of the plans table: how long every recorded value is kept, before it is thinned to hourly.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowFloorPlans": {
     "en": "Floor plans",
     "context": "Row of the plans table: how many floor plans (drawings of the house, level by level, shown on dashboards) the plan allows.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowFloorPlans3d": {
     "en": "Floor plans in 3D",
     "context": "Row of the plans table: whether the plan shows floor plans in 3D (yes or a dash).",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowHomeyApp": {
     "en": "Tiles in Homey Flows",
     "context": "Row of the plans table: whether tiles can tell Homey they were pressed and Homey flows can change them, through the Tiledash app on Homey (yes or a dash). \"Homey\" is the smart home hub, a name; a flow is an automation in it.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowHomeys": {
     "en": "Homeys",
     "context": "Row of the plans table: how many Homeys (smart-home hubs) the plan allows.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowHourly": {
     "en": "Hourly history",
     "context": "Row of the plans table: how long one value per hour is kept.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowHouses": {
     "en": "Your own houses",
     "context": "Row of the plans table: how many of their own houses (pictures of their home with its places marked, for the Energy house tile) the plan allows.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowInterval": {
     "en": "Records at most",
     "context": "Row of the plans table: how often a reading is recorded at most. The cells next to it say \"Every minute\" or \"Every 10 s\", so row and cell read together as \"Records at most every minute\"; a label that stands on its own is fine too.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowOwnModels": {
     "en": "Your own 3D models",
     "context": "Row of the plans table: how many 3D models of their own (scanned or downloaded furniture) a user can add to floor plans.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowPeople": {
     "en": "People per Homey",
     "context": "Row of the plans table: how many accounts may use one Homey (smart-home hub), the owner included.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowPublish": {
     "en": "Publish to the Community",
     "context": "Row of the plans table: whether the plan lets you publish your own widgets, themes, partials and models to the Community (the place where Tiledash users share them).",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowRecordings": {
     "en": "Recorded readings",
     "context": "Row of the plans table: how many device readings the plan records (keeps the history of).",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowSharing": {
     "en": "Share links and screens",
     "context": "Row of the plans table: how many share links (dashboards shared by link) and paired screens (wall panels) the plan allows.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowThemes": {
     "en": "Your own themes",
     "context": "Row of the plans table: whether the plan lets you make your own themes.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowWallpapers": {
     "en": "Dashboard wallpapers",
     "context": "Row of the plans table: whether the plan lets you put a picture of your own behind a dashboard’s tiles (yes or a dash).",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.rowWidgets": {
     "en": "Your own widgets",
     "context": "Row of the plans table: whether the plan lets you make your own widgets.",
     "maxLength": 40,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.sharing": {
     "en": "{links, plural, one {# link} other {# links}}, {screens, plural, one {# screen} other {# screens}}",
@@ -6481,13 +6481,13 @@
       "screens": "How many paired screens the plan allows."
     },
     "maxLength": 30,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.sinceToday": {
     "en": "Since today",
     "context": "How much history a recorded reading has, on Account → Recordings, when it started today.",
     "maxLength": 24,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.stopHistory": {
     "en": "{reading} of {device} stops recording, and its history ({kept}) is deleted. Charts of it start empty if you record it again.",
@@ -6498,7 +6498,7 @@
       "reading": "The name of the reading, such as \"Temperature\"."
     },
     "maxLength": 200,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.stopNothing": {
     "en": "{reading} of {device} stops recording, and nothing was recorded yet. Charts of it start empty if you record it again.",
@@ -6508,7 +6508,7 @@
       "reading": "The name of the reading, such as \"Temperature\"."
     },
     "maxLength": 200,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.stopToday": {
     "en": "{reading} of {device} stops recording, and today’s history is deleted. Charts of it start empty if you record it again.",
@@ -6518,13 +6518,13 @@
       "reading": "The name of the reading, such as \"Temperature\"."
     },
     "maxLength": 200,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.unlimited": {
     "en": "Unlimited",
     "context": "Cell of the plans table on the row of share links and screens: as many as you like.",
     "maxLength": 20,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.years": {
     "en": "{count, plural, one {# year} other {# years}}",
@@ -6533,13 +6533,13 @@
       "count": "The number of years."
     },
     "maxLength": 20,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.plans.yes": {
     "en": "Yes",
     "context": "Cell of the plans table: the plan has this.",
     "maxLength": 12,
-    "file": "packages/ui/src/screens/account/accountViews.messages.ts"
+    "file": "packages/ui-elements/src/render/account/accountViews.messages.ts"
   },
   "account.profile.addHomey": {
     "en": "Add a Homey",

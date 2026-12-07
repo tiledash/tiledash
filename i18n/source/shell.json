@@ -3,97 +3,97 @@
     "en": "Address",
     "context": "Label of the Tiledash server’s address to copy.",
     "maxLength": 20,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.chatgpt1": {
     "en": "In ChatGPT, turn on developer mode (in Settings, under Apps and Advanced settings; which plans have it, and where, changes now and then).",
     "context": "First step to connect ChatGPT.",
     "maxLength": 170,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.chatgpt2": {
     "en": "Choose Create, name it Tiledash, paste the address below and pick OAuth (leave the client id and secret empty).",
     "context": "Second step to connect ChatGPT. OAuth is a way of signing in; keep it.",
     "maxLength": 140,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.chatgpt3": {
     "en": "Sign in with your Homey account and allow it.",
     "context": "Third step to connect ChatGPT.",
     "maxLength": 70,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.claude1": {
     "en": "In Claude (claude.ai or the Claude app), open Settings → Connectors and choose Add custom connector. On a Team or Enterprise plan an owner adds it first, under Admin settings.",
     "context": "First step to connect Claude. Team and Enterprise are names of Claude’s plans.",
     "maxLength": 200,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.claude2": {
     "en": "Name it Tiledash and paste the address below.",
     "context": "Second step to connect Claude: the address is the Tiledash server’s, shown under the steps.",
     "maxLength": 70,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.claude3": {
     "en": "Choose Connect: Tiledash asks you to sign in with your Homey account and to allow it.",
     "context": "Third step to connect Claude.",
     "maxLength": 110,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.claude4": {
     "en": "In a chat, ask Claude to help with a widget. It can open a live preview in its browser.",
     "context": "Fourth step to connect Claude.",
     "maxLength": 110,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.claudeCode1": {
     "en": "Run the command below in a terminal.",
     "context": "First step to connect Claude Code.",
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.claudeCode2": {
     "en": "In Claude Code, run /mcp and choose Tiledash to sign in.",
     "context": "Second step to connect Claude Code. Keep \"/mcp\".",
     "maxLength": 80,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.command": {
     "en": "Command",
     "context": "Label of the command to copy and run in a terminal.",
     "maxLength": 20,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.cursor1": {
     "en": "Add the server to ~/.cursor/mcp.json (or .cursor/mcp.json in a project).",
     "context": "First step to connect Cursor. Keep the file names.",
     "maxLength": 100,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.cursor2": {
     "en": "Cursor shows Tiledash under Settings → MCP with a button to sign in.",
     "context": "Second step to connect Cursor.",
     "maxLength": 90,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.vscode1": {
     "en": "Add the server to .vscode/mcp.json in your project (or your user settings).",
     "context": "First step to connect VS Code. Keep the file name.",
     "maxLength": 100,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.vscode2": {
     "en": "Start it from the file, or with MCP: List Servers. VS Code opens Tiledash to sign in.",
     "context": "Second step to connect VS Code. \"MCP: List Servers\" is a VS Code command; keep it.",
     "maxLength": 110,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.aiSetup.vscode3": {
     "en": "Use it from Copilot Chat in agent mode.",
     "context": "Third step to connect VS Code. Copilot Chat is a product name.",
     "maxLength": 60,
-    "file": "packages/ui/src/screens/account/aiAssistants.messages.ts"
+    "file": "packages/ui-elements/src/render/account/aiAssistants.messages.ts"
   },
   "shell.connectedApps.copied": {
     "en": "Copied",
@@ -484,133 +484,133 @@
     "en": "Account",
     "context": "The person’s account (their profile and plan, in Settings): a result in the \"Jump to\" search that opens Settings › Profile, and the name shown for a user whose own name is unknown.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.admin": {
     "en": "Admin",
     "context": "Name of the administration area, only seen by the people who run this Tiledash: a link at the foot of the sidebar that opens the admin sidebar, its heading, and the group of admin pages in the \"Jump to\" search.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.assistant": {
     "en": "Tiledash AI",
     "context": "Name of Tiledash’s built-in AI assistant, a chat that builds and changes dashboards: a link in the sidebar that opens the chat beside the page. Tiledash AI is a name; keep it.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.community": {
     "en": "Community",
     "context": "Name of the page where people share widgets, themes and partials with each other (the community store): a link in the sidebar.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.dashboards": {
     "en": "Dashboards",
     "context": "Name of the sidebar's list of dashboards: its heading, the label of the list for screen readers, and the \"back\" link at the top of the admin sidebar that leads back to the dashboards. Dashboards are the pages of tiles that show the smart home.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.devices": {
     "en": "Devices",
     "context": "Name of the page that lists the devices of the Homey (smart-home hub): a link in the sidebar and a result in the \"Jump to\" search.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.discord": {
     "en": "Discord",
     "context": "A link in the sidebar to Tiledash’s Discord server (a chat app), where people talk with each other and with the makers of Tiledash. Discord is a brand name: keep it as it is.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.editSidebar": {
     "en": "Edit sidebar",
     "context": "Command that lets the person rearrange the sidebar (hide, sort and group what it shows). A menu item in the account menu and in the menu of a sidebar row, a button on the dashboards heading and a result in the \"Jump to\" search. Other texts refer to it by this name.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.energySettings": {
     "en": "Energy settings",
     "context": "Name of the place where the person sets energy prices, tariffs and meters (the Energy group of the Settings page): a result in the \"Jump to\" search.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.floorPlans": {
     "en": "Floor plans",
     "context": "Name of the page with the drawings of the person’s house, level by level (floor plans): a link in the sidebar and a result in the \"Jump to\" search.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.jumpTo": {
     "en": "Jump to…",
     "context": "Label of the search field at the top of the sidebar and of the search button on a phone: it opens a search to jump to any dashboard or page. The dots mean a search follows. Also the name of the search dialog for screen readers.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.newDashboard": {
     "en": "New dashboard",
     "context": "Command that starts making a new dashboard: a button in the sidebar and a result in the \"Jump to\" search.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.newWallPanel": {
     "en": "New wall panel",
     "context": "Command that starts making a new wall panel (a tablet or screen on a wall that always shows a dashboard): last entry of the Wall panels section of the sidebar and a result in the \"Jump to\" search.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.plan": {
     "en": "Plan",
     "context": "Name of the account page's tab about the subscription (Free or Pro). A result in the \"Jump to\" search. Other texts refer to this tab by this name.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.profile": {
     "en": "Profile",
     "context": "Name of the account page's tab with the person, their Homeys (smart-home hubs) and their data (backups, downloading it, deleting the account). A result in the \"Jump to\" search.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.recordings": {
     "en": "Recordings",
     "context": "Name of the Settings page's group that lists which device values Tiledash records the history of: a result in the \"Jump to\" search.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.settings": {
     "en": "Settings",
     "context": "Name of the Settings page (the person’s profile and plan, what’s new, and how Tiledash works for the home: language, energy, houses, floor plans, alerts, calendars, keypads, recordings, links and screens, AI assistants): the gear button at the foot of the sidebar, an entry of the account menu on a phone, its title and a result in the \"Jump to\" search. Other texts refer to this page by this name (\"Settings › Alerts\"), so use the same word.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.themes": {
     "en": "Themes",
     "context": "Name of the page where the person manages the looks (colours, fonts) of the app and the dashboards: a link in the sidebar and a result in the \"Jump to\" search.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.thisDevice": {
     "en": "This device",
     "context": "Title of the dialog where the person picks the theme and the amount of motion for this one device (the screen they are looking at), and name of the matching result in the \"Jump to\" search. \"Device\" is the phone, tablet or computer, not a smart-home device.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.thisDeviceMenu": {
     "en": "This device…",
     "context": "Menu item of the account menu that opens the dialog for the theme and motion of the screen the person is looking at. The dots mean a dialog follows. It shows the name of the current theme next to it. \"Device\" is the phone, tablet or computer, not a smart-home device. Other texts refer to it by this name.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.wallPanels": {
     "en": "Wall panels",
     "context": "Name of the sidebar section that lists the wall panels (a tablet or screen on a wall that always shows a dashboard), which opens and closes like a folder. Also the name of the sidebar tool when it is shown or hidden while editing the sidebar.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.names.workshop": {
     "en": "Workshop",
     "context": "Name of the page with everything the person made themselves: widgets (tile types with their own template), partials, themes and 3D models. A link in the sidebar and a result in the \"Jump to\" search.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/names.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/names.messages.ts"
   },
   "shell.namesList.more": {
     "en": "{count, plural, one {# more} other {# more}}",
@@ -625,61 +625,61 @@
     "en": "Collapse the sidebar",
     "context": "Name of the small icon button next to the logo in the full sidebar. It narrows the sidebar to icons only. Appears as a tooltip and is read out by screen readers.",
     "maxLength": 32,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.editDashboard": {
     "en": "Edit dashboard",
     "context": "Name of the floating toolbar at the bottom of a dashboard while it is being edited, read out by screen readers. Not visible as text.",
     "maxLength": 32,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.editing": {
     "en": "Editing",
     "context": "Status at the left of the floating toolbar at the bottom of a dashboard that is being edited, next to a pulsing dot. It tells that edit mode is on. Shown while no tile is selected.",
     "maxLength": 16,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.expandSidebar": {
     "en": "Expand the sidebar",
     "context": "Name of the small icon button next to the logo in the narrow, icons-only sidebar. It widens the sidebar again so the names show. Appears as a tooltip and is read out by screen readers.",
     "maxLength": 32,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.gotIt": {
     "en": "Got it",
     "context": "Name of the small × button of the hint beside the narrow sidebar. Pressing it says \"I have read this\" and the hint does not come back. Read out by screen readers. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.homeyConnecting": {
     "en": "Connecting",
     "context": "Small badge at the foot of the sidebar: Tiledash is setting up the connection to the Homey (smart-home hub) for the first time.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.homeyLive": {
     "en": "Live",
     "context": "Small green badge at the foot of the sidebar: the connection to the Homey (smart-home hub) is working and values update as they happen.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.homeyOffline": {
     "en": "Offline",
     "context": "Small red badge at the foot of the sidebar: the Homey (smart-home hub) cannot be reached at the moment.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.homeyReauth": {
     "en": "Log in again",
     "context": "Small amber badge at the foot of the sidebar: the Homey login has expired, so the person has to log in again to get the Homey connected. Short, it is a badge.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.homeyReconnecting": {
     "en": "Reconnecting",
     "context": "Small amber badge at the foot of the sidebar: the connection to the Homey (smart-home hub) dropped and Tiledash is trying to get it back.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.homeyTip": {
     "en": "{name} · {status}",
@@ -689,19 +689,19 @@
       "status": "The connection status as a word (Live, Offline…). Already translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.mainNavigation": {
     "en": "Main",
     "context": "Name of the sidebar as the main navigation of the app, read out by screen readers when they list the regions of the page. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.menu": {
     "en": "Menu",
     "context": "Name of the \"hamburger\" button (three lines) in the top bar on a phone, which opens the sidebar as a drawer. Read out by screen readers. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.moveRow": {
     "en": "Move {label}; use the up and down arrows",
@@ -710,7 +710,7 @@
       "label": "The name of the dashboard or group being moved. Not translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.moved": {
     "en": "{label} moved to place {place} of {total}",
@@ -721,7 +721,7 @@
       "total": "The number of rows in the list."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.options": {
     "en": "{label} options",
@@ -730,7 +730,7 @@
       "label": "The name of the item, for instance the name of a wall panel. Not translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.selected": {
     "en": "{count, plural, one {# selected} other {# selected}}",
@@ -739,19 +739,19 @@
       "count": "The number of selected tiles, at least 1."
     },
     "maxLength": 90,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.showSidebar": {
     "en": "Show the sidebar",
     "context": "Name of the icon button at the bottom left of the screen that brings the sidebar back after the person hid it completely (for a wall screen). Appears as a tooltip and is read out by screen readers.",
     "maxLength": 32,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.usageFull": {
     "en": "Full",
     "context": "Small tag next to the count over a usage bar when the limit of the plan is reached, such as \"10 of 10 Full\".",
     "maxLength": 12,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.patterns.usageOf": {
     "en": "<used>{used}</used> of {limit}",
@@ -761,7 +761,7 @@
       "used": "How much is used."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/messages.ts"
+    "file": "packages/ui-kit/src/patterns/messages.ts"
   },
   "shell.paymentFailed.dismiss": {
     "en": "Dismiss",
@@ -861,7 +861,7 @@
       "count": "How many fixes; at least one."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/releaseNotes.messages.ts"
+    "file": "packages/ui-kit/src/patterns/releaseNotes.messages.ts"
   },
   "shell.releaseNotes.countImproved": {
     "en": "{count, plural, other {# improved}}",
@@ -870,7 +870,7 @@
       "count": "How many improvements; at least one."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/releaseNotes.messages.ts"
+    "file": "packages/ui-kit/src/patterns/releaseNotes.messages.ts"
   },
   "shell.releaseNotes.countNew": {
     "en": "{count, plural, other {# new}}",
@@ -879,25 +879,25 @@
       "count": "How many new changes; at least one."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/releaseNotes.messages.ts"
+    "file": "packages/ui-kit/src/patterns/releaseNotes.messages.ts"
   },
   "shell.releaseNotes.kindFixed": {
     "en": "Fixed",
     "context": "Label over the changes in a release that put right something that was wrong, and on such a change’s card.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/releaseNotes.messages.ts"
+    "file": "packages/ui-kit/src/patterns/releaseNotes.messages.ts"
   },
   "shell.releaseNotes.kindImproved": {
     "en": "Improved",
     "context": "Label over the changes in a release that make something work better, and on such a change’s card.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/releaseNotes.messages.ts"
+    "file": "packages/ui-kit/src/patterns/releaseNotes.messages.ts"
   },
   "shell.releaseNotes.kindNew": {
     "en": "New",
     "context": "Label over the changes in a release that add something you could not do before, and on such a change’s card.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/releaseNotes.messages.ts"
+    "file": "packages/ui-kit/src/patterns/releaseNotes.messages.ts"
   },
   "shell.saveHistory.compare": {
     "en": "Compare",
@@ -1068,7 +1068,7 @@
       "news": "\"yes\" when there is something new (what's new has an unseen release), otherwise \"no\"."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.createNamed": {
     "en": "New dashboard “{query}”",
@@ -1077,7 +1077,7 @@
       "query": "What the person typed. Not translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.dashboardTotal": {
     "en": "{count, plural, one {# dashboard} other {# dashboards}}",
@@ -1086,109 +1086,109 @@
       "count": "The number of dashboards."
     },
     "maxLength": 90,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.deleteGroup": {
     "en": "Delete group",
     "context": "Red menu item of a group (folder) while editing the sidebar. It removes the group; the dashboards in it stay and move out of the group.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.done": {
     "en": "Done",
     "context": "Primary button in the bar at the top of the sidebar while it is being edited. It saves the arrangement and leaves edit mode.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.editBarLabel": {
     "en": "Editing the sidebar",
     "context": "Name of the bar at the top of the sidebar while it is being edited, read out by screen readers. Also its visible title. A short line that says the sidebar is in edit mode.",
     "maxLength": 32,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.editHint": {
     "en": "Drag to sort; the eye hides.",
     "context": "Small hint under the title of the bar at the top of the sidebar while it is being edited: drag a row by its handle to sort it, and the eye icon beside a row hides it.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.empty": {
     "en": "No dashboards in the sidebar. ⌘K finds every one.",
     "context": "Shown in the sidebar where the dashboards would be when the person has hidden all of them. It says they are all still reachable through the \"Jump to\" search, which opens with the keys ⌘K. Keep ⌘K as it is. A button \"Edit sidebar\" sits under it.",
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.escapeCloses": {
     "en": "Escape closes",
     "context": "Name of the small \"esc\" key badge at the right of the search field of the \"Jump to\" dialog, read out by screen readers. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.freePlan": {
     "en": "Free plan",
     "context": "Small line under the person's name at the foot of the sidebar when they are on the Free plan (the plan without payment). The Pro plan shows just \"Pro\".",
     "maxLength": 16,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.goPro": {
     "en": "Go Pro",
     "context": "Small button at the foot of the sidebar next to the account (also an entry of the account menu on a phone): it leads to the page where the person can upgrade to the paid Pro plan. Only shown on the Free plan. \"Pro\" is the name of the plan and stays.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.groupDashboards": {
     "en": "Dashboards",
     "context": "Heading of the group of dashboards in the \"Jump to\" dialog: when the person has typed something, it holds the matching dashboards; when nothing is typed it holds all of them, if none are pinned or recent.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.groupGoTo": {
     "en": "Go to",
     "context": "Heading of the group of app pages and commands (Devices, Themes, Account…) in the \"Jump to\" dialog when nothing is typed yet.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.groupName": {
     "en": "Group name",
     "context": "Name of the text field where the person types the name of a group (folder) in the sidebar, read out by screen readers. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.groupOtherDashboards": {
     "en": "Other dashboards",
     "context": "Heading of the group with the remaining dashboards, those not in the sidebar and not recent, in the \"Jump to\" dialog when nothing is typed yet.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.groupPages": {
     "en": "Pages",
     "context": "Heading of the group of app pages and commands that match what the person typed in the \"Jump to\" dialog.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.groupPinned": {
     "en": "In the sidebar",
     "context": "Heading of the group of dashboards that are shown in the sidebar, at the top of the \"Jump to\" dialog when nothing is typed yet.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.groupRecent": {
     "en": "Recent",
     "context": "Heading of the group of dashboards the person opened most recently, in the \"Jump to\" dialog when nothing is typed yet.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.hideFromSidebar": {
     "en": "Hide from sidebar",
     "context": "Menu item in the right-click menu of a dashboard or a tool in the sidebar. It removes the row from the sidebar; the dashboard still exists and is found through \"Jump to\".",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.hideGroup": {
     "en": "Hide group",
     "context": "Menu item in the right-click menu of a group (folder) in the sidebar. It hides the group, and the dashboards in it, from the sidebar.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.hideItem": {
     "en": "Hide {label}",
@@ -1197,25 +1197,25 @@
       "label": "The name of the row. Not translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.hintMove": {
     "en": "Move",
     "context": "Hint in the footer of the \"Jump to\" dialog, after the up and down arrow keys: those keys move through the results.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.hintOpen": {
     "en": "Open",
     "context": "Hint in the footer of the \"Jump to\" dialog, after the Enter key: it opens the highlighted result.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.hintToggle": {
     "en": "Show or hide in the sidebar",
     "context": "Hint in the footer of the \"Jump to\" dialog, after the Shift and Enter keys: they show or hide the highlighted dashboard in the sidebar.",
     "maxLength": 48,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.isHidden": {
     "en": "{name} is hidden",
@@ -1224,7 +1224,7 @@
       "name": "The name of the dashboard, group or tool that was hidden. Not translated."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.isInGroup": {
     "en": "{name} is in {group}",
@@ -1234,7 +1234,7 @@
       "name": "The name of the dashboard. Not translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.isOutOfGroup": {
     "en": "{name} is out of {group}",
@@ -1244,19 +1244,19 @@
       "name": "The name of the dashboard. Not translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.listLabel": {
     "en": "Dashboards in the sidebar",
     "context": "Name of the list of dashboards in the sidebar, read out by screen readers. Not visible as text.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.moveToGroup": {
     "en": "Move to group",
     "context": "Menu item in the right-click menu of a dashboard in the sidebar. It opens a submenu that lists the groups (folders) the dashboard can be put in.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.moved": {
     "en": "{name} moved",
@@ -1265,25 +1265,25 @@
       "name": "The name of the dashboard or group that moved. Not translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.nameAndIcon": {
     "en": "Name and icon…",
     "context": "Menu item of a group (folder) in the sidebar, in its right-click menu and in its menu while editing the sidebar. It opens a dialog to change the group's name and icon. The dots mean a dialog follows.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.newGroup": {
     "en": "New group",
     "context": "Button at the bottom of the dashboards list while the sidebar is being edited. It adds a group (a folder) to put dashboards in.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.newGroupMenu": {
     "en": "New group…",
     "context": "Last item of the \"Move to group\" submenu: makes a new group (folder) and puts the dashboard in it. The dots mean a name is asked next.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.nothingCalled": {
     "en": "Nothing called “{query}”.",
@@ -1292,13 +1292,13 @@
       "query": "What the person typed. Not translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.onScreen": {
     "en": "On screen",
     "context": "Small quiet label at the right of a result in the \"Jump to\" dialog: the dashboard or page the person is looking at right now.",
     "maxLength": 16,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.pinHide": {
     "en": "Hide {name} from the sidebar",
@@ -1307,7 +1307,7 @@
       "name": "The name of the dashboard. Not translated."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.pinShow": {
     "en": "Show {name} in the sidebar",
@@ -1316,7 +1316,7 @@
       "name": "The name of the dashboard. Not translated."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.proFrom": {
     "en": "Pro from {name}",
@@ -1325,25 +1325,25 @@
       "name": "The Homey owner’s first name, like \"Alex\". Not translated."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.recentlyDeleted": {
     "en": "Recently deleted",
     "context": "Quiet link at the foot of the dashboards in the sidebar, shown only when dashboards were deleted in the last days. It opens a list where they can be brought back. A count follows it.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.reset": {
     "en": "Reset",
     "context": "Button in the bar at the top of the sidebar while it is being edited. It brings the tools back to how a new account has them (the dashboards and groups stay).",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.results": {
     "en": "Results",
     "context": "Name of the list of search results in the \"Jump to\" dialog, read out by screen readers. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.rowOptions": {
     "en": "{label} options",
@@ -1352,19 +1352,19 @@
       "label": "The name of the row. Not translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.settingsNews": {
     "en": "Settings, something new",
     "context": "Name of the gear button at the foot of the sidebar when there is a release the person has not seen in What’s new (which is in Settings), read out by screen readers. Not visible as text.",
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.shared.floorPlan": {
     "en": "Floor plan",
     "context": "Read out by screen readers after the name of a shared item in the sidebar that is a floor plan (a drawing of the house), not a dashboard. Not visible as text.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/sidebar/sharedByOwner.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sharedByOwner.messages.ts"
   },
   "shell.sidebar.shared.listLabel": {
     "en": "Dashboards and floor plans shared by {name}",
@@ -1373,7 +1373,7 @@
       "name": "The Homey owner’s first name, like \"Wim\". Not translated."
     },
     "maxLength": 80,
-    "file": "packages/ui/src/patterns/sidebar/sharedByOwner.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sharedByOwner.messages.ts"
   },
   "shell.sidebar.shared.title": {
     "en": "Shared by {name}",
@@ -1382,7 +1382,7 @@
       "name": "The Homey owner’s first name, like \"Wim\". Not translated."
     },
     "maxLength": 32,
-    "file": "packages/ui/src/patterns/sidebar/sharedByOwner.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sharedByOwner.messages.ts"
   },
   "shell.sidebar.showItem": {
     "en": "Show {label}",
@@ -1391,7 +1391,7 @@
       "label": "The name of the row. Not translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.startItem": {
     "en": "Open the app on {label}",
@@ -1400,7 +1400,7 @@
       "label": "The name of the dashboard. Not translated."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.startItemOn": {
     "en": "The app opens on {label}; tap to stop",
@@ -1409,25 +1409,25 @@
       "label": "The name of the dashboard. Not translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.switcherDescription": {
     "en": "Type to find a dashboard or page. Up and down arrows move, Enter opens, Shift Enter pins or unpins a dashboard, Escape closes.",
     "context": "Instructions read out by screen readers when the \"Jump to\" search opens. Not visible as text. Names the keys: arrows, Enter, Shift Enter (pin or unpin a dashboard in the sidebar) and Escape. Use the usual names of those keys.",
     "maxLength": 170,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.switcherPlaceholder": {
     "en": "Find a dashboard or page",
     "context": "Placeholder in the search field of the \"Jump to\" dialog, where the person types the name of a dashboard or a page of the app.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.switcherTitle": {
     "en": "Jump to",
     "context": "Name of the \"Jump to\" dialog (a search to go to any dashboard or page), read out by screen readers when it opens. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.sidebar.takeOutOf": {
     "en": "Take out of {group}",
@@ -1436,7 +1436,7 @@
       "group": "The name of the group the dashboard is in. Not translated."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/sidebar/sidebar.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
   "shell.storeOrigin.builtin": {
     "en": "{title} (built into Tiledash)",
@@ -1848,325 +1848,325 @@
     "en": "I’ll explore myself",
     "context": "Second button of the welcome card: skips the guided tour. The getting-started list still shows.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.gotIt": {
     "en": "Got it",
     "context": "Button that closes a tour’s last card or a tip.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.historyHintText": {
     "en": "Tiledash now keeps earlier versions of your dashboards. Open History under ⋯ to look back and restore all of one, or just a few tiles.",
     "context": "Text of the one-time note about History. ⋯ is the round button with three dots in the top right corner; keep the ⋯ character. History is the name of the item in its menu.",
     "maxLength": 160,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.historyHintTitle": {
     "en": "New: your dashboard’s history",
     "context": "Title of a one-time \"Did you know?\" note pointing at the dashboard’s ⋯ button, telling people about the new History: every dashboard now keeps its earlier versions.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.makeFirst": {
     "en": "Make my first dashboard",
     "context": "Button after answering \"Where will you use Tiledash?\": opens the new-dashboard wizard.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.noThanks": {
     "en": "No thanks",
     "context": "Button that turns down the offer of a short tour.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.offerEyebrow": {
     "en": "New in Tiledash",
     "context": "Small line above the title of the card that offers the guided tours to someone who used Tiledash before they existed.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.offerLead": {
     "en": "Two short tours: what your dashboard can do, and how to put it on a tablet on the wall.",
     "context": "Text of the card that offers the guided tours to someone who used Tiledash before.",
     "maxLength": 140,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.offerLength": {
     "en": "About a minute each. Take them again from the account menu.",
     "context": "Small print under the buttons of that card.",
     "maxLength": 90,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.offerTitle": {
     "en": "Want a hand with the basics?",
     "context": "Title of the card that offers the guided tours to someone who used Tiledash before.",
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.optionsHintText": {
     "en": "Change the dashboard, its settings, put it on a tablet or share it. Always here, top right.",
     "context": "Text of a one-time \"Did you know?\" note pointing at the dashboard’s ⋯ button (its options). Its title is \"Everything else is behind ⋯\".",
     "maxLength": 140,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.optionsTitle": {
     "en": "Everything else is behind ⋯",
     "context": "Title of the tour step pointing at the dashboard’s options button, a round button with three dots (⋯) in the top right corner. Keep the ⋯ character.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.planOfferText": {
     "en": "A short tour of the floor planner: where to draw, the 3D view and moving around. Three steps.",
     "context": "Text of the note that offers the floor planner tour the first time the planner opens, at its (?) button.",
     "maxLength": 130,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.planTourNoPlan": {
     "en": "Draw a floor plan first: the tour shows you around once there is one.",
     "context": "Short message when someone starts the floor planner tour from Settings while they have no floor plan yet; the Floor plans page opens.",
     "maxLength": 100,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.questionEyebrow": {
     "en": "Your Homey is connected",
     "context": "Small line above the first question a new account sees.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.questionLead": {
     "en": "So we can suggest the right first steps. You can use it everywhere either way.",
     "context": "Text under that question.",
     "maxLength": 120,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.questionTitle": {
     "en": "Where will you use Tiledash?",
     "context": "The first question a new account sees, before making its first dashboard. The answer only changes the order of the first steps.",
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.screenOfferTitle": {
     "en": "Want a quick tour?",
     "context": "Title of a small note pointing at the (?) button the first time a screen opens, offering a short tour of it.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.screenTourLabel": {
     "en": "Tour this screen",
     "context": "Name of the (?) button in a screen’s header that starts a short tour of that screen. Appears as a tooltip and is read out by screen readers.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.settingsOfferText": {
     "en": "Four short steps: spacing, layout, the look and popups. It stays here under (?).",
     "context": "Text of the note offering a tour of the dashboard settings window. (?) is the round button with a question mark that starts the tour.",
     "maxLength": 120,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.showMe": {
     "en": "Show me",
     "context": "Button under a checklist task: rings the place on screen where the task starts.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.showMeAround": {
     "en": "Show me around",
     "context": "Main button of the welcome card: starts the guided tour.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.showTipsAgain": {
     "en": "Show tips again",
     "context": "Button in that card: the one-time notes and tour offers that were put away show once more.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.showTipsAgainHint": {
     "en": "The one-time notes and tour offers you put away show once more.",
     "context": "Grey line beside the \"Show tips again\" button.",
     "maxLength": 90,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.skip": {
     "en": "Skip",
     "context": "Button that skips the question \"Where will you use Tiledash?\".",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.takeTourAgain": {
     "en": "Guided tours",
     "context": "Item of the account menu: opens Settings › General at the card with the guided tours and the switch for tips.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tipsOff": {
     "en": "Don’t show tips",
     "context": "Quiet link under every tip, tour card and offer: turns off everything that opens by itself (tips, offers, the getting-started list). Tours can still be started by hand.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tipsOffText": {
     "en": "Turn them back on in Settings › General. Tours stay under (?) on each screen.",
     "context": "Second line of that message: where tips are turned on again, and that the (?) button on a screen still starts its tour.",
     "maxLength": 110,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tipsOffTitle": {
     "en": "Tips are off",
     "context": "Message (toast) after the person chose \"Don’t show tips\". It has an Undo button.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tipsOffUndo": {
     "en": "Undo",
     "context": "Button in the \"Tips are off\" message (toast): turns tips back on.",
     "maxLength": 14,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tipsShownAgain": {
     "en": "Tips will show again",
     "context": "Message (toast) after \"Show tips again\".",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tipsSwitch": {
     "en": "Show tips",
     "context": "Label of the switch in that card that turns tips on or off for the account.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tipsSwitchHint": {
     "en": "Welcome cards, tour offers, “Did you know?” notes and the getting-started list. Off: nothing opens by itself; the (?) on each screen still starts its tour.",
     "context": "Grey line under the \"Show tips\" switch: what it turns on or off.",
     "maxLength": 190,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourDashboardSettings": {
     "en": "Dashboard settings",
     "context": "Name of the short tour of the dashboard settings window.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourDone": {
     "en": "Done",
     "context": "State of a guided tour in the list: taken to its end.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourDragTiles": {
     "en": "Dragging tiles into groups and stacks",
     "context": "Name of the short tour about dragging tiles into and out of groups and stacks (tiles that hold tiles), in the list of guided tours in Settings › General. It is walked while editing the start dashboard.",
     "maxLength": 50,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourFirstDashboard": {
     "en": "Your first dashboard",
     "context": "Name of the guided tour of a dashboard: summaries, tapping tiles and the ⋯ button.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourFloorPlan": {
     "en": "The floor planner",
     "context": "Name of the floor planner tour in the list of guided tours in Settings › General. It is walked in the first floor plan.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourNotStarted": {
     "en": "Not started",
     "context": "State of a guided tour in the list: never taken.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourSkipped": {
     "en": "Skipped",
     "context": "State of a guided tour in the list: closed before its end, or turned down.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourStart": {
     "en": "Start",
     "context": "Button beside a guided tour in the list: starts it.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourStartAgain": {
     "en": "Start again",
     "context": "Button beside a guided tour that was taken before: starts it again.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.tourWallPanel": {
     "en": "Put a dashboard on the wall",
     "context": "Name of the guided tour that puts a dashboard on a tablet on the wall.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.toursList": {
     "en": "Tours",
     "context": "Small heading above the list of guided tours in that card.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.toursTitle": {
     "en": "Guided tours and tips",
     "context": "Title of a card in Settings › General with the tips switch and the list of tours.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.useBoth": {
     "en": "Both",
     "context": "Answer to \"Where will you use Tiledash?\": a tablet on the wall and phones.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.useBothBody": {
     "en": "A wall tablet and phones.",
     "context": "Grey line under the answer \"Both\".",
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.usePhone": {
     "en": "My phone",
     "context": "Answer to \"Where will you use Tiledash?\".",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.usePhoneBody": {
     "en": "Switch things from the sofa or on the go.",
     "context": "Grey line under the answer \"My phone\".",
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.useWall": {
     "en": "A tablet on the wall",
     "context": "Answer to \"Where will you use Tiledash?\": a tablet fixed on a wall.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.useWallBody": {
     "en": "One screen everyone in the house uses.",
     "context": "Grey line under the answer \"A tablet on the wall\".",
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.welcomeLead": {
     "en": "Your Homey is connected and your first dashboard is ready. Want a quick look at how it works?",
     "context": "Text under \"Welcome to Tiledash\" on the welcome card. Homey is the smart-home hub the app is connected to; the dashboard was just made.",
     "maxLength": 140,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.welcomeLength": {
     "en": "3 quick steps, then a short list to try at your own pace",
     "context": "Small print under the welcome card’s buttons: how long the tour is. The list is a getting-started checklist that stays in the corner.",
     "maxLength": 80,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.tour.welcomeTitle": {
     "en": "Welcome to Tiledash",
     "context": "Title of the card shown once on a new account’s first dashboard, right after the person made it in the welcome wizard. It offers a short guided tour.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/tour/messages.ts"
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
   "shell.wallPanels.copyFailed": {
     "en": "Couldn’t copy the link",
@@ -2247,7 +2247,7 @@
       "first": "A count of changes, already translated, such as \"3 fixes\"."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.alsoThree": {
     "en": "Also {first}, {second} and {third}",
@@ -2258,7 +2258,7 @@
       "third": "A count of changes, already translated, such as \"3 fixes\"."
     },
     "maxLength": 100,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.alsoTwo": {
     "en": "Also {first} and {second}",
@@ -2268,19 +2268,19 @@
       "second": "A count of changes, already translated, such as \"3 fixes\"."
     },
     "maxLength": 80,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.close": {
     "en": "Close",
     "context": "Label of the cross in the corner of the What’s new dialog (read out, not shown).",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.closePicture": {
     "en": "Close the picture",
     "context": "Label of the cross on a large picture in What’s new (read out, not shown).",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.enlargePicture": {
     "en": "See “{caption}” larger",
@@ -2289,7 +2289,7 @@
       "caption": "The picture’s caption, in English, such as \"Blueprint\"."
     },
     "maxLength": 80,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.eyebrowMissed": {
     "en": "Since your last visit · {from} – {to}",
@@ -2299,7 +2299,7 @@
       "to": "A version number such as v26.13.0. Not translated."
     },
     "maxLength": 70,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.eyebrowOne": {
     "en": "New in Tiledash · {version}",
@@ -2308,7 +2308,7 @@
       "version": "A version number such as v26.13.0. Not translated."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.fixes": {
     "en": "{count, plural, one {# fix} other {# fixes}}",
@@ -2317,13 +2317,13 @@
       "count": "How many fixes were not listed."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.gotIt": {
     "en": "Got it",
     "context": "Main button at the foot of the What’s new dialog: closes it for good.",
     "maxLength": 16,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.improvements": {
     "en": "{count, plural, one {# improvement} other {# improvements}}",
@@ -2332,7 +2332,7 @@
       "count": "How many improvements were not listed."
     },
     "maxLength": 32,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.moreNew": {
     "en": "{count, plural, one {# more new thing} other {# more new things}}",
@@ -2341,25 +2341,25 @@
       "count": "How many new features were left out."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.newerReleases": {
     "en": "Newer releases",
     "context": "Link or button under the list of releases in What’s new and on the changelog: the page before, with newer releases.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.nextPicture": {
     "en": "Next picture",
     "context": "Button beside a large picture of a change in What’s new: shows the next one.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.olderReleases": {
     "en": "Older releases",
     "context": "Link or button under the list of releases in What’s new and on the changelog: the next page, with older releases.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.pictureCount": {
     "en": "{at} of {count}",
@@ -2369,19 +2369,19 @@
       "count": "How many pictures the change has."
     },
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.previousPicture": {
     "en": "Previous picture",
     "context": "Button beside a large picture of a change in What’s new: shows the one before it.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.releasePages": {
     "en": "Pages of releases",
     "context": "Name of the row of page links under the list of releases (read out, not shown).",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.releasesPage": {
     "en": "Page {page} of {count}",
@@ -2391,48 +2391,48 @@
       "page": "This page’s number."
     },
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.seeEverything": {
     "en": "See everything new",
     "context": "Button at the foot of the What’s new dialog: opens the What’s new page with every change, fixes included.",
     "maxLength": 28,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.showMe": {
     "en": "Show me",
     "context": "Button under a new feature in the What’s new dialog: closes the dialog and points at the place in the app the feature is about.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.whatsNew.title": {
     "en": "What’s new",
     "context": "Title of the dialog shown once after Tiledash was updated with new features, unless the release has a headline of its own.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/whatsNewAnnouncement.messages.ts"
+    "file": "packages/ui-kit/src/patterns/whatsNewAnnouncement.messages.ts"
   },
   "shell.workshopHint.aiShow": {
     "en": "Connect an assistant",
     "context": "Button in that note: opens Settings › AI assistants, where an AI assistant is connected to Tiledash. A command.",
     "maxLength": 26,
-    "file": "packages/ui/src/patterns/sidebar/workshopHint.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/workshopHint.messages.ts"
   },
   "shell.workshopHint.aiText": {
     "en": "Describe the widget you want, and Claude, ChatGPT or another assistant makes it here for you. Or start from scratch with New.",
     "context": "Text of the one-time note at the New button of the Workshop page. Claude and ChatGPT are product names: keep them. \"New\" is the button the note points at.",
     "maxLength": 150,
-    "file": "packages/ui/src/patterns/sidebar/workshopHint.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/workshopHint.messages.ts"
   },
   "shell.workshopHint.aiTitle": {
     "en": "Build one with your AI assistant",
     "context": "Title of a one-time note at the New button of the Workshop page (where people make their own widgets, themes and furniture), shown once they have something there.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/sidebar/workshopHint.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/workshopHint.messages.ts"
   },
   "shell.workshopHint.hintDismiss": {
     "en": "Got it",
     "context": "Button in that note: closes it for good.",
     "maxLength": 16,
-    "file": "packages/ui/src/patterns/sidebar/workshopHint.messages.ts"
+    "file": "packages/ui-kit/src/patterns/sidebar/workshopHint.messages.ts"
   }
 }

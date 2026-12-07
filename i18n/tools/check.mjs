@@ -12863,8 +12863,19 @@ function glossaryRule(data2) {
   return problems2;
 }
 function longerTerms(glossary, term) {
-  return glossary.terms.map((other) => other.term).filter((other) => other !== term && hasWord(other, term, false));
+  let byTerm = longerTermsMade.get(glossary);
+  if (!byTerm) {
+    byTerm = /* @__PURE__ */ new Map();
+    longerTermsMade.set(glossary, byTerm);
+  }
+  let longer = byTerm.get(term);
+  if (!longer) {
+    longer = glossary.terms.map((other) => other.term).filter((other) => other !== term && hasWord(other, term, false));
+    byTerm.set(term, longer);
+  }
+  return longer;
 }
+var longerTermsMade = /* @__PURE__ */ new WeakMap();
 function glossaryPreferredRule(data2) {
   const problems2 = [];
   if (!data2.glossary) return problems2;
@@ -12876,9 +12887,10 @@ function glossaryPreferredRule(data2) {
     const translated = literalText(translation.nodes);
     for (const use of termsFor(data2.glossary, language)) {
       const preferred = use.language?.preferred ?? [];
-      if (isExcepted(use.term.except, id)) continue;
+      if (use.keep || preferred.length === 0 || isExcepted(use.term.except, id)) continue;
+      if (!hasPart(englishText, use.term.term, false)) continue;
       const own2 = withoutPhrases(englishText, longerTerms(data2.glossary, use.term.term));
-      if (use.keep || preferred.length === 0 || !hasWord(own2, use.term.term, false, true)) continue;
+      if (!hasWord(own2, use.term.term, false, true)) continue;
       if (!preferred.some((word) => hasPhrase(translated, word))) {
         problems2.push({
           severity: "warning",

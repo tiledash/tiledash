@@ -3,85 +3,85 @@
     "en": "Allow",
     "context": "Button on a consent screen that gives an app or tool the permission it asked for. The opposite of Cancel next to it.",
     "maxLength": 16,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.actions.back": {
     "en": "Back",
     "context": "Button that goes one step back, for example from an explanation to the page before it. Not the browser's back button.",
     "maxLength": 14,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.actions.cancel": {
     "en": "Cancel",
     "context": "Button that backs out of a choice or a dialog without changing anything. Used where the surrounding text makes clear what is cancelled.",
     "maxLength": 16,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.actions.continue": {
     "en": "Continue",
     "context": "Button that goes on to the next step of a short flow, for example after typing a code. Used where nothing more specific can be said.",
     "maxLength": 16,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.actions.logOut": {
     "en": "Log out",
     "context": "Button that ends the person's session. A verb: after it they are logged out of Tiledash on this browser.",
     "maxLength": 16,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.actions.next": {
     "en": "Next",
     "context": "Button in the footer of a dialog with steps that goes on to the next step, after something was picked. Used where nothing more specific can be said.",
     "maxLength": 16,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.actions.save": {
     "en": "Save",
     "context": "Button in the footer of a dialog that keeps what the person filled in and closes the dialog. Used where the surrounding dialog makes clear what is saved.",
     "maxLength": 16,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.actions.seePlans": {
     "en": "See plans",
     "context": "Button on a message (toast) that says a limit of the plan (Free or Pro) was reached. It opens the page that compares the plans and lets the person upgrade.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.actions.tryAgain": {
     "en": "Try again",
     "context": "Button in an error message that repeats the action that just failed, for example loading a list.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/actions.messages.ts"
+    "file": "packages/ui-kit/src/components/actions.messages.ts"
   },
   "common.colourMemory.favourites": {
     "en": "Favourites",
     "context": "Small heading over the person’s favourite colours in a colour picker (the same list everywhere, also on a light’s colour wheel).",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdColourMemory.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourMemory.messages.ts"
   },
   "common.colourMemory.keep": {
     "en": "Keep this colour as a favourite",
     "context": "Name for screen readers and tooltip of the ☆ button after the favourite colours: adds the colour now picked to them.",
     "maxLength": 50,
-    "file": "packages/ui/src/components/HdColourMemory.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourMemory.messages.ts"
   },
   "common.colourMemory.menuForget": {
     "en": "Remove from favourites",
     "context": "Item in the menu of a favourite colour (right-click or hold it): takes it off the favourites.",
     "maxLength": 30,
-    "file": "packages/ui/src/components/HdColourMemory.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourMemory.messages.ts"
   },
   "common.colourMemory.menuKeep": {
     "en": "Keep as a favourite",
     "context": "Item in the menu of a recent colour (right-click or hold it): adds it to the favourites.",
     "maxLength": 30,
-    "file": "packages/ui/src/components/HdColourMemory.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourMemory.messages.ts"
   },
   "common.colourMemory.recent": {
     "en": "Recent",
     "context": "Small heading over the colours picked last, anywhere in the app, in a colour picker.",
     "maxLength": 20,
-    "file": "packages/ui/src/components/HdColourMemory.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourMemory.messages.ts"
   },
   "common.colourMemory.use": {
     "en": "Use {colour}",
@@ -90,7 +90,7 @@
       "colour": "The colour’s code, such as #e8c4bd."
     },
     "maxLength": 30,
-    "file": "packages/ui/src/components/HdColourMemory.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourMemory.messages.ts"
   },
   "common.colourPicker.colour": {
     "en": "{colour, select, warm-white {Warm white} greige {Greige} blush {Blush pink} sand {Sand} sage {Sage green} mist {Misty blue} lavender {Lavender} slate {Slate} clay {Clay} oak {Oak} walnut {Walnut} terracotta {Terracotta} mustard {Mustard} teal {Teal} denim {Denim blue} navy {Navy} red {Red} orange {Orange} yellow {Yellow} green {Green} cyan {Cyan} blue {Blue} purple {Purple} pink {Pink} other {Colour}}",
@@ -99,25 +99,25 @@
       "colour": "warm-white, greige, blush, sand, sage, mist, lavender, slate, clay, oak, walnut, terracotta, mustard, teal, denim, navy, red, orange, yellow, green, cyan, blue, purple or pink."
     },
     "maxLength": 24,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.colourPicker.colours": {
     "en": "Colours",
     "context": "Small heading over the ready-made colours the app offers in the colour picker.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.colourPicker.mixed": {
     "en": "Several colours",
     "context": "What the colour picker’s swatch says when the selected things have different colours.",
     "maxLength": 30,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.colourPicker.opacity": {
     "en": "Opacity",
     "context": "Label of the slider in the colour picker that makes the colour more or less see-through: 100% is solid, 0% invisible.",
     "maxLength": 16,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.colourPicker.opacityValue": {
     "en": "{percent}%",
@@ -126,7 +126,7 @@
       "percent": "A whole number from 0 to 100."
     },
     "maxLength": 12,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.colourPicker.open": {
     "en": "{label}: {colour}. Change the colour",
@@ -136,25 +136,25 @@
       "label": "What the colour is for, such as \"Tile colour\" or \"Living room side\". Already translated."
     },
     "maxLength": 90,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.colourPicker.other": {
     "en": "Other colour",
     "context": "Label in the colour picker of the field to pick any colour, or type its code such as #e9c9c3.",
     "maxLength": 30,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.colourPicker.theme": {
     "en": "Theme colour",
     "context": "Choice in the colour picker: no colour of its own, so it takes the one the theme gives it (and changes with the theme).",
     "maxLength": 24,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.colourPicker.themeColours": {
     "en": "From the theme",
     "context": "Small heading over the theme’s own colours (accent, good, warning…) in the colour picker.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/HdColourPicker.messages.ts"
+    "file": "packages/ui-kit/src/components/HdColourPicker.messages.ts"
   },
   "common.confirm.cancel": {
     "en": "Cancel",
@@ -193,13 +193,13 @@
     "en": "Learn more",
     "context": "Small link in an empty page or a dialog that opens the matching page of Tiledash’s guide or a step-by-step tutorial on the website, in a new tab.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/learnMore.messages.ts"
+    "file": "packages/ui-kit/src/components/learnMore.messages.ts"
   },
   "common.learnMore.newTab": {
     "en": "(opens in a new tab)",
     "context": "Read out by screen readers after \"Learn more\": the guide opens in a new browser tab.",
     "maxLength": 40,
-    "file": "packages/ui/src/components/learnMore.messages.ts"
+    "file": "packages/ui-kit/src/components/learnMore.messages.ts"
   },
   "common.leaving.body": {
     "en": "This link goes to {host}, a website Tiledash doesn’t run. Whoever wrote this readme put it here; check the address before you sign in or type anything there.",
@@ -208,7 +208,7 @@
       "host": "The other website’s name, such as \"console.cloud.google.com\"."
     },
     "maxLength": 220,
-    "file": "packages/ui/src/patterns/leaving/leaving.messages.ts"
+    "file": "packages/ui-kit/src/patterns/leaving/leaving.messages.ts"
   },
   "common.leaving.open": {
     "en": "Open {host}",
@@ -217,19 +217,19 @@
       "host": "The other website’s name."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/leaving/leaving.messages.ts"
+    "file": "packages/ui-kit/src/patterns/leaving/leaving.messages.ts"
   },
   "common.leaving.stay": {
     "en": "Stay on Tiledash",
     "context": "Button that closes the question without opening the link.",
     "maxLength": 24,
-    "file": "packages/ui/src/patterns/leaving/leaving.messages.ts"
+    "file": "packages/ui-kit/src/patterns/leaving/leaving.messages.ts"
   },
   "common.leaving.title": {
     "en": "You’re leaving Tiledash",
     "context": "Title of the question shown when a link in a widget’s readme goes to another website.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/leaving/leaving.messages.ts"
+    "file": "packages/ui-kit/src/patterns/leaving/leaving.messages.ts"
   },
   "common.plan.limitCalendars": {
     "en": "{plan, select, free {Your Free plan} pro {Your Pro plan} other {Your current plan}} includes {limit, plural, one {# calendar} other {# calendars}}.{upgrade, select, yes { Upgrade to Pro for more.} other {}}",
@@ -354,19 +354,19 @@
     "en": "Sample widgets",
     "context": "Screen reader label of the board of five sample widgets (small tiles with made-up values) shown to demonstrate how a theme looks. Not visible as text.",
     "maxLength": 40,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.energyGrid": {
     "en": "Grid",
     "context": "Small label above a power value in the sample energy tile: the part of the power that comes from the electricity grid.",
     "maxLength": 16,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.energyMeter": {
     "en": "P1 meter",
     "context": "Small grey text in the corner of the sample energy tile: the name of the smart meter the made-up power comes from (a P1 meter is the digital port of a Dutch or Belgian electricity meter). Keep \"P1\".",
     "maxLength": 20,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.energyShare": {
     "en": "{share} from solar",
@@ -375,85 +375,85 @@
       "share": "The share as a percentage, already formatted, such as \"40%\". Not translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.energySolar": {
     "en": "Solar",
     "context": "Small label above a power value in the sample energy tile: the part of the power that comes from solar panels.",
     "maxLength": 16,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.energyTitle": {
     "en": "Home power",
     "context": "Title of the sample energy tile: how much electricity the home uses right now. The tile shows a made-up number in watts.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.energyUsing": {
     "en": "Using now",
     "context": "Small caption under the big power number of the sample energy tile: this is what the home uses right now.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.flowDone": {
     "en": "Done",
     "context": "Small line on the sample Flow tile when the Flow has finished running. A status.",
     "maxLength": 16,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.flowName": {
     "en": "Goodnight",
     "context": "Example name of a Flow (an automation of the Homey) that puts the house to rest at night, the big name on the sample Flow tile. It is demo content: use a common word for good night.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.flowRunning": {
     "en": "Running…",
     "context": "Small line on the sample Flow tile while the Flow is running, after it is tapped. A status.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.flowSummary": {
     "en": "Lights off · doors locked · 17°",
     "context": "Small line on the sample Flow tile that says what the Flow does: it switches the lights off, locks the doors and sets the heating to 17 degrees. The parts are separated by a middle dot. Keep the dots and the degree sign.",
     "maxLength": 60,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.flowZone": {
     "en": "Evening",
     "context": "Example group name shown in the corner of the sample Flow tile: the time of day the Flow is for. It is demo content.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.lightBrightness": {
     "en": "Brightness",
     "context": "Screen reader label of the slider on the sample light tile that sets how bright the lamp is. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.lightName": {
     "en": "Sofa lamp",
     "context": "Example name of a lamp, the title of the sample light tile. It is demo content, so use a common name for a lamp by a sofa in the language.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.lightOff": {
     "en": "Off",
     "context": "Big status word on the sample light tile: the lamp is switched off. A state, not a command.",
     "maxLength": 12,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.lightOn": {
     "en": "On",
     "context": "Big status word on the sample light tile: the lamp is switched on. A state, not a command.",
     "maxLength": 12,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.lightTap": {
     "en": "Tap to turn on",
     "context": "Small line under \"Off\" on the sample light tile. It tells that tapping the tile switches the lamp on. A command.",
     "maxLength": 30,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.lightWarm": {
     "en": "{brightness}% · warm white",
@@ -462,31 +462,31 @@
       "brightness": "The brightness in percent, such as 62. A number."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.livingRoom": {
     "en": "Living room",
     "context": "Example name of a room, shown in the corner of the sample light tile and the sample thermostat tile. It is demo content: use the usual word for a living room.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.sensorHumidity": {
     "en": "% rh",
     "context": "Unit that follows the humidity number on the sample sensor tile, such as \"48% rh\": the percent sign and an abbreviation of \"relative humidity\". Use the usual abbreviation of the language.",
     "maxLength": 10,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.sensorRoom": {
     "en": "Kids room",
     "context": "Example name of a room, shown in the corner of the sample sensor tile. It is demo content: use the usual word for a children’s room.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.sensorTitle": {
     "en": "Climate",
     "context": "Title of the sample sensor tile, which shows a temperature and a humidity. It names the kind of reading: the climate of a room.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.sensorUpdatedAgo": {
     "en": "Updated {seconds, number} s ago",
@@ -495,13 +495,13 @@
       "seconds": "How many seconds ago. A number."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.sensorUpdatedNow": {
     "en": "Updated just now",
     "context": "Small line at the bottom of the sample sensor tile when the value was updated a moment ago.",
     "maxLength": 40,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.thermostatHeating": {
     "en": "Heating to {target}°",
@@ -510,7 +510,7 @@
       "target": "The target temperature as a number, already formatted. Not translated."
     },
     "maxLength": 30,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.thermostatHolding": {
     "en": "Holding {target}°",
@@ -519,25 +519,25 @@
       "target": "The target temperature as a number, already formatted. Not translated."
     },
     "maxLength": 30,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.thermostatLower": {
     "en": "Lower target",
     "context": "Screen reader label of the minus button on the sample thermostat tile: it lowers the target temperature a little. Not visible as text.",
     "maxLength": 30,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.thermostatRaise": {
     "en": "Raise target",
     "context": "Screen reader label of the plus button on the sample thermostat tile: it raises the target temperature a little. Not visible as text.",
     "maxLength": 30,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.preview.thermostatTitle": {
     "en": "Thermostat",
     "context": "Title of the sample thermostat tile, a round dial with a temperature.",
     "maxLength": 24,
-    "file": "packages/ui/src/previews/preview.messages.ts"
+    "file": "packages/ui-elements/src/render/previews/preview.messages.ts"
   },
   "common.stepUp.backBody": {
     "en": "Try “{action}” again.",
@@ -546,13 +546,13 @@
       "action": "The same phrase as in the dialog, such as “Making a publish token”."
     },
     "maxLength": 120,
-    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+    "file": "packages/ui-kit/src/patterns/stepUp/stepUp.messages.ts"
   },
   "common.stepUp.backTitle": {
     "en": "You’re signed in again",
     "context": "Toast shown back from that login, when the page couldn’t pick the action up itself.",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+    "file": "packages/ui-kit/src/patterns/stepUp/stepUp.messages.ts"
   },
   "common.stepUp.body": {
     "en": "“{action}” needs a sign-in from the last 15 minutes. Log in with Homey again; you come straight back here.",
@@ -561,25 +561,25 @@
       "action": "What waits, as a short phrase starting with a capital, such as “Let Sam use Home” or “Making a publish token”. Already translated."
     },
     "maxLength": 200,
-    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+    "file": "packages/ui-kit/src/patterns/stepUp/stepUp.messages.ts"
   },
   "common.stepUp.notNow": {
     "en": "Not now",
     "context": "Button that closes the dialog; the action doesn’t happen.",
     "maxLength": 20,
-    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+    "file": "packages/ui-kit/src/patterns/stepUp/stepUp.messages.ts"
   },
   "common.stepUp.signIn": {
     "en": "Log in with Homey",
     "context": "Button in that dialog that starts the login with the Homey account again. Homey is a product name and stays as it is.",
     "maxLength": 30,
-    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+    "file": "packages/ui-kit/src/patterns/stepUp/stepUp.messages.ts"
   },
   "common.stepUp.title": {
     "en": "Confirm it’s you",
     "context": "Title of the dialog that asks the person to log in with Homey again before an account action goes on (their last login is over 15 minutes old).",
     "maxLength": 40,
-    "file": "packages/ui/src/patterns/stepUp/stepUp.messages.ts"
+    "file": "packages/ui-kit/src/patterns/stepUp/stepUp.messages.ts"
   },
   "common.stripeTopUp.note": {
     "en": "Payment by Stripe. Your card never reaches Tiledash.",
@@ -639,31 +639,31 @@
     "en": "Choose…",
     "context": "Placeholder in a dropdown that has no value chosen yet, shown in the closed dropdown where the chosen option would be. An invitation to open the list and pick one.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.close": {
     "en": "Close",
     "context": "Name of the small × button in the corner of a dialog or side drawer, read out by screen readers. It closes the dialog. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.dismiss": {
     "en": "Dismiss",
     "context": "Name of the small × button on a toast or status bar message, read out by screen readers. It hides the message without doing anything else. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.nothingMatches": {
     "en": "Nothing matches",
     "context": "Shown in the open dropdown list when what the person typed in the filter field matches none of the options.",
     "maxLength": 40,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.pairingCode": {
     "en": "Pairing code",
     "context": "Name of the field where the six-character code shown on a tablet or kiosk is typed (as six boxes), read out by screen readers. Not visible as text.",
     "maxLength": 30,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.searchLabel": {
     "en": "Search {label}",
@@ -672,19 +672,19 @@
       "label": "The name of the dropdown, in lower case, in the language of the page (device, room…). Already translated."
     },
     "maxLength": 50,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.searchLabelPlain": {
     "en": "Search",
     "context": "Name of the filter field at the top of a long dropdown list, read out by screen readers, when the dropdown itself has no name. Not visible as text.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.searchPlaceholder": {
     "en": "Search…",
     "context": "Placeholder in the filter field at the top of a long dropdown list. Typing there narrows the list down.",
     "maxLength": 24,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.stepOf": {
     "en": "Step {step} of {total}",
@@ -694,36 +694,36 @@
       "total": "The number of steps in the flow."
     },
     "maxLength": 40,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.tabMore": {
     "en": "More",
     "context": "Last item of a row of tabs above settings, shown when not every tab fits on the row: it opens a short menu with the tabs that didn’t fit. Short; a noun-like label, not a command.",
     "maxLength": 12,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.tabMoreLabel": {
     "en": "More tabs",
     "context": "Screen reader name of the More item at the end of a row of tabs, which opens a menu with the tabs that didn’t fit on the row. Not visible as text.",
     "maxLength": 30,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.tabNeedsChoice": {
     "en": "Something to choose",
     "context": "Small grey text beside a tab’s name in the More menu of a row of tabs, when something in that tab still needs a choice from the person before saving.",
     "maxLength": 30,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.tabNew": {
     "en": ", something new",
     "context": "Read out by screen readers straight after a tab's name when the tab has a small dot meaning something new happened in it, so \"Alerts, something new\". Starts with a comma on purpose: it is joined to the tab name as a pause. Not visible as text.",
     "maxLength": 30,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   },
   "common.ui.tabToChoose": {
     "en": ", something to choose",
     "context": "Read out by screen readers straight after a tab's name when the tab has a small marker meaning something in it still needs a choice from the person, so \"Layout, something to choose\". Starts with a comma on purpose: it is joined to the tab name as a pause. Not visible as text.",
     "maxLength": 40,
-    "file": "packages/ui/src/components/messages.ts"
+    "file": "packages/ui-kit/src/components/messages.ts"
   }
 }

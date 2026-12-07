@@ -169,89 +169,89 @@
   "widgets.elements.alertActive": {
     "en": "Active",
     "context": "Screen reader text of a drawn alarm or sensor that is going off right now.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.alertQuiet": {
     "en": "Quiet",
     "context": "Screen reader text of a drawn alarm or sensor that is not going off.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.applianceDone": {
     "en": "Done",
     "context": "Screen reader text of a drawn washing machine or dishwasher that has finished.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.applianceRunning": {
     "en": "Running",
     "context": "Screen reader text of a drawn washing machine or dishwasher that is working.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.average": {
     "en": "Average",
     "context": "Button and figure on a history tile: the average of the values.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.awayNow": {
     "en": "Away",
     "context": "A car drawn as its 3D model is on the road, not at home. Tile, very short.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.blue": {
     "en": "blue",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.brightness": {
     "en": "Brightness",
     "context": "Screen reader name of a lamp’s slider on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraConnecting": {
     "en": "Connecting…",
     "context": "Status pill on a camera tile: the live video is being started.",
     "maxLength": 18,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraDirect": {
     "en": "This camera’s app lets only the Homey app play its live video · showing the snapshot. To play it here, add it on your Homey as a Camera for Tiledash, with Tiledash’s Homey app (a test version for now).",
     "context": "Hover text of the small “i” on a camera tile when the camera’s Homey app doesn’t let other apps play its live video (it turned off Homey’s WebRTC proxy), so the tile shows the camera’s still picture instead. “Homey app” is Athom’s own app on the phone. The second sentence is the fix: Tiledash’s own app for Homey (installed on the Homey) has a device called “Camera for Tiledash” that plays such a camera; use that device’s name as the Homey app shows it in this language (nl “Camera voor Tiledash”, de “Kamera für Tiledash”, es “Cámara para Tiledash”, fr “Caméra pour Tiledash”, else “Camera for Tiledash”). That app is only out as a test version until Athom approves it.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraLive": {
     "en": "Live",
     "context": "Status pill on a camera tile: the picture is live video.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraMotion": {
     "en": "Motion",
     "context": "Badge on a camera tile: the camera saw movement.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraNotStarted": {
     "en": "The video did not start",
     "context": "Tooltip on that line: why the live video failed, when nothing more is known.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraPaused": {
     "en": "Paused",
     "context": "Status pill on a camera tile: the live video is paused.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraRtsp": {
     "en": "The Homey didn’t pass on this camera’s live video (RTSP) · showing the snapshot",
     "context": "Hover text of the small “i” on a camera tile when live video from an RTSP camera failed to start (the Homey refused it, or it showed no picture); the tile shows the camera’s still picture instead. A short reason may follow in brackets. Keep “RTSP” as is.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraSnapshot": {
     "en": "Snapshot",
     "context": "Status pill on a camera tile: the picture is a still, not live video.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraSnapshotAge": {
     "en": "Snapshot · {age}",
@@ -259,167 +259,167 @@
     "params": {
       "age": "How long ago, in words in the same language: \"2 min ago\"."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraUnavailable": {
     "en": "Unavailable",
     "context": "Status pill on a camera tile: the camera can’t be reached.",
     "maxLength": 18,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cameraWhy": {
     "en": "Live video didn’t start · showing the snapshot",
     "context": "Small line over a camera tile’s picture when live video failed to start.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chargeCharging": {
     "en": "Charging",
     "context": "Screen reader text of a drawn car charger: charging.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chargeGiving": {
     "en": "Giving power",
     "context": "Screen reader text of a drawn car charger: the car gives power back to the house.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chargePaused": {
     "en": "Paused",
     "context": "Screen reader text of a drawn car charger: paused.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chargePlugged": {
     "en": "Plugged in",
     "context": "Screen reader text of a drawn car charger: the car is plugged in, not charging.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chargeUnplugged": {
     "en": "Not plugged in",
     "context": "Screen reader text of a drawn car charger: no car is plugged in.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.charging": {
     "en": "Charging",
     "context": "A car or e-bike drawn as its 3D model is charging now. Tile, very short.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chartEmpty": {
     "en": "No history yet",
     "context": "Centred on a chart tile that has no points yet.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chartNotRecorded": {
     "en": "History isn’t recorded",
     "context": "Centred on a chart tile whose reading isn’t being recorded.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chartTotal": {
     "en": "Total",
     "context": "Name of the one line on a chart that adds several readings together.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.chartUnavailable": {
     "en": "Unavailable",
     "context": "In a chart’s tooltip, instead of a value: the device was offline at that moment.",
     "maxLength": 18,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.choiceLabel": {
     "en": "Choice",
     "context": "Screen reader name of a row of buttons of which one is chosen, on a tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.close": {
     "en": "Close",
     "context": "Button on a floor plan that closes a cover (a blind or curtain).",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.closed": {
     "en": "Closed",
     "context": "A door, window or set of covers is closed. Tile, short.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.colour": {
     "en": "Colour",
     "context": "Button on a colour wheel tile: choose a colour.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.colourKeep": {
     "en": "Keep this colour as a favourite",
     "context": "Screen reader name of the plus button that saves a colour on a colour wheel tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.colourKeepShort": {
     "en": "Keep this colour",
     "context": "Tooltip on the plus button that saves a colour on a colour wheel tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.colourNotSet": {
     "en": "not set",
     "context": "Read out by a screen reader for a colour wheel with no colour yet.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.colourOrWhite": {
     "en": "Colour or white",
     "context": "Screen reader name of the two buttons on a colour wheel tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.colourRemove": {
     "en": "Remove",
     "context": "Menu item on a saved colour of a colour wheel tile: forget it.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.colourSet": {
     "en": "Set this colour",
     "context": "Menu item on a saved colour of a colour wheel tile: use it now.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.coolWhite": {
     "en": "cool white",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.cyan": {
     "en": "cyan",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.detailDaily": {
     "en": "Daily",
     "context": "Button on a history tile: one point a day.",
     "maxLength": 10,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.detailFine": {
     "en": "Fine",
     "context": "Button on a history tile: every point, as fine as recorded.",
     "maxLength": 10,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.detailHourly": {
     "en": "Hourly",
     "context": "Button on a history tile: one point an hour.",
     "maxLength": 10,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.dialLabel": {
     "en": "Dial",
     "context": "Screen reader name of a round dial control on a tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.done": {
     "en": "Done",
     "context": "Button that saves a room’s choice of devices.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.electricityPrices": {
     "en": "Electricity prices",
     "context": "Screen reader name of an electricity price chart.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowBack": {
     "en": "Back to {name}",
@@ -427,55 +427,55 @@
     "params": {
       "name": "The level it goes back to: “Energy flow”, a zone’s name or “House”."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowBattery": {
     "en": "Battery",
     "context": "Caption in an energy flow drawing: the home battery, idle.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowCar": {
     "en": "Car",
     "context": "Caption in an energy flow drawing: the car, not charging.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowCarCharging": {
     "en": "Car charging",
     "context": "Caption in an energy flow drawing: the car is charging.",
     "maxLength": 18,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowCharging": {
     "en": "Charging",
     "context": "Caption in an energy flow drawing: the home battery is charging.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowFromBattery": {
     "en": "From battery",
     "context": "Caption in an energy flow drawing: power comes out of the battery.",
     "maxLength": 18,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowFromGrid": {
     "en": "From the grid",
     "context": "Caption in an energy flow drawing: power comes in from the grid.",
     "maxLength": 18,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowGrid": {
     "en": "Grid",
     "context": "Caption in an energy flow drawing: the power grid, nothing moving.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowHouse": {
     "en": "House",
     "context": "Caption in an energy flow drawing: the house using power.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowLookInside": {
     "en": "Look inside {name}",
@@ -483,7 +483,7 @@
     "params": {
       "name": "What it looks inside: “House”, “Battery” or a zone’s name from Homey."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowMore": {
     "en": "{count} more",
@@ -492,13 +492,13 @@
       "count": "How many places or devices it holds, a number."
     },
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowNotMeasured": {
     "en": "Not measured",
     "context": "In an energy flow drawing, zoomed into the house: power the house uses that no device measures.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowOpenDevice": {
     "en": "Open {name}",
@@ -506,25 +506,25 @@
     "params": {
       "name": "The device’s name, as named in Homey."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowOverview": {
     "en": "Energy flow",
     "context": "First step of the path shown while zoomed into an energy flow drawing; goes back to the whole picture.",
     "maxLength": 18,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowSolar": {
     "en": "Solar",
     "context": "Caption in an energy flow drawing: the solar panels.",
     "maxLength": 14,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowToGrid": {
     "en": "To the grid",
     "context": "Caption in an energy flow drawing: power goes out to the grid.",
     "maxLength": 18,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.flowing": {
     "en": "Flowing: {rate}",
@@ -532,142 +532,142 @@
     "params": {
       "rate": "How much flows, as a number with its unit. Not translated."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.graphNoData": {
     "en": "No data yet",
     "context": "Centred on a chart tile (gauge, pie, chart) whose data source has sent nothing yet, or has none picked.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.graphNotJson": {
     "en": "This isn’t JSON",
     "context": "Centred on a chart tile whose data (typed in, from a variable or from a web address) can’t be read as JSON. Keep “JSON” as is.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.graphNothingFound": {
     "en": "No numbers found",
     "context": "Centred on a chart tile when its data holds no numbers where it was told to look.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.graphOther": {
     "en": "Other",
     "context": "Name of the one slice of a pie chart (or bar of a bar list) that adds up all the smaller items.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.graphTooBig": {
     "en": "Too much data to draw",
     "context": "Centred on a chart tile whose data is larger or more deeply nested than it reads.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.green": {
     "en": "green",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.heatHour": {
     "en": "Hour of the last day",
     "context": "Screen reader name of the slider over the last day on a floor plan’s heat bar.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.heatPause": {
     "en": "Pause the day",
     "context": "Button on a floor plan’s heat bar: stop playing back the last day.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.heatPlay": {
     "en": "Play the last day",
     "context": "Button on a floor plan’s heat bar: play back the last day.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.heatmapLoading": {
     "en": "Loading…",
     "context": "Centred on a heat map tile while it reads history.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.heatmapNotRecorded": {
     "en": "Not recorded yet",
     "context": "Centred on a heat map tile whose reading isn’t being recorded.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.heatmapPick": {
     "en": "Pick a reading",
     "context": "Centred on a heat map tile that has no reading chosen yet.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.highest": {
     "en": "Highest",
     "context": "Button and figure on a history tile: the highest of the values.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.hintGotIt": {
     "en": "Got it",
     "context": "Button that closes that one-time hint.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.hintShow": {
     "en": "Show me",
     "context": "Button on that one-time hint: open the choosing of devices.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.hintText": {
     "en": "Choose which lights, covers and player this room switches with ⋯, so the lamps you never use stay as they are.",
     "context": "One-time hint on a room’s card on a floor plan. Keep the ⋯ sign: it is the button meant.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.hintTitle": {
     "en": "Did you know?",
     "context": "Heading of a one-time hint on a room’s card on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyDetail": {
     "en": "Detail",
     "context": "Screen reader name of the row choosing how fine a history tile’s points are.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyFailed": {
     "en": "Couldn’t load the history",
     "context": "Centred on a chart or heat map tile when reading its history failed.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyKeptUp": {
     "en": "Kept up to date",
     "context": "Tooltip on the \"Live\" mark of a history tile: new points arrive by themselves.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyLines": {
     "en": "Lines",
     "context": "Screen reader name of the row choosing one line or a line each, on a history tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyLive": {
     "en": "Live",
     "context": "Small mark next to a history tile’s heading: new points arrive by themselves.",
     "maxLength": 10,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyLoadFailed": {
     "en": "Couldn’t load the history.",
     "context": "Centred on a history tile when reading its history failed.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyNotRecorded": {
     "en": "Not recorded yet. Start recording it from the device.",
     "context": "Centred on a history tile whose reading isn’t being recorded.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyNothing": {
     "en": "Nothing recorded in this range yet.",
     "context": "Centred on a history tile that has no points in the chosen range.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyRange": {
     "en": "Range",
     "context": "Screen reader name of the row of time ranges of a history tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyRangeChip": {
     "en": "Range: {range}. Show the next",
@@ -675,17 +675,17 @@
     "params": {
       "range": "The range shown now, in the same language: \"7 days\"."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyShow": {
     "en": "Show",
     "context": "Screen reader name of the row choosing what a history tile shows.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyTitle": {
     "en": "History",
     "context": "Name of the line in a history tile’s tooltip when the tile has no heading.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.historyUpdated": {
     "en": "Updated {time}",
@@ -693,24 +693,24 @@
     "params": {
       "time": "A clock time, in the region’s format."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.houseSides": {
     "en": "Sides of the house",
     "context": "Screen reader name of the tabs that turn a drawn house to another side.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.keypadChecking": {
     "en": "Checking…",
     "context": "Under a keypad on a tile: the PIN is being checked.",
     "maxLength": 30,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.keypadEnter": {
     "en": "Enter the PIN",
     "context": "Under a keypad on a tile, before anything is typed.",
     "maxLength": 30,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.keypadPaused": {
     "en": "Too many tries. Try again in {left}",
@@ -718,23 +718,23 @@
     "params": {
       "left": "Minutes and seconds left, written 1:05."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.keypadUnavailable": {
     "en": "The keypad unlocks on a dashboard",
     "context": "Under a keypad in a preview, where it can’t unlock anything.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.keypadUnset": {
     "en": "No PIN set yet: set one in Account",
     "context": "Under a keypad on a tile: the account has no PIN yet.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.keypadWrong": {
     "en": "Wrong PIN",
     "context": "Under a keypad on a tile: the PIN was wrong.",
     "maxLength": 30,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.legendMore": {
     "en": "+{left} not shown · {limit} at most",
@@ -743,7 +743,7 @@
       "left": "How many lines were left out.",
       "limit": "How many lines it draws at most."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.legendMoreTitle": {
     "en": "Shows {limit} lines at most; {left} more left out.",
@@ -752,85 +752,85 @@
       "left": "How many lines were left out.",
       "limit": "How many lines it draws at most."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.lime": {
     "en": "lime",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.linesEach": {
     "en": "A line each",
     "context": "Button on a history tile with several readings: a line per reading.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.linesTotal": {
     "en": "Total",
     "context": "Button on a history tile with several readings: one line, added up.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.locked": {
     "en": "Locked",
     "context": "A door lock is locked. Read out, and on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.lowerTarget": {
     "en": "Lower target",
     "context": "Button on a floor plan: lower the target temperature.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.lowest": {
     "en": "Lowest",
     "context": "Button and figure on a history tile: the lowest of the values.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.magenta": {
     "en": "magenta",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mapFailed": {
     "en": "The map can’t load here.",
     "context": "Note on a map tile when the map failed to load, above a list of the places.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mapFollow": {
     "en": "Follow the places again",
     "context": "Screen reader name of the button that recentres a map tile on its places.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mapLabel": {
     "en": "Map",
     "context": "Screen reader name of a map drawn behind a tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mapNoLocation": {
     "en": "No location yet",
     "context": "Note on a map tile with no place to show yet.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mapTwoFingers": {
     "en": "Use two fingers to move the map",
     "context": "Touch gesture hint shown on a map after a one-finger drag. One finger scrolls the dashboard; two fingers pan or pinch-zoom the map.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mediaNext": {
     "en": "Next",
     "context": "Button of a speaker on a floor plan: next track.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mediaNothing": {
     "en": "Nothing playing",
     "context": "A room’s card on a floor plan: the speaker has no track.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mediaPause": {
     "en": "Pause",
     "context": "Button of a speaker on a floor plan: pause.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mediaPausedWords": {
     "en": "Paused: {track}",
@@ -838,12 +838,12 @@
     "params": {
       "track": "The track and artist. Not translated."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mediaPlay": {
     "en": "Play",
     "context": "Button of a speaker on a floor plan: start playing.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mediaPlayingWords": {
     "en": "Playing: {track}",
@@ -851,49 +851,49 @@
     "params": {
       "track": "The track and artist. Not translated."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.mediaPrevious": {
     "en": "Previous",
     "context": "Button of a speaker on a floor plan: previous track.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelChoose": {
     "en": "Choose a model",
     "context": "Heading on a model tile with no model chosen.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelChooseShort": {
     "en": "Choose one",
     "context": "That heading on a small model tile.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelChooseText": {
     "en": "Pick one in this tile’s settings.",
     "context": "Line under that heading on a model tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelFailed": {
     "en": "Couldn’t load the model",
     "context": "Heading on a model tile whose 3D model failed to load.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelFailedShort": {
     "en": "Not loaded",
     "context": "That heading on a small model tile.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelFailedText": {
     "en": "Trying again in a moment.",
     "context": "Line under that heading on a model tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelGone": {
     "en": "Model not available",
     "context": "Heading on a model tile whose model no longer exists.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelGoneNamed": {
     "en": "“{name}” is no longer in your library.",
@@ -901,44 +901,44 @@
     "params": {
       "name": "The name the user gave the model."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelGoneShort": {
     "en": "Not available",
     "context": "That heading on a small model tile.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelGoneText": {
     "en": "Choose another in this tile’s settings.",
     "context": "Line under that heading on a model tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelNone": {
     "en": "No model yet",
     "context": "Heading on a tile that shows a device’s own 3D model when the device has none.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelNoneShort": {
     "en": "No model",
     "context": "That heading on a small tile.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelNoneText": {
     "en": "Give the device one in its drawer on the Devices page.",
     "context": "Line under that heading.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelTurnDrag": {
     "en": "Drag to turn it",
     "context": "Tooltip on the small turn icon of a model tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.modelTurnTwo": {
     "en": "Two fingers turn it",
     "context": "Tooltip on the small turn icon of a model tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.namesNotRecorded": {
     "en": "{count, plural, one {{names} isn’t recorded yet} other {{names} aren’t recorded yet}}",
@@ -947,7 +947,7 @@
       "count": "How many readings.",
       "names": "The names of the readings, as a list in the same language."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.namesNotRecordedTitle": {
     "en": "{count, plural, one {Start recording it from the device.} other {Start recording them from the device.}}",
@@ -955,87 +955,87 @@
     "params": {
       "count": "How many readings are not being recorded."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.neutralWhite": {
     "en": "neutral white",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.noPrices": {
     "en": "No prices",
     "context": "Screen reader name of an electricity price chart with no prices.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.notFlowing": {
     "en": "Not flowing",
     "context": "Screen reader text of a drawn water or gas meter while nothing flows through it.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.nothingFlows": {
     "en": "Nothing flows",
     "context": "Centred on an energy flow diagram when no power moves.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.now": {
     "en": "Now",
     "context": "Over the bar of this moment in a price chart, and on a floor plan’s heat bar.",
     "maxLength": 8,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.off": {
     "en": "Off",
     "context": "A device or a drawn lamp, socket or machine is switched off. Tile, very short.",
     "maxLength": 10,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.on": {
     "en": "On",
     "context": "A device or a drawn lamp, socket or machine is switched on. Tile, very short.",
     "maxLength": 10,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.open": {
     "en": "Open",
     "context": "A door, window or cover is open. Also a button that opens a cover, on a floor plan.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.openNow": {
     "en": "Open",
     "context": "A door, boot or window of a car drawn as its 3D model is open. Tile, very short.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.orange": {
     "en": "orange",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.pink": {
     "en": "pink",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planChoose": {
     "en": "Choose a floor plan",
     "context": "Heading on a floor plan tile with no plan chosen.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planChooseText": {
     "en": "Pick a plan and its level in this tile’s settings.",
     "context": "Line under that heading on a floor plan tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planGone": {
     "en": "This floor plan is gone",
     "context": "Heading on a floor plan tile whose plan was deleted.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planGoneText": {
     "en": "Choose another in this tile’s settings.",
     "context": "Line under that heading on a floor plan tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planKeepsHistory": {
     "en": "Your plan keeps history from {date}",
@@ -1043,7 +1043,7 @@
     "params": {
       "date": "A date, in the region’s format."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planKeepsPrices": {
     "en": "Your plan keeps prices from {date}",
@@ -1051,47 +1051,47 @@
     "params": {
       "date": "A date, in the region’s format."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planLevelGone": {
     "en": "This level is gone",
     "context": "Heading on a floor plan tile whose storey was deleted.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planLevelGoneText": {
     "en": "Choose another level in this tile’s settings.",
     "context": "Line under that heading on a floor plan tile. A level is a storey.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planLongerRanges": {
     "en": "Longer ranges start there.",
     "context": "Second sentence of the tooltip on that note, after the note itself.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planPaused": {
     "en": "This floor plan is paused",
     "context": "Heading on a floor plan tile when the user’s subscription has room for fewer plans.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planPausedText": {
     "en": "Your plan has room for fewer floor plans. Upgrade, or delete a plan, to show it again.",
     "context": "Line under that heading. The first \"plan\" is the subscription; the last is a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planResetView": {
     "en": "Back to the start view",
     "context": "Button on a 3D floor plan tile: undo turning and zooming.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planShowLive": {
     "en": "Show the live plan",
     "context": "Button on a floor plan tile showing a picture: back to the live drawing.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planShowPicture": {
     "en": "Show the picture",
     "context": "Button on a floor plan tile: show the rendered picture of the plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.planTarget": {
     "en": "Target {temperature}",
@@ -1099,7 +1099,7 @@
     "params": {
       "temperature": "The temperature with its unit."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.priceNow": {
     "en": "Price now {price} per kWh",
@@ -1107,133 +1107,133 @@
     "params": {
       "price": "The price with its currency sign."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.purple": {
     "en": "purple",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.quickHowFar": {
     "en": "How far open",
     "context": "Screen reader name of the slider of a cover, on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.quickPopup": {
     "en": "Open its popup",
     "context": "Button on a floor plan’s quick controls: open the device’s full popup.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.quickStop": {
     "en": "Stop",
     "context": "Button on a floor plan’s quick controls: stop a moving cover.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.quickSwitchOff": {
     "en": "Switch off",
     "context": "Button on a floor plan’s quick controls: switch the device off.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.quickSwitchOn": {
     "en": "Switch on",
     "context": "Button on a floor plan’s quick controls: switch the device on.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.raiseTarget": {
     "en": "Raise target",
     "context": "Button on a floor plan: raise the target temperature.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range12h": {
     "en": "12 h",
     "context": "Time range of a history tile: the last twelve hours. Read out.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range12hShort": {
     "en": "12h",
     "context": "Button on a history tile: the last twelve hours. As short as can be.",
     "maxLength": 4,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range1y": {
     "en": "Year",
     "context": "Time range of a history tile: the last year. Read out.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range1yShort": {
     "en": "1y",
     "context": "Button on a history tile: the last year. As short as can be.",
     "maxLength": 4,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range24h": {
     "en": "24 h",
     "context": "Time range of a history tile: the last 24 hours. Read out.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range24hShort": {
     "en": "24h",
     "context": "Button on a history tile: the last 24 hours. As short as can be.",
     "maxLength": 4,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range30d": {
     "en": "30 days",
     "context": "Time range of a history tile: the last thirty days. Read out.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range30dShort": {
     "en": "30d",
     "context": "Button on a history tile: the last thirty days. As short as can be.",
     "maxLength": 4,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range6h": {
     "en": "6 h",
     "context": "Time range of a history tile: the last six hours. Read out.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range6hShort": {
     "en": "6h",
     "context": "Button on a history tile: the last six hours. As short as can be.",
     "maxLength": 4,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range7d": {
     "en": "7 days",
     "context": "Time range of a history tile: the last seven days. Read out.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.range7dShort": {
     "en": "7d",
     "context": "Button on a history tile: the last seven days. As short as can be.",
     "maxLength": 4,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.red": {
     "en": "red",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomChoose": {
     "en": "Choose its devices",
     "context": "Button on a room’s card on a floor plan: choose which devices it uses.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomClimate": {
     "en": "Climate",
     "context": "Heading on a room’s card: choose the room’s thermostat.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomControlsUse": {
     "en": "Its controls use",
     "context": "Under the room’s name, heading the list of devices its card uses.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomCovers": {
     "en": "Covers",
     "context": "Heading on a room’s card: its blinds and curtains.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomCoversChosen": {
     "en": "{chosen} of {total} opened and closed together",
@@ -1242,17 +1242,17 @@
       "chosen": "How many are ticked.",
       "total": "How many there are."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomCoversClose": {
     "en": "Close the covers",
     "context": "Button on a room’s card on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomCoversOpen": {
     "en": "Open the covers",
     "context": "Button on a room’s card on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomCoversStatus": {
     "en": "{open} of {total} open",
@@ -1261,17 +1261,17 @@
       "open": "How many are open.",
       "total": "How many there are."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomCoversStop": {
     "en": "Stop the covers",
     "context": "Button on a room’s card on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomLights": {
     "en": "Lights",
     "context": "Heading on a room’s card: its lights.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomLightsChosen": {
     "en": "{chosen} of {total} switched together",
@@ -1280,17 +1280,17 @@
       "chosen": "How many are ticked.",
       "total": "How many there are."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomLightsOff": {
     "en": "Switch the lights off",
     "context": "Button on a room’s card on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomLightsOn": {
     "en": "Switch the lights on",
     "context": "Button on a room’s card on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomLightsStatus": {
     "en": "{on} of {total} on",
@@ -1299,47 +1299,47 @@
       "on": "How many are on.",
       "total": "How many there are."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomMedia": {
     "en": "Media player",
     "context": "Heading on a room’s card: choose the room’s speaker or player.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomNoChoices": {
     "en": "None in this room’s zone or on the plan in it.",
     "context": "Note while choosing a room’s devices: there are none to choose.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomNoneChosen": {
     "en": "None",
     "context": "Choice on a room’s card: no device for this role.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomNotOnPlan": {
     "en": "Not on the plan",
     "context": "Next to a device while choosing a room’s devices: not placed on the floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomOnPlan": {
     "en": "On the plan",
     "context": "Next to a device while choosing a room’s devices: placed on the floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomSaveFailed": {
     "en": "That didn’t save. Try again.",
     "context": "Note on a room’s card when saving its choice of devices failed.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomSavedNote": {
     "en": "Saved to the room on your floor plan. Its moods and flows are set there.",
     "context": "Note at the bottom while choosing a room’s devices.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomScenes": {
     "en": "Moods and flows",
     "context": "Screen reader name of the row of moods and Homey Flows on a room’s card.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomSetMood": {
     "en": "Set the mood {name}",
@@ -1347,7 +1347,7 @@
     "params": {
       "name": "The mood’s name. Not translated."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomStartFlow": {
     "en": "Start {name}",
@@ -1355,7 +1355,7 @@
     "params": {
       "name": "The Flow’s name. Not translated."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.roomTickAll": {
     "en": "Tick the {count} on the plan in this room",
@@ -1363,7 +1363,7 @@
     "params": {
       "count": "How many devices."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.sankeyLink": {
     "en": "{from} to {to}: {amount}",
@@ -1373,65 +1373,65 @@
       "from": "Where the power comes from: a name.",
       "to": "Where it goes: a name."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.saving": {
     "en": "Saving…",
     "context": "Button while a room’s choice of devices is being saved.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.skyBlue": {
     "en": "sky blue",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.sliderLabel": {
     "en": "Slider",
     "context": "Screen reader name of a slider control on a tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statAverageDay": {
     "en": "Average a day",
     "context": "Figure under a history tile of energy: the average use a day.",
     "maxLength": 22,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statAverageHour": {
     "en": "Average an hour",
     "context": "Figure under a history tile of energy: the average use an hour.",
     "maxLength": 22,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statAverageMonth": {
     "en": "Average a month",
     "context": "Figure under a history tile of energy: the average use a month.",
     "maxLength": 22,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statAveragePrice": {
     "en": "Average price",
     "context": "Figure under a history tile of prices.",
     "maxLength": 20,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statBusiestDay": {
     "en": "Busiest day",
     "context": "Figure under a history tile of a meter: the day with the most use.",
     "maxLength": 20,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statBusiestHour": {
     "en": "Busiest hour",
     "context": "Figure under a history tile of a meter: the hour with the most use.",
     "maxLength": 20,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statBusiestMonth": {
     "en": "Busiest month",
     "context": "Figure under a history tile of a meter: the month with the most use.",
     "maxLength": 20,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statLineAverage": {
     "en": "{name} · average",
@@ -1439,94 +1439,94 @@
     "params": {
       "name": "The name of the line."
     },
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statPerDay": {
     "en": "Per day",
     "context": "Figure under a history tile of a meter: the average use a day.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statPerHour": {
     "en": "Per hour",
     "context": "Figure under a history tile of a meter: the average use an hour.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.statUsed": {
     "en": "Used",
     "context": "Figure under a history tile of a meter: the total used in the range.",
     "maxLength": 16,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.stepperLabel": {
     "en": "Stepper",
     "context": "Screen reader name of a control with a minus and a plus button, on a tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.switchLabel": {
     "en": "Switch",
     "context": "Screen reader name of an on and off switch on a tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.tabsLabel": {
     "en": "Tabs",
     "context": "Screen reader name of a row of tabs inside a tile.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.teal": {
     "en": "teal",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.tomorrow": {
     "en": "Tomorrow",
     "context": "Under a price chart, where the bars of tomorrow start.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.unlocked": {
     "en": "Unlocked",
     "context": "A door lock is unlocked, or the keypad on a tile just opened. Short.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.viewMeter": {
     "en": "Meter",
     "context": "Button on a history tile of a meter: the meter’s own running total.",
     "maxLength": 10,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.viewUsage": {
     "en": "Usage",
     "context": "Button on a history tile of a meter: what was used per hour or day.",
     "maxLength": 10,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.volume": {
     "en": "Volume",
     "context": "Screen reader name of a speaker’s slider on a floor plan.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.warmWhite": {
     "en": "warm white",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.white": {
     "en": "White",
     "context": "Button on a colour wheel tile: choose a shade of white.",
     "maxLength": 12,
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.whiteWord": {
     "en": "white",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.elements.yellow": {
     "en": "yellow",
     "context": "A colour said in words by a screen reader, in lower case.",
-    "file": "packages/ui/src/elements/messages.ts"
+    "file": "packages/ui-elements/src/elements/messages.ts"
   },
   "widgets.embeddedDashboard.deepText": {
     "en": "Dashboards show inside each other up to three deep.",
