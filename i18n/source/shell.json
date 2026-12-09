@@ -2168,6 +2168,36 @@
     "maxLength": 40,
     "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },
+  "shell.usePanel.cancel": {
+    "en": "Cancel",
+    "context": "Button that closes the dialog.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/pairing/UsePanelDialog.messages.ts"
+  },
+  "shell.usePanel.confirm": {
+    "en": "Set up as a wall panel",
+    "context": "Button that signs out and turns the tablet into a wall panel.",
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/pairing/UsePanelDialog.messages.ts"
+  },
+  "shell.usePanel.description": {
+    "en": "Tiledash signs out on this tablet and shows a pairing code. Pair it from your phone to choose which dashboards it shows. Your account and dashboards stay as they are.",
+    "context": "Text of the dialog that asks before turning the tablet into a wall panel.",
+    "maxLength": 240,
+    "file": "packages/ui/src/screens/pairing/UsePanelDialog.messages.ts"
+  },
+  "shell.usePanel.menu": {
+    "en": "Use this tablet as a wall panel…",
+    "context": "Item in the account menu of the Tiledash app on a tablet. It asks first.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/pairing/UsePanelDialog.messages.ts"
+  },
+  "shell.usePanel.title": {
+    "en": "Use this tablet as a wall panel?",
+    "context": "Title of the dialog that asks before turning the tablet into a wall panel.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/pairing/UsePanelDialog.messages.ts"
+  },
   "shell.wallPanels.copyFailed": {
     "en": "Couldn’t copy the link",
     "context": "Message (toast) when the browser did not allow copying the link of a wall panel. Below it the link is shown so the person can copy it by hand.",

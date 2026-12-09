@@ -1,4 +1,10 @@
 {
+  "viewer.actions.appMissing": {
+    "en": "That app isn’t on this dashboard",
+    "context": "Red message (toast) when a widget asked to open an app (one the person set on a tap) that is not stored on anything this page shows.",
+    "maxLength": 60,
+    "file": "apps/web/src/dashboards/widgetActions.messages.ts"
+  },
   "viewer.actions.capabilityNeeded": {
     "en": "A capability name is needed",
     "context": "Red message (toast) when a widget asked to control or show something of a device without saying what. A capability is one thing a device can do or report, such as on/off or brightness.",
@@ -574,6 +580,53 @@
     "context": "Button with a speaker icon at the top of the alert screen. The browser only lets the alarm chime sound after the person touched the screen, so this asks for a tap to allow the sound.",
     "maxLength": 24,
     "file": "packages/ui/src/alerts/alerts.messages.ts"
+  },
+  "viewer.appTap.notOnComputer": {
+    "en": "{name} opens on {devices}, not on a computer.",
+    "context": "Message (toast) after tapping a tile that opens an app, on a computer. {name} is the app (Spotify), {devices} one or two kinds of device joined with \"or\".",
+    "params": {
+      "devices": "One or two kinds of device joined with “or”: the messages onAndroid and onIos.",
+      "name": "The app’s name the person gave the tap (like Spotify), or the words for “The app”."
+    },
+    "maxLength": 110,
+    "file": "apps/web/src/apps/appToast.messages.ts"
+  },
+  "viewer.appTap.notOnThis": {
+    "en": "{name} opens on {devices}, not on this one.",
+    "context": "Message (toast) after tapping a tile that opens an app, on a tablet or phone it wasn’t set up for. {name} is the app, {devices} the kinds of device it does open on; \"this one\" is this device.",
+    "params": {
+      "devices": "One or two kinds of device joined with “or”: the messages onAndroid and onIos.",
+      "name": "The app’s name the person gave the tap (like Spotify), or the words for “The app”."
+    },
+    "maxLength": 110,
+    "file": "apps/web/src/apps/appToast.messages.ts"
+  },
+  "viewer.appTap.nowhere": {
+    "en": "{name} isn’t set up yet. Choose it in the tap’s settings.",
+    "context": "Message (toast) after tapping a tile whose \"Open an app\" tap has no app chosen for any device. {name} is the app’s name or \"The app\".",
+    "params": {
+      "name": "The app’s name the person gave the tap (like Spotify), or the words for “The app”."
+    },
+    "maxLength": 90,
+    "file": "apps/web/src/apps/appToast.messages.ts"
+  },
+  "viewer.appTap.onAndroid": {
+    "en": "an Android tablet or phone",
+    "context": "Kind of device, filled into {devices}: \"Spotify opens on an Android tablet or phone, not on a computer.\"",
+    "maxLength": 44,
+    "file": "apps/web/src/apps/appToast.messages.ts"
+  },
+  "viewer.appTap.onIos": {
+    "en": "an iPhone or iPad",
+    "context": "Kind of device, filled into {devices}: \"Spotify opens on an iPhone or iPad, not on a computer.\"",
+    "maxLength": 32,
+    "file": "apps/web/src/apps/appToast.messages.ts"
+  },
+  "viewer.appTap.theApp": {
+    "en": "The app",
+    "context": "Stands for the app’s name in the messages below when the tap has no name.",
+    "maxLength": 20,
+    "file": "apps/web/src/apps/appToast.messages.ts"
   },
   "viewer.chooseAgain.andMore": {
     "en": "And {count, number} more to choose.",

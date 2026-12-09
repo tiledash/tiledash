@@ -1715,6 +1715,24 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.format": {
+    "text": "Qué trae",
+    "source": "79affb51a3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.formatJson": {
+    "text": "JSON para gráficos",
+    "source": "f9f5e8c55c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.formatRss": {
+    "text": "Noticias (RSS)",
+    "source": "1c25b53761",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.goPro": {
     "text": "Ver Pro",
     "source": "5fb2bb5f23",
@@ -1787,6 +1805,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.kindPullRss": {
+    "text": "Noticias de {host} cada {every}",
+    "source": "cca2dc0834",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.kindPush": {
     "text": "Enviada a Tiledash",
     "source": "3c81c3257d",
@@ -1847,9 +1871,21 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.okItems": {
+    "text": "{count, plural, one {# titular} many {# titulares} other {# titulares}} · {ago}",
+    "source": "310405ffb0",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.paused": {
     "text": "En pausa: Free tiene una fuente de datos. Sus mosaicos no muestran nada hasta que te pases a Pro o elimines otra.",
     "source": "0b3aacaae0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotFeed": {
+    "text": "lo que llegó no es un canal RSS ni Atom.",
+    "source": "759aa7719b",
     "by": "ai",
     "reviewed": false
   },
@@ -1916,6 +1952,24 @@
   "account.dataFeeds.resting": {
     "text": "Descansa hasta mañana: ya se usaron las consultas de hoy. Sus mosaicos conservan los últimos datos.",
     "source": "157092f3c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.rssAbout": {
+    "text": "La dirección del canal RSS o Atom de un sitio de noticias. Tiledash lee sus 50 titulares más recientes, con sus imágenes, para los mosaicos de noticias.",
+    "source": "a53e22bd07",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.rssTry": {
+    "text": "O empieza con uno de estos:",
+    "source": "623074cf6c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.rssUrlProblem": {
+    "text": "Una dirección https en internet, como https://example.org/feed.xml.",
+    "source": "079df88278",
     "by": "ai",
     "reviewed": false
   },

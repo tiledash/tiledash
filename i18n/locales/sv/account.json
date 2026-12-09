@@ -1715,6 +1715,24 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.format": {
+    "text": "Vad flödet ger",
+    "source": "79affb51a3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.formatJson": {
+    "text": "JSON för diagram",
+    "source": "f9f5e8c55c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.formatRss": {
+    "text": "Nyheter (RSS)",
+    "source": "1c25b53761",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.goPro": {
     "text": "Se Pro",
     "source": "5fb2bb5f23",
@@ -1787,6 +1805,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.kindPullRss": {
+    "text": "Nyheter från {host} var {every}",
+    "source": "cca2dc0834",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.kindPush": {
     "text": "Skickas till Tiledash",
     "source": "3c81c3257d",
@@ -1847,9 +1871,21 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.okItems": {
+    "text": "{count, plural, one {# rubrik} other {# rubriker}} · {ago}",
+    "source": "310405ffb0",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.paused": {
     "text": "Pausat: Free har ett dataflöde. Dess rutor visar inget förrän du går över till Pro eller tar bort ett annat.",
     "source": "0b3aacaae0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotFeed": {
+    "text": "det som kom in är inte ett RSS- eller Atom-flöde.",
+    "source": "759aa7719b",
     "by": "ai",
     "reviewed": false
   },
@@ -1916,6 +1952,24 @@
   "account.dataFeeds.resting": {
     "text": "Vilar till i morgon: dagens hämtningar är förbrukade. Dess rutor behåller sina senaste data.",
     "source": "157092f3c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.rssAbout": {
+    "text": "Adressen till en nyhetssajts RSS- eller Atom-flöde. Tiledash läser dess senaste 50 rubriker, med bilder, för nyhetsrutor.",
+    "source": "a53e22bd07",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.rssTry": {
+    "text": "Eller börja med ett av dessa:",
+    "source": "623074cf6c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.rssUrlProblem": {
+    "text": "En https-adress på internet, till exempel https://example.org/feed.xml.",
+    "source": "079df88278",
     "by": "ai",
     "reviewed": false
   },

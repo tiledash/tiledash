@@ -1925,6 +1925,24 @@
     },
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
+  "account.dataFeeds.format": {
+    "en": "What it brings",
+    "context": "Label of the choice of what a fetched data feed reads: JSON numbers for charts, or news from an RSS feed.",
+    "maxLength": 30,
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.formatJson": {
+    "en": "JSON for charts",
+    "context": "Option of \"What it brings\": JSON data, shown on gauge, chart and breakdown tiles.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.formatRss": {
+    "en": "News (RSS)",
+    "context": "Option of \"What it brings\": a news site’s RSS or Atom feed, shown on News tiles.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
   "account.dataFeeds.goPro": {
     "en": "See Pro",
     "context": "Link under the Free limit that opens the plans page.",
@@ -2003,6 +2021,15 @@
     },
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
+  "account.dataFeeds.kindPullRss": {
+    "en": "News from {host} every {every}",
+    "context": "Under a news data feed’s name: Tiledash fetches its RSS feed from a web address.",
+    "params": {
+      "every": "How often, such as “15 min” or “hour”.",
+      "host": "The address’s host, such as feeds.nos.nl."
+    },
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
   "account.dataFeeds.kindPush": {
     "en": "Sent to Tiledash",
     "context": "Under a data feed’s name: a script or service sends its JSON to Tiledash.",
@@ -2068,9 +2095,23 @@
     },
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
+  "account.dataFeeds.okItems": {
+    "en": "{count, plural, one {# headline} other {# headlines}} · {ago}",
+    "context": "A news data feed’s state: how many headlines it last brought, and when.",
+    "params": {
+      "ago": "How long ago, already in words, such as “2 min ago”.",
+      "count": "How many headlines."
+    },
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
   "account.dataFeeds.paused": {
     "en": "Paused: Free has one data feed. Its tiles show nothing until you go Pro or delete another.",
     "context": "A data feed paused because the account is over the Free plan’s limit.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.problemNotFeed": {
+    "en": "what came in isn’t an RSS or Atom feed.",
+    "context": "Why a news data feed fails. Lower case, after a colon. Keep RSS and Atom as they are.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
   "account.dataFeeds.problemNotFound": {
@@ -2130,6 +2171,21 @@
   "account.dataFeeds.resting": {
     "en": "Resting until tomorrow: today’s fetches are used. Its tiles keep their last data.",
     "context": "A fetched data feed while the account has used all its fetches for today.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.rssAbout": {
+    "en": "The address of a news site’s RSS or Atom feed. Tiledash reads its latest 50 headlines, with their pictures, for News tiles.",
+    "context": "Under \"What it brings\" when News (RSS) is chosen.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.rssTry": {
+    "en": "Or start from one of these:",
+    "context": "Before a few well-known news feeds that fill in the name and address when picked.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.rssUrlProblem": {
+    "en": "An https address on the internet, such as https://example.org/feed.xml.",
+    "context": "Shown when the typed address of a news feed isn’t a public https address.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
   "account.dataFeeds.save": {

@@ -84,6 +84,222 @@
     "maxLength": 26,
     "file": "packages/ui/src/dashboard/HdAlignPicker.messages.ts"
   },
+  "editor.appPicker.failed": {
+    "en": "The apps couldn’t be listed. Type the app’s package or paste its Play Store link instead.",
+    "context": "Shown when the list of apps on the device couldn’t be read.",
+    "maxLength": 140,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appPicker.loading": {
+    "en": "Looking for apps…",
+    "context": "Shown while the app lists the apps on the device.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appPicker.none": {
+    "en": "No app matches “{search}”.",
+    "context": "Shown when no app on the device matches what was typed in the search field.",
+    "params": {
+      "search": "What was typed in the search field."
+    },
+    "maxLength": 80,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appPicker.note": {
+    "en": "Only the apps you can open from the home screen are listed.",
+    "context": "Note under the list of apps on the device.",
+    "maxLength": 90,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appPicker.search": {
+    "en": "Search apps",
+    "context": "Placeholder of the search field over the list of apps.",
+    "maxLength": 28,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appPicker.title": {
+    "en": "Pick an app on this tablet",
+    "context": "Title of the dialog listing the apps on this Android tablet, to pick the one a tap opens.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appPicker.titlePhone": {
+    "en": "Pick an app on this phone",
+    "context": "Title of the dialog listing the apps on this Android phone, to pick the one a tap opens.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.address": {
+    "en": "Address",
+    "context": "Label of a field holding an address (a URL) the tap opens.",
+    "maxLength": 20,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.android": {
+    "en": "Android",
+    "context": "Heading over the fields for what the tap opens on an Android tablet or phone.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.androidApp": {
+    "en": "The app",
+    "context": "Label of the field holding the Android app a tap opens (its package name).",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.androidFound": {
+    "en": "Found {package}",
+    "context": "Shown after a Play Store link was pasted: the package name found in it.",
+    "params": {
+      "package": "The Android package name found, like com.spotify.music. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.androidHint": {
+    "en": "Its Play Store link, or its package name.",
+    "context": "Hint under the Android app field: paste the app’s Google Play Store link, or type its package name (like com.spotify.music).",
+    "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.androidInvalid": {
+    "en": "Paste the app’s Play Store link, or type its package name, like com.spotify.music",
+    "context": "Error under the Android app field when it is neither a Play Store link nor a package name.",
+    "maxLength": 100,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.elsewhere": {
+    "en": "Also elsewhere",
+    "context": "Title of a folded section: what the tap opens on other devices, such as a computer.",
+    "maxLength": 28,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.elsewhereHint": {
+    "en": "A web page opens in a new tab. An app on the computer opens after the browser asks.",
+    "context": "Hint under the address for everywhere else: a web address opens in a new browser tab; an app’s address (like spotify:) opens that app once the browser asks permission.",
+    "maxLength": 110,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.elsewhereInside": {
+    "en": "On a computer, and on a device whose own field is empty",
+    "context": "What the folded \"Also elsewhere\" section is for, shown while it is closed.",
+    "maxLength": 70,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.elsewhereInvalid": {
+    "en": "Enter a full address, like https://open.spotify.com",
+    "context": "Error under the address for everywhere else when it isn’t a full address.",
+    "maxLength": 70,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.getShortcut": {
+    "en": "Get our shortcut",
+    "context": "Button adding Tiledash’s ready-made Shortcut to the iPhone; it asks which app to open.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.howToMake": {
+    "en": "How to make one",
+    "context": "Button opening a short guide to making a Shortcut that opens an app.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.ios": {
+    "en": "iPhone and iPad",
+    "context": "Heading over the fields for what the tap opens on an iPhone or iPad.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.iosAddress": {
+    "en": "Address",
+    "context": "Choice: open the iPhone app by its own address (a URL scheme like spotify:). Short: one of two equal buttons.",
+    "maxLength": 14,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.iosHow": {
+    "en": "How it opens",
+    "context": "Label (for screen readers) of the choice between opening an iPhone app through a Shortcut or by its address.",
+    "maxLength": 30,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.iosShortcut": {
+    "en": "Shortcut",
+    "context": "Choice: open the iPhone app by running a Shortcut (Apple’s Shortcuts app) that opens it. Short: one of two equal buttons.",
+    "maxLength": 14,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.iosUrlHint": {
+    "en": "Not every app has one. A Shortcut always works.",
+    "context": "Hint under the field holding an iPhone app’s own address (a URL scheme like spotify:).",
+    "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.iosUrlInvalid": {
+    "en": "Enter the app’s address, like spotify:",
+    "context": "Error under the iPhone app address field when it isn’t an address.",
+    "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.name": {
+    "en": "Name",
+    "context": "Label of the field naming the app a tap opens, e.g. \"Spotify\". Optional; used in the note when the app can’t open on this device and as a button’s label.",
+    "maxLength": 20,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.namePlaceholder": {
+    "en": "e.g. Spotify",
+    "context": "Placeholder of the name field of an app a tap opens.",
+    "maxLength": 32,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.noteComputer": {
+    "en": "Try it on the tablet or phone it is for. On a computer this tap does nothing until you add an address under Also elsewhere.",
+    "context": "Note under the fields when editing on a computer and no address for everywhere else is set. \"Also elsewhere\" is the section title above.",
+    "maxLength": 160,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.noteElsewhere": {
+    "en": "On a computer this tap does nothing until you add an address under Also elsewhere.",
+    "context": "Note under the fields when no address for everywhere else is set. \"Also elsewhere\" is the section title above.",
+    "maxLength": 120,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.pickHere": {
+    "en": "Pick from this tablet",
+    "context": "Button in the Tiledash Android app: lists the apps on this tablet to pick one.",
+    "maxLength": 28,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.pickHerePhone": {
+    "en": "Pick from this phone",
+    "context": "Button in the Tiledash Android app: lists the apps on this phone to pick one.",
+    "maxLength": 28,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.shortcutHint": {
+    "en": "A Shortcut with Open App opens any app.",
+    "context": "Hint under the Shortcut’s name field. \"Open App\" is the name of the action in Apple’s Shortcuts app, as Apple translates it.",
+    "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.shortcutName": {
+    "en": "Shortcut’s name",
+    "context": "Label of the field holding the name of the Shortcut the tap runs on an iPhone or iPad.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.shortcutPlaceholder": {
+    "en": "Open Spotify",
+    "context": "Placeholder of the Shortcut’s name field: an example name of a Shortcut that opens Spotify.",
+    "maxLength": 28,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.tryIt": {
+    "en": "Try it",
+    "context": "Button opening the app now, on this device, to check the tap works.",
+    "maxLength": 16,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
   "editor.applianceExample.title": {
     "en": "Washing machine",
     "context": "Title of the example Appliance tile in the add-widgets window preview: the name a person would give their washing machine in their Homey.",
@@ -6617,6 +6833,58 @@
     "maxLength": 16,
     "file": "packages/ui/src/dashboard/model/modelSetting.messages.ts"
   },
+  "editor.newsFeed.failing": {
+    "en": "Not working: {reason}",
+    "context": "Under the picked news feed: why it brings nothing now.",
+    "params": {
+      "reason": "The reason in words, such as “the address answered 404”."
+    },
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.headlines": {
+    "en": "{count, plural, =0 {No headlines yet} one {# headline, last {ago}} other {# headlines, last {ago}}}",
+    "context": "Under the picked news feed: how many headlines it has, and when they last came in.",
+    "params": {
+      "ago": "How long ago, already in words, such as “2 min ago”.",
+      "count": "How many headlines."
+    },
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.limit": {
+    "en": "Free accounts have one data feed, and it’s in use. Pro has {max}.",
+    "context": "Under the news feed picker on a Free account that already has its one data feed (a news feed is a data feed): why “New news feed” is greyed out.",
+    "params": {
+      "max": "How many data feeds Pro has, such as 25."
+    },
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.never": {
+    "en": "Nothing has come in yet",
+    "context": "Under the picked news feed: it has never brought any headlines.",
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.newFeed": {
+    "en": "New news feed…",
+    "context": "Button that opens the dialog to add a news feed (an RSS feed of a news site) to the Homey.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.none": {
+    "en": "This Homey has no news feeds yet. Add one, like your local paper’s RSS feed.",
+    "context": "Shown under the picker when the Homey has no news (RSS) feeds and you may add one.",
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.noneMember": {
+    "en": "This Homey has no news feeds yet. Its owner can add them under Settings › Data feeds.",
+    "context": "Shown under the picker when the Homey has no news (RSS) feeds and only its owner may add them. Keep \"Settings › Data feeds\" as the screen is called.",
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.pick": {
+    "en": "Pick a news feed",
+    "context": "Placeholder of the news feed picker when none is picked.",
+    "maxLength": 30,
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
   "editor.openModes.dashboardPage": {
     "en": "Open the dashboard",
     "context": "Choice in the \"Open as\" dropdown that appears once a tap opens another dashboard: the dashboard replaces the current page, as a normal visit would. The other choices are popup, side panel and full screen.",
@@ -6999,6 +7267,12 @@
     "maxLength": 60,
     "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
   },
+  "editor.panelWake.emptyWalkUp": {
+    "en": "No rules yet: a touch or someone walking up wakes it.",
+    "context": "Shown under the Wake up heading of a wall panel while it has no wake rules, and Wake when someone walks up is on: a touch on the screen or someone walking up to it wakes it.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
   "editor.panelWake.full": {
     "en": "A panel has at most {max} wake rules.",
     "context": "Shown instead of the Add a rule button once a wall panel has the most wake rules it can have. {max} is a number, such as 8.",
@@ -7102,6 +7376,24 @@
     "en": "Where it wakes to",
     "context": "Screen reader label of the dropdown on a wake rule’s card that picks where the panel wakes to. Not visible as text.",
     "maxLength": 40,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.walkUp": {
+    "en": "Wake when someone walks up",
+    "context": "Switch under the Wake up heading of a wall panel’s settings: the screen’s own front camera notices someone in front of it and wakes the panel. Only works with the Tiledash app on the screen.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.walkUpCamera": {
+    "en": "The screen asks once to use its camera. Its pictures never leave the screen: it only says whether someone is there.",
+    "context": "Small note under the switch Wake when someone walks up, while it is on: the tablet asks for camera permission once, and the camera pictures stay on the tablet; only whether someone is there is used.",
+    "maxLength": 140,
+    "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
+  },
+  "editor.panelWake.walkUpHint": {
+    "en": "The screen’s front camera sees someone in front of it, wakes it to {name} and keeps it awake while they’re there. Needs the Tiledash app on the screen.",
+    "context": "Line under the switch Wake when someone walks up. {name} is the name of the panel’s own dashboard. Needs the Tiledash app (Android or iPad) on the screen, not a browser.",
+    "maxLength": 180,
     "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
   },
   "editor.panelWake.when": {
@@ -9033,6 +9325,78 @@
     "maxLength": 24,
     "file": "packages/ui/src/screens/newDashboard/setupWizard.messages.ts"
   },
+  "editor.shortcutGuide.byHand": {
+    "en": "Or make it yourself",
+    "context": "Heading over the steps of making the Shortcut by hand.",
+    "maxLength": 28,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.done": {
+    "en": "Done",
+    "context": "Button that closes the Shortcuts guide.",
+    "maxLength": 16,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.exact": {
+    "en": "The name has to match exactly, capitals too. Tap Try it on your iPhone or iPad to check.",
+    "context": "Note at the end of the guide. \"Try it\" is the button that opens the app now.",
+    "maxLength": 120,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.intro": {
+    "en": "An iPhone or iPad can only open another app through a Shortcut. You make it once; the tile runs it.",
+    "context": "First lines of the Shortcuts guide.",
+    "maxLength": 140,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.quick": {
+    "en": "The quick way",
+    "context": "Heading of the part of the guide offering Tiledash’s ready-made Shortcut.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.quickText": {
+    "en": "Add our shortcut. It asks which app to open, then you only give it a name.",
+    "context": "What Tiledash’s ready-made Shortcut does when added.",
+    "maxLength": 100,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.siteGuide": {
+    "en": "The guide on tiledash.app",
+    "context": "Link to the same guide, with pictures, on Tiledash’s website.",
+    "maxLength": 32,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.step1": {
+    "en": "Open Shortcuts and tap +",
+    "context": "Step 1: open Apple’s Shortcuts app and tap the + button to make a new Shortcut.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.step2": {
+    "en": "Add the action Open App",
+    "context": "Step 2: add the action called \"Open App\" (as Apple translates it) to the Shortcut.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.step3": {
+    "en": "Tap App and pick the app",
+    "context": "Step 3: in the Open App action, tap the word \"App\" and choose the app to open.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.step4": {
+    "en": "Name it, then type that name here",
+    "context": "Step 4: give the Shortcut a name (like \"Open Spotify\") and type the same name in Tiledash.",
+    "maxLength": 44,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.shortcutGuide.title": {
+    "en": "Open an app with a Shortcut",
+    "context": "Title of a short guide to making a Shortcut (Apple’s Shortcuts app) that opens an app.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
   "editor.showWhen.add": {
     "en": "Add",
     "context": "Small word in front of two buttons that add a condition: \"Add  A value  The time\". It reads as a label for the buttons next to it, not as a button itself.",
@@ -9730,6 +10094,125 @@
     },
     "maxLength": 100,
     "file": "apps/web/src/dashboards/childTiles/stackThese.messages.ts"
+  },
+  "editor.stopPicker.change": {
+    "en": "Change",
+    "context": "Button to pick another stop.",
+    "maxLength": 16,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.credit": {
+    "en": "Stops from NDOV Loket, times from OVapi and NS. The Netherlands only for now.",
+    "context": "Small print under the stop picker: where the data comes from. Keep NDOV Loket, OVapi and NS as they are.",
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.distance": {
+    "en": "{metres} m",
+    "context": "How far a stop is from the Homey, in metres, like \"350 m\".",
+    "params": {
+      "metres": "A whole number of metres."
+    },
+    "maxLength": 10,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.distanceKm": {
+    "en": "{km} km",
+    "context": "How far a stop is from the Homey, in kilometres with one decimal, like \"1.4 km\".",
+    "params": {
+      "km": "Kilometres, formatted."
+    },
+    "maxLength": 10,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.findBy": {
+    "en": "Find a stop",
+    "context": "Label of the two-way choice of how to find a public transport stop (Near this Homey, By name), and its screen reader label.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.homeyUnknown": {
+    "en": "Your Homey’s location isn’t known, so search by name instead.",
+    "context": "Shown under \"Near this Homey\" when the Homey has no location set or Tiledash may not read it.",
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.lines": {
+    "en": "Lines",
+    "context": "Heading of the choice of which lines the tile shows.",
+    "maxLength": 20,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.linesHint": {
+    "en": "Every line unless you pick some.",
+    "context": "Under \"Lines\": with none picked, the tile shows every line of the stop.",
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.loadingLines": {
+    "en": "Loading the lines…",
+    "context": "Shown while the lines of the chosen stop load.",
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.loadingNear": {
+    "en": "Looking for stops near {name}…",
+    "context": "Shown while the stops near the Homey load.",
+    "params": {
+      "name": "The Homey’s name."
+    },
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.mode": {
+    "en": "{mode, select, train {Train} bus {Bus} tram {Tram} metro {Metro} ferry {Ferry} other {Transport}}",
+    "context": "Screen reader name of a mode of transport icon.",
+    "params": {
+      "mode": "train, bus, tram, metro or ferry."
+    },
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.nothingFound": {
+    "en": "No stops by that name. Try the town too, or part of the name.",
+    "context": "Shown when the stop search finds nothing.",
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.nothingNear": {
+    "en": "No stops within 2 km of {name}. Search by name instead.",
+    "context": "Shown when there are no stops near the Homey.",
+    "params": {
+      "name": "The Homey’s name."
+    },
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.searchPlaceholder": {
+    "en": "Stop or station, like Utrecht Centraal",
+    "context": "Placeholder of the stop search field. Use a well-known station of the language’s country only if it has stops in the data; otherwise keep Utrecht Centraal.",
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.searching": {
+    "en": "Searching…",
+    "context": "Shown while the stop search runs.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.towards": {
+    "en": "Going to",
+    "context": "Heading of the choice of which directions (final destinations) the tile shows, like \"Going to: Nieuwegein, IJsselstein\".",
+    "maxLength": 20,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.towardsHint": {
+    "en": "Every direction unless you pick some. Pick the ones going your way.",
+    "context": "Under \"Going to\": with none picked, the tile shows departures in every direction.",
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.wayName": {
+    "en": "By name",
+    "context": "Option of \"Find a stop\": type the stop’s or the station’s name.",
+    "maxLength": 18,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
+  },
+  "editor.stopPicker.wayNear": {
+    "en": "Near this Homey",
+    "context": "Option of \"Find a stop\": list the stops closest to where the Homey is. A Homey is the smart-home hub.",
+    "maxLength": 22,
+    "file": "packages/ui/src/dashboard/HdStopPicker.messages.ts"
   },
   "editor.stylePanel.accent": {
     "en": "Accent",
@@ -10710,6 +11193,12 @@
     "maxLength": 100,
     "file": "packages/ui/src/dashboard/HdTabSearchNone.messages.ts"
   },
+  "editor.tapActions.app": {
+    "en": "Open an app",
+    "context": "Tap action: open another app (like Spotify) on the tablet or phone showing the dashboard (105.2).",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/widgets/settingsKinds/tapActions.messages.ts"
+  },
   "editor.tapActions.camera": {
     "en": "Open the camera",
     "context": "Tap action: open a camera’s image.",
@@ -10840,9 +11329,9 @@
     "file": "packages/ui/src/dashboard/tapChoices.messages.ts"
   },
   "editor.tapChoices.moreActionsHint": {
-    "en": "a camera, its history, a Logic variable, Tell Homey, a web request",
-    "context": "Grey note beside \"More actions…\": what it shows. Logic variables and Tell Homey are Homey’s words; keep them as Homey translates them.",
-    "maxLength": 90,
+    "en": "a camera, its history, a Logic variable, Tell Homey, a web request, an app",
+    "context": "Grey note beside \"More actions…\": what it shows. Logic variables and Tell Homey are Homey’s words; keep them as Homey translates them. \"An app\" is another app on the tablet or phone, like Spotify.",
+    "maxLength": 100,
     "file": "packages/ui/src/dashboard/tapChoices.messages.ts"
   },
   "editor.tapChoices.noCamera": {
@@ -10910,6 +11399,24 @@
     "context": "Help line under the tap dropdown of a part of a widget whose designer allows no tap choices: tapping it does nothing, or the one thing the designer fixed.",
     "maxLength": 70,
     "file": "packages/ui/src/dashboard/tapChoices.messages.ts"
+  },
+  "editor.tapSettings.appHintText": {
+    "en": "Under More actions, Open an app opens Spotify, your TV remote or any other app on this tablet.",
+    "context": "Text of the one-time hint at the tap picker on a tablet. \"More actions\" and \"Open an app\" are the names of the tap picker’s choices; keep them as those are translated.",
+    "maxLength": 160,
+    "file": "packages/ui/src/dashboard/HdTapSettings.messages.ts"
+  },
+  "editor.tapSettings.appHintTextPhone": {
+    "en": "Under More actions, Open an app opens Spotify, your TV remote or any other app on this phone.",
+    "context": "Text of the one-time hint at the tap picker on a phone. \"More actions\" and \"Open an app\" are the names of the tap picker’s choices; keep them as those are translated.",
+    "maxLength": 160,
+    "file": "packages/ui/src/dashboard/HdTapSettings.messages.ts"
+  },
+  "editor.tapSettings.appHintTitle": {
+    "en": "Tiles can open apps",
+    "context": "Title of a one-time \"Did you know?\" hint at the tap picker of a tile, in the Tiledash app on a tablet or phone (105.3): a tap can open another app.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dashboard/HdTapSettings.messages.ts"
   },
   "editor.tapSettings.dashboard": {
     "en": "Dashboard",

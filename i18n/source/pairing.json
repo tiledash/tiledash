@@ -1,4 +1,112 @@
 {
+  "pairing.firstStart.app": {
+    "en": "Use Tiledash",
+    "context": "Answer at the first start: use the normal Tiledash app, signed in.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.appText": {
+    "en": "Sign in with your Homey account to see and change your dashboards, and get alerts on this device.",
+    "context": "Explains the Use Tiledash answer at the first start.",
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.chooseAgain": {
+    "en": "Choose again",
+    "context": "Button on the wall panel’s pairing screen in the app: back to the first start’s question.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.later": {
+    "en": "You can switch later without reinstalling.",
+    "context": "Line under the two answers at the first start.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.panel": {
+    "en": "Set up as a wall panel",
+    "context": "Answer at the first start: use the tablet as a wall panel showing dashboards.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.panelText": {
+    "en": "Shows your dashboards on the wall. No account on the tablet: you pair it from your phone. The screen stays on and wakes when someone walks up.",
+    "context": "Explains the wall panel answer at the first start.",
+    "maxLength": 220,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.suggestedPhone": {
+    "en": "Suggested for a phone",
+    "context": "Small mark on the answer suggested for a phone.",
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.suggestedTablet": {
+    "en": "Suggested for a tablet",
+    "context": "Small mark on the answer suggested for a tablet.",
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.titlePhone": {
+    "en": "How will you use this phone?",
+    "context": "The one question at the Tiledash app’s first start on a phone.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.titleTablet": {
+    "en": "How will you use this tablet?",
+    "context": "The one question at the Tiledash app’s first start on a tablet.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.leavePanel.noPin": {
+    "en": "Leaving asks for the PIN of the account this panel belongs to, and {owner}’s account has none.",
+    "context": "Text of the dialog when the account has no PIN to leave panel mode with.",
+    "params": {
+      "owner": "The owner’s first name. Not translated."
+    },
+    "maxLength": 160,
+    "file": "packages/ui/src/screens/pairing/LeavePanelDialog.messages.ts"
+  },
+  "pairing.leavePanel.ok": {
+    "en": "OK",
+    "context": "Button that closes the dialog.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/pairing/LeavePanelDialog.messages.ts"
+  },
+  "pairing.leavePanel.pinText": {
+    "en": "In Settings › Keypads, then leave here with it next time.",
+    "context": "How to be able to leave panel mode next time. Settings › Keypads is a place in the app; keep it as the app calls it.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/pairing/LeavePanelDialog.messages.ts"
+  },
+  "pairing.leavePanel.pinTitle": {
+    "en": "Or set a PIN.",
+    "context": "Second way to leave panel mode without a PIN, in bold.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/pairing/LeavePanelDialog.messages.ts"
+  },
+  "pairing.leavePanel.title": {
+    "en": "Leave panel mode",
+    "context": "Title of the keypad asking for the account’s PIN, and of the dialog when the account has none. Leaving turns the tablet back from a wall panel.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/pairing/LeavePanelDialog.messages.ts"
+  },
+  "pairing.leavePanel.unpairText": {
+    "en": "In Tiledash, open Settings › Links and screens and unpair {panelName}. This tablet then asks again how to use it.",
+    "context": "How to leave panel mode from the account. Settings › Links and screens is a place in the app; keep it as the app calls it.",
+    "params": {
+      "panelName": "The wall panel’s name, such as \"Hallway\". Not translated."
+    },
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/pairing/LeavePanelDialog.messages.ts"
+  },
+  "pairing.leavePanel.unpairTitle": {
+    "en": "Unpair it from the account.",
+    "context": "First way to leave panel mode without a PIN, in bold.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/pairing/LeavePanelDialog.messages.ts"
+  },
   "pairing.start.codeSpoken": {
     "en": "Code: {code}",
     "context": "The pairing code, read out by screen readers. The big code on screen is hidden from them, this is read instead. Not visible as text.",
