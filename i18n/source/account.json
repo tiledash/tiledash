@@ -3910,6 +3910,382 @@
     "maxLength": 30,
     "file": "packages/ui/src/screens/account/messages.ts"
   },
+  "account.manageScreen.asleep": {
+    "en": "Asleep",
+    "context": "A paired screen’s state: on its sleep dashboard (a clock). Also an option of the Screen choice in Manage.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.awake": {
+    "en": "Awake",
+    "context": "A paired screen’s state: on its own dashboard. Also an option of the Screen choice in Manage.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.backToList": {
+    "en": "Links and screens",
+    "context": "Back link on top of Manage on a phone, to the list of links and screens.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.battery": {
+    "en": "Battery",
+    "context": "Label in Manage’s list of what the screen reports.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.batteryValue": {
+    "en": "{level}%, {charging, select, yes {charging} other {not charging}}",
+    "context": "The battery in Manage: \"80%, charging\".",
+    "params": {
+      "charging": "\"yes\" or \"no\".",
+      "level": "A number 0–100."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.brightness": {
+    "en": "Brightness",
+    "context": "Heading of the brightness slider in Manage.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.browserOnly": {
+    "en": "Turning the screen off, brightness and the battery need the Tiledash app on the screen, or Fully Kiosk. A browser can’t do them.",
+    "context": "Note at the foot of Manage for a screen that runs in a plain browser.",
+    "maxLength": 180,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.changeHere": {
+    "en": "Change it from here",
+    "context": "Heading of Manage’s controls, read out by screen readers only.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.device": {
+    "en": "Device",
+    "context": "Label in Manage: the tablet or computer it runs on (\"Samsung Galaxy Tab A9+\").",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.done": {
+    "en": "Done",
+    "context": "Beside a heading in Manage once the screen did the change.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.failed": {
+    "en": "That didn’t reach {name}",
+    "context": "Toast when a change from Manage failed for another reason.",
+    "params": {
+      "name": "The screen’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.failedCannot": {
+    "en": "{name} can’t do that",
+    "context": "Toast when the screen answered that it can’t do the change (a browser turning its screen off).",
+    "params": {
+      "name": "The screen’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.failedOffline": {
+    "en": "{name} isn’t online",
+    "context": "Toast when a change from Manage couldn’t reach the screen.",
+    "params": {
+      "name": "The screen’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.guideLink": {
+    "en": "Wall panels in the guide",
+    "context": "Link under the browser note in Manage to the guide’s page on wall panels.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.hintAsleep": {
+    "en": "On its sleep dashboard. {camera, select, yes {Someone walking up, a touch or a wake rule} other {A touch or a wake rule}} wakes it.",
+    "context": "Under the Screen choice in Manage while Asleep is chosen.",
+    "params": {
+      "camera": "\"yes\" when the screen watches with its camera for someone walking up."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.hintAwake": {
+    "en": "On its dashboard. It falls asleep again by itself, as set for {panel}.",
+    "context": "Under the Screen choice in Manage while Awake is chosen.",
+    "params": {
+      "panel": "The wall panel’s name. Not translated."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.hintOff": {
+    "en": "The screen is off. {camera, select, yes {Someone walking up, a touch or a wake rule} other {A touch or a wake rule}} turns it on again.",
+    "context": "Under the Screen choice in Manage while Off is chosen.",
+    "params": {
+      "camera": "\"yes\" when the screen watches with its camera for someone walking up."
+    },
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.hintOffIos": {
+    "en": "An iPad can’t turn its screen off, so it goes black at the lowest brightness. {camera, select, yes {Someone walking up, a touch or a wake rule} other {A touch or a wake rule}} wakes it.",
+    "context": "Under the Screen choice in Manage while Off is chosen, on an iPad or iPhone (iOS doesn’t let an app turn the display off).",
+    "params": {
+      "camera": "\"yes\" when the screen watches with its camera for someone walking up."
+    },
+    "maxLength": 190,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.homeyGuide": {
+    "en": "The panel in Homey, in the guide",
+    "context": "Link under the Not in Homey text to the guide’s section on wall panels as Homey devices.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.inHomey": {
+    "en": "In Homey",
+    "context": "Heading in Manage: the screen is a device in the Tiledash app on a Homey, so Homey flows can use it.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.inHomeyBody": {
+    "en": "A device on {homey}, so its flows can react to it: someone walking up, waking, falling asleep, its battery. They can wake it, put it to sleep, turn the screen off, set the brightness, show one of its dashboards and reload it.",
+    "context": "Under the In Homey heading in Manage.",
+    "params": {
+      "homey": "The Homey’s name (\"Home\"). Not translated."
+    },
+    "maxLength": 260,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.inHomeyStop": {
+    "en": "To stop that, remove the device in Homey.",
+    "context": "Under the In Homey text in Manage.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.lowBatteryBody": {
+    "en": "It isn’t charging. Check its cable and plug.",
+    "context": "Text of the low battery warning in Manage.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.lowBatteryTitle": {
+    "en": "Battery at {level}%",
+    "context": "Warning banner in Manage: the battery is low (under 20%) and not charging.",
+    "params": {
+      "level": "A number 0–19."
+    },
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.manage": {
+    "en": "Manage",
+    "context": "Button in a paired screen’s row: opens what it reports and what can be changed.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.manageFor": {
+    "en": "Manage {name}",
+    "context": "Name of the Manage button of a screen, read out by screen readers.",
+    "params": {
+      "name": "The screen’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.neverReported": {
+    "en": "It hasn’t said where it stands yet. Open it once on the screen.",
+    "context": "On top of Manage for a screen that never reported its state (paired before this existed, or never opened since).",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.notFound": {
+    "en": "That screen isn’t paired any more",
+    "context": "Shown in place of Manage when the screen in the address was unpaired.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.notInHomey": {
+    "en": "Not in Homey",
+    "context": "Heading in Manage: the screen isn’t a device in the Tiledash app on a Homey (yet).",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.notInHomeyBody": {
+    "en": "Add it as a device in the Tiledash app on your Homey (<b>Add device › Tiledash › Wall panel</b>), and Homey flows can react to it and change it.",
+    "context": "Under the Not in Homey heading in Manage. <b> marks the steps in the Homey app, as they are named there.",
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.nowOffline": {
+    "en": "Offline · last seen {when}",
+    "context": "On top of Manage: the screen isn’t connected; when it last was.",
+    "params": {
+      "when": "When, in words: \"3 hours ago\", \"yesterday\", \"12 Oct\"."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.nowOnline": {
+    "en": "Online · {power, select, awake {Awake} asleep {Asleep} other {Screen off}}{on, select, yes { on {dashboard}} other {}}",
+    "context": "On top of Manage: the screen is online, and what it does now, with the dashboard on screen when it is known (\"Online · Awake on Home\").",
+    "params": {
+      "dashboard": "The dashboard’s name. Not translated.",
+      "on": "\"yes\" when the dashboard is known, else \"no\".",
+      "power": "\"awake\", \"asleep\" or \"off\"."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.off": {
+    "en": "Off",
+    "context": "Option of the Screen choice in Manage: turns the screen off.",
+    "maxLength": 12,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.offlineSeen": {
+    "en": "Offline · seen {when}",
+    "context": "In a paired screen’s row: it isn’t connected; when it last was.",
+    "params": {
+      "when": "When, in words: \"3 hours ago\", \"yesterday\", \"12 Oct\"."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.online": {
+    "en": "Online",
+    "context": "In a paired screen’s row and on top of Manage: the screen is connected right now.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.paired": {
+    "en": "Paired",
+    "context": "Label in Manage: the day the screen was paired.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.reload": {
+    "en": "Reload",
+    "context": "Heading and button in Manage: loads the panel again on the screen.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.reloadHint": {
+    "en": "Loads the panel again, as after a restart. For when it looks stuck.",
+    "context": "Under the Reload heading in Manage.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.reloaded": {
+    "en": "Reloaded",
+    "context": "Beside the Reload heading once the screen reloaded.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.reloading": {
+    "en": "Reloading…",
+    "context": "Beside the Reload heading while the screen reloads.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.runsOn": {
+    "en": "Runs on",
+    "context": "Label in Manage: what runs the panel (\"Tiledash 1.1.0 · Android 15\", \"Fully Kiosk\", \"Chrome on Windows\").",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.sawSomeone": {
+    "en": "Saw someone",
+    "context": "Label in Manage: when the screen’s camera last saw someone in front of it.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.screen": {
+    "en": "Screen",
+    "context": "Heading in Manage above the choice Awake · Asleep · Off.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.screenOff": {
+    "en": "Screen off",
+    "context": "A paired screen’s state: its display is off (or black, on an iPad).",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.sending": {
+    "en": "Sending…",
+    "context": "Beside a heading in Manage while a change is on its way to the screen.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.theme": {
+    "en": "Theme",
+    "context": "Heading in Manage: the screen’s theme, chosen from the account or on the screen.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.themeChosen": {
+    "en": "{theme}, chosen here",
+    "context": "Under the Theme heading in Manage: a theme chosen from the account.",
+    "params": {
+      "theme": "The theme’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.themeOwn": {
+    "en": "What is set on the screen itself",
+    "context": "Under the Theme heading in Manage: no theme chosen from the account.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.unknown": {
+    "en": "Not known",
+    "context": "In Manage, for something the screen didn’t say.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.unpairName": {
+    "en": "Unpair {name}",
+    "context": "Button at the foot of Manage on a phone.",
+    "params": {
+      "name": "The screen’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.unreachableBody": {
+    "en": "{name} isn’t online, so nothing can be changed from here. What you see is from {when}.",
+    "context": "Banner text in Manage while the screen is offline.",
+    "params": {
+      "name": "The screen’s name. Not translated.",
+      "when": "When it last reported, in words: \"3 hours ago\"."
+    },
+    "maxLength": 160,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.unreachableTitle": {
+    "en": "It can’t be reached",
+    "context": "Banner in Manage while the screen is offline.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
+  "account.manageScreen.wallPanel": {
+    "en": "Wall panel · {panel}",
+    "context": "Under the screen’s name on top of Manage: the wall panel it runs.",
+    "params": {
+      "panel": "The wall panel’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/sharing/manageScreen.messages.ts"
+  },
   "account.mapTiles.aboutCustom": {
     "en": "A MapLibre style URL from your own tile server, for example OpenMapTiles or Protomaps. Optionally a second one for dark themes.",
     "context": "Small grey text under the provider choice when Own server is chosen: the person gives the web address of a MapLibre style on their own server. The second, optional address is used for dark themes. Keep MapLibre, OpenMapTiles and Protomaps.",
@@ -8326,12 +8702,6 @@
     "maxLength": 12,
     "file": "packages/ui/src/screens/sharing/sharingParts.messages.ts"
   },
-  "account.sharingParts.ownTheme": {
-    "en": "Its own",
-    "context": "The theme of a paired screen when it wears the wall panel’s own theme.",
-    "maxLength": 20,
-    "file": "packages/ui/src/screens/sharing/sharingParts.messages.ts"
-  },
   "account.sharingParts.pausedFree": {
     "en": "Paused · over Free’s limit",
     "context": "On a link or screen that is paused because the Free plan allows fewer.",
@@ -8449,25 +8819,10 @@
     "maxLength": 40,
     "file": "packages/ui/src/screens/sharing/sharingParts.messages.ts"
   },
-  "account.sharingParts.theme": {
-    "en": "Theme",
-    "context": "Small label before the theme a paired screen wears.",
-    "maxLength": 12,
-    "file": "packages/ui/src/screens/sharing/sharingParts.messages.ts"
-  },
   "account.sharingParts.themeButton": {
     "en": "Theme…",
     "context": "Button that opens the choice of theme for a paired screen.",
     "maxLength": 16,
-    "file": "packages/ui/src/screens/sharing/sharingParts.messages.ts"
-  },
-  "account.sharingParts.themeFor": {
-    "en": "Theme for {name}",
-    "context": "Name of the Theme… button of a screen, read out by screen readers.",
-    "params": {
-      "name": "The screen’s name. Not translated."
-    },
-    "maxLength": 60,
     "file": "packages/ui/src/screens/sharing/sharingParts.messages.ts"
   },
   "account.sharingParts.unnamed": {
@@ -8498,12 +8853,6 @@
       "name": "The screen’s name. Not translated."
     },
     "maxLength": 60,
-    "file": "packages/ui/src/screens/sharing/sharingParts.messages.ts"
-  },
-  "account.sharingParts.untilUnpair": {
-    "en": "Until you unpair it",
-    "context": "How long a paired screen works: until it is unpaired.",
-    "maxLength": 30,
     "file": "packages/ui/src/screens/sharing/sharingParts.messages.ts"
   },
   "account.sharingParts.viewLink": {
