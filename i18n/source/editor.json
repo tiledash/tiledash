@@ -7392,7 +7392,10 @@
   },
   "editor.panelWake.walkUpHint": {
     "en": "The screen’s front camera sees someone in front of it, wakes it to {name} and keeps it awake while they’re there. Needs the Tiledash app on the screen.",
-    "context": "Line under the switch Wake when someone walks up. {name} is the name of the panel’s own dashboard. Needs the Tiledash app (Android or iPad) on the screen, not a browser.",
+    "context": "Line under the switch Wake when someone walks up. Needs the Tiledash app (Android or iPad) on the screen, not a browser.",
+    "params": {
+      "name": "The name of the panel’s own dashboard."
+    },
     "maxLength": 180,
     "file": "packages/ui/src/screens/HdPanelWakeRules.messages.ts"
   },

@@ -538,6 +538,201 @@
     "maxLength": 40,
     "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
   },
+  "account.alertAsk.notNow": {
+    "en": "Not now",
+    "context": "Button: leaves alerts off on this phone; they can be turned on later in Settings.",
+    "maxLength": 24,
+    "file": "packages/ui/src/alerts/HdAlertAsk.messages.ts"
+  },
+  "account.alertAsk.text": {
+    "en": "When smoke, water, the doorbell or the alarm goes off at home, this phone tells you, at the same times as your screens. You choose which alerts in Settings › Alerts.",
+    "context": "Explanation under the heading. “Settings › Alerts” is where the alert rules are.",
+    "maxLength": 220,
+    "file": "packages/ui/src/alerts/HdAlertAsk.messages.ts"
+  },
+  "account.alertAsk.title": {
+    "en": "Get alerts on this phone?",
+    "context": "Heading of a full screen shown once after signing in to the app on a phone.",
+    "maxLength": 40,
+    "file": "packages/ui/src/alerts/HdAlertAsk.messages.ts"
+  },
+  "account.alertAsk.turnOn": {
+    "en": "Turn on alerts",
+    "context": "Button: brings up the phone’s own question about notifications.",
+    "maxLength": 24,
+    "file": "packages/ui/src/alerts/HdAlertAsk.messages.ts"
+  },
+  "account.alertPhones.empty": {
+    "en": "Install the Tiledash app on your phone and sign in: it shows up here.",
+    "context": "Shown instead of the list when the account has no phone with the app.",
+    "maxLength": 120,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.fromPhone": {
+    "en": "Turn alerts on on the phone itself first",
+    "context": "Second line of a phone that never allowed notifications, seen from another device: only the phone can turn them on the first time.",
+    "maxLength": 60,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.here": {
+    "en": "This phone",
+    "context": "Small badge next to the name of the phone the page is open on.",
+    "maxLength": 16,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.hint": {
+    "en": "A phone with the Tiledash app gets a notification when an alert goes off, at the same times as the screens. Tap it to see the alert and its camera.",
+    "context": "Explanation under the heading.",
+    "maxLength": 220,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.openSettings": {
+    "en": "Open settings",
+    "context": "Button on this phone: opens the phone’s settings for the app.",
+    "maxLength": 20,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.refused": {
+    "en": "Notifications for Tiledash are off in this phone’s settings.",
+    "context": "Warning on a phone whose own settings refuse the app’s notifications.",
+    "maxLength": 90,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.seen": {
+    "en": "{kind} · seen {when}",
+    "context": "Second line of a phone in the list.",
+    "params": {
+      "kind": "iPhone or Android.",
+      "when": "When the phone last opened the app, relative: “5 minutes ago”, “yesterday”."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.sendTest": {
+    "en": "Send a test",
+    "context": "Button: sends a test notification to the phone.",
+    "maxLength": 20,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.switchLabel": {
+    "en": "Alerts on {phone}",
+    "context": "Label of a phone’s on/off switch for screen readers.",
+    "params": {
+      "phone": "The phone’s name."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.title": {
+    "en": "Phones that get alerts",
+    "context": "Heading of the list of the account’s phones that get alert notifications.",
+    "maxLength": 40,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPush.allClear": {
+    "en": "All clear",
+    "context": "Starts the title of the notification that replaces a danger alert (smoke, a leak, a siren…) on a phone once it has stopped.",
+    "maxLength": 20,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.body": {
+    "en": "{when, select, armed {{device}, while the alarm is armed · {home}} night {{device}, at night · {home}} other {{device} · {home}}}",
+    "context": "Text of an alert notification on a phone, under its title: the device that raised it and the home. When the alert only goes out while the home alarm is armed, or at night, it says so. The dot is a separator.",
+    "params": {
+      "device": "The device’s name in Homey, such as \"Smoke detector kitchen\".",
+      "home": "The name of the Homey, such as \"Home\".",
+      "when": "armed, night or always: when this alert goes out."
+    },
+    "maxLength": 120,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.clearedBody": {
+    "en": "{minutes, plural, =0 {{device} is calm again. · {home}} one {{device} is calm again, after # minute. · {home}} other {{device} is calm again, after # minutes. · {home}}}",
+    "context": "Text of the notification that replaces a danger alert on a phone once it has stopped: the device is calm again, and after how long. The dot is a separator before the home.",
+    "params": {
+      "device": "The device’s name in Homey, such as \"Smoke detector kitchen\".",
+      "home": "The name of the Homey, such as \"Home\".",
+      "minutes": "How many minutes the alert lasted; 0 when less than a minute."
+    },
+    "maxLength": 120,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineCo": {
+    "en": "Carbon monoxide",
+    "context": "What an alert notification on a phone is about, when a carbon monoxide (CO) detector detects the gas. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineDoorOpen": {
+    "en": "Door open",
+    "context": "What an alert notification on a phone is about, when a door opens. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineDoorbell": {
+    "en": "Someone at the door",
+    "context": "What an alert notification on a phone is about, when someone rings the doorbell. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineGarageDoorOpen": {
+    "en": "Garage door open",
+    "context": "What an alert notification on a phone is about, when the garage door opens. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineMotion": {
+    "en": "Motion",
+    "context": "What an alert notification on a phone is about, when a motion sensor sees movement. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineSiren": {
+    "en": "Alarm sounding",
+    "context": "What an alert notification on a phone is about, when a siren or the home alarm goes off. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineSmoke": {
+    "en": "Smoke",
+    "context": "What an alert notification on a phone is about, when a smoke detector detects smoke. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineWater": {
+    "en": "Water leak",
+    "context": "What an alert notification on a phone is about, when a water sensor detects a leak. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.headlineWindowOpen": {
+    "en": "Window open",
+    "context": "What an alert notification on a phone is about, when a window opens. The same words as the alert screen on a wall panel: short and plain. It starts the notification’s title.",
+    "maxLength": 30,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.testBody": {
+    "en": "This phone gets a notification like this when an alert goes off at home.",
+    "context": "Text of the test notification, under its title.",
+    "maxLength": 120,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.testTitle": {
+    "en": "Alerts are on",
+    "context": "Title of a test notification sent to a phone from Settings › Alerts.",
+    "maxLength": 40,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
+  "account.alertPush.title": {
+    "en": "{headline} · {room}",
+    "context": "Title of an alert notification on a phone: what is going on and the room it is in. The dot is a separator.",
+    "params": {
+      "headline": "What is going on, such as \"Smoke\" or \"All clear\". Translated on its own.",
+      "room": "The room’s name in Homey, such as \"Kitchen\"."
+    },
+    "maxLength": 60,
+    "file": "apps/api/src/modules/alert-phones/alertPhones.messages.ts"
+  },
   "account.alertRules.always": {
     "en": "Always",
     "context": "Choice of when a device’s alert wakes the screens: at any time.",
@@ -725,6 +920,15 @@
     "en": "A button on danger alerts, e.g. “Everyone out”.",
     "context": "Hint under \"Offer a flow\". \"Everyone out\" is an example of a flow’s name.",
     "maxLength": 60,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.phonesLabel": {
+    "en": "Send {device} to the phones",
+    "context": "Name of the bell button at the end of a device’s alert row, read out by screen readers: on, the device’s alert also goes to the phones that get alerts; off, only to the screens.",
+    "params": {
+      "device": "The name of the device. Not translated."
+    },
+    "maxLength": 70,
     "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
   },
   "account.alertRules.roomCameras": {
@@ -4413,6 +4617,33 @@
       "panel": "The name of the wall panel. Not translated."
     },
     "maxLength": 60,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.phoneFailed": {
+    "en": "That didn’t reach the phone",
+    "context": "Toast title, when turning a phone’s alerts on or off or sending it a test fails.",
+    "maxLength": 50,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.phoneFailedBody": {
+    "en": "Check your connection and try again. A phone that removed the app drops off the list.",
+    "context": "Toast body under “That didn’t reach the phone”.",
+    "maxLength": 120,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.phoneTestSent": {
+    "en": "Test sent",
+    "context": "Toast title, after sending a test notification to one of the account’s phones.",
+    "maxLength": 40,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.phoneTestSentBody": {
+    "en": "It should show on {phone} in a moment.",
+    "context": "Toast body under “Test sent”.",
+    "params": {
+      "phone": "The phone’s name."
+    },
+    "maxLength": 90,
     "file": "apps/web/src/account/AccountPage.messages.ts"
   },
   "account.page.proCancelled": {
