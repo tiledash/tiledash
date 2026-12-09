@@ -562,6 +562,12 @@
     "maxLength": 24,
     "file": "packages/ui/src/alerts/HdAlertAsk.messages.ts"
   },
+  "account.alertPhones.appStore": {
+    "en": "App Store",
+    "context": "Link to the Tiledash app in Apple’s App Store, after the empty list’s line. Apple’s own name for its store, as Apple writes it in this language.",
+    "maxLength": 20,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
   "account.alertPhones.empty": {
     "en": "Install the Tiledash app on your phone and sign in: it shows up here.",
     "context": "Shown instead of the list when the account has no phone with the app.",
@@ -572,6 +578,12 @@
     "en": "Turn alerts on on the phone itself first",
     "context": "Second line of a phone that never allowed notifications, seen from another device: only the phone can turn them on the first time.",
     "maxLength": 60,
+    "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
+  },
+  "account.alertPhones.googlePlay": {
+    "en": "Google Play",
+    "context": "Link to the Tiledash app in Google Play, after the empty list’s line. Google’s own name for its store; keep it as it is.",
+    "maxLength": 20,
     "file": "packages/ui/src/alerts/HdAlertPhones.messages.ts"
   },
   "account.alertPhones.here": {
