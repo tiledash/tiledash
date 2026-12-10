@@ -775,6 +775,15 @@
     "maxLength": 20,
     "file": "packages/ui/src/screens/account/PaymentFailedBanner.messages.ts"
   },
+  "shell.paymentFailed.openStore": {
+    "en": "Open {store, select, apple {App Store} other {Google Play}}",
+    "context": "Button in the banner that opens the App Store’s or Google Play’s page of subscriptions. Keep the store names as they are.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/PaymentFailedBanner.messages.ts"
+  },
   "shell.paymentFailed.paypal": {
     "en": "<b>Your last payment didn’t go through.</b> Check your payment method in PayPal before {date} to keep Pro.",
     "context": "Banner when the last payment through PayPal failed. The first sentence is bold.",
@@ -782,6 +791,16 @@
       "date": "A date, such as \"12 November 2026\"."
     },
     "maxLength": 140,
+    "file": "packages/ui/src/screens/account/PaymentFailedBanner.messages.ts"
+  },
+  "shell.paymentFailed.store": {
+    "en": "<b>{store, select, apple {The App Store} other {Google Play}} couldn’t take your last payment.</b> Check the payment method on your {store, select, apple {Apple Account} other {Google account}} before {date} to keep Pro.",
+    "context": "Banner when the App Store or Google Play could not take the last payment for Pro, bought in the Tiledash app. The first sentence is bold. Keep the store names as they are.",
+    "params": {
+      "date": "A date, such as \"12 November 2026\".",
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 170,
     "file": "packages/ui/src/screens/account/PaymentFailedBanner.messages.ts"
   },
   "shell.paymentFailed.stripe": {

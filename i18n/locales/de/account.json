@@ -2351,6 +2351,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.delete.storeCancelFirst": {
+    "text": "Das Löschen Ihres Kontos kündigt es nicht. Kündigen Sie es in den Abos Ihres {store, select, apple {Apple Accounts} other {Google-Kontos}}, sonst bucht {store, select, apple {Apple} other {Google}} weiter ab.",
+    "source": "def36e2b09",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.delete.storeRenews": {
+    "text": "Ihr Pro über {store, select, apple {den App Store} other {Google Play}} verlängert sich weiter",
+    "source": "6ddf93bb2a",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.delete.themes": {
     "text": "{count, plural, one {# eigenes Design} other {# eigene Designs}}",
     "source": "e038d64401",
@@ -3212,6 +3224,12 @@
   "account.invoices.refundedPart": {
     "text": "{amount} erstattet: Gutschrift {number}",
     "source": "7ee3be891a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.storeNote": {
+    "text": "{store, select, apple {Apple schickt die Belege für Pro aus dem App Store an die E-Mail Ihres Apple Accounts.} other {Google schickt die Belege für Pro aus Google Play an die E-Mail Ihres Google-Kontos.}} Tiledash stellt dafür keine Rechnung.",
+    "source": "2c5a84da78",
     "by": "ai",
     "reviewed": false
   },
@@ -5663,6 +5681,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.cheaperHere": {
+    "text": "Pro kostet hier weniger: {month} oder {year}. Zum Wechseln kündigen Sie es im {store, select, apple {App Store} other {Google Play Store}}; danach können Sie Pro hier ab dem Tag fortsetzen, an dem es endet.",
+    "source": "35d504d084",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.checkAgain": {
     "text": "Erneut prüfen",
     "source": "fb7099ad8e",
@@ -5690,6 +5714,18 @@
   "account.plan.compareWhat": {
     "text": "Was Sie bekommen",
     "source": "41a1acbef2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.continueHere": {
+    "text": "Pro auf tiledash.app fortsetzen",
+    "source": "a084ff3c76",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.continuePro": {
+    "text": "Pro fortsetzen",
+    "source": "15adb4b6eb",
     "by": "ai",
     "reviewed": false
   },
@@ -5783,6 +5819,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.managedBody": {
+    "text": "Sie haben Pro in der Tiledash-App abgeschlossen. Ändern oder kündigen Sie es in den Abos Ihres {store, select, apple {Apple Accounts} other {Google-Kontos}}; auch Erstattungen übernimmt {store, select, apple {Apple} other {Google}}.",
+    "source": "8fa07b0014",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.managedIn": {
+    "text": "Verwaltet im {store, select, apple {App Store} other {Google Play Store}}",
+    "source": "6c796394f2",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.monthly": {
     "text": "Monatlich",
     "source": "9b11f6b707",
@@ -5798,6 +5846,18 @@
   "account.plan.openPaypal": {
     "text": "PayPal öffnen",
     "source": "4ab124892e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.openStore": {
+    "text": "{store, select, apple {App Store} other {Google Play}} öffnen",
+    "source": "41ed1a58fa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.openSubscriptions": {
+    "text": "Abos im {store, select, apple {App Store} other {Google Play Store}}",
+    "source": "ddba02402f",
     "by": "ai",
     "reviewed": false
   },
@@ -5915,6 +5975,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.storeFirstPayment": {
+    "text": "Ihre erste Zahlung ist am {date}; bis dahin haben Sie Pro über {store, select, apple {den App Store} other {Google Play}}.",
+    "source": "4d76829ca9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.storeSucceeded": {
     "text": "<b>Willkommen bei Pro.</b> {store, select, apple {Der App Store} other {Google Play}} hat Ihren Kauf bestätigt.",
     "source": "bba5e2afc9",
@@ -5942,6 +6008,12 @@
   "account.plan.throughStore": {
     "text": "Über {store, select, apple {den App Store} other {Google Play}}",
     "source": "17b4547b8a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.turnBackOn": {
+    "text": "Im {store, select, apple {App Store} other {Google Play Store}} wieder einschalten",
+    "source": "abf5855137",
     "by": "ai",
     "reviewed": false
   },

@@ -2613,6 +2613,24 @@
     "maxLength": 70,
     "file": "packages/ui/src/screens/account/DeleteAccountDialog.messages.ts"
   },
+  "account.delete.storeCancelFirst": {
+    "en": "Deleting your account doesn’t cancel it. Cancel it in your {store, select, apple {Apple Account} other {Google account}}’s subscriptions, or {store, select, apple {Apple} other {Google}} goes on charging you.",
+    "context": "Text of that warning: Tiledash can’t cancel a subscription of the App Store or Google Play; the person does it there.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 170,
+    "file": "packages/ui/src/screens/account/DeleteAccountDialog.messages.ts"
+  },
+  "account.delete.storeRenews": {
+    "en": "Your Pro from {store, select, apple {the App Store} other {Google Play}} keeps renewing",
+    "context": "Title of a warning in the delete dialog when the person bought Pro in the Tiledash app and it renews. Keep the store names as they are.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/DeleteAccountDialog.messages.ts"
+  },
   "account.delete.themes": {
     "en": "{count, plural, one {# theme of your own} other {# themes of your own}}",
     "context": "Item of the list of what is deleted: the themes the person made.",
@@ -3596,6 +3614,15 @@
       "number": "The credit note’s number, such as TD-0012-CN-01."
     },
     "maxLength": 60,
+    "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
+  },
+  "account.invoices.storeNote": {
+    "en": "{store, select, apple {Apple sends the receipts for Pro from the App Store to your Apple Account’s email.} other {Google sends the receipts for Pro from Google Play to your Google account’s email.}} Tiledash doesn’t invoice it.",
+    "context": "Line under Invoices for Pro bought in the Tiledash app through the App Store or Google Play: the store sends the receipts. Keep the store names as they are.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 130,
     "file": "packages/ui/src/screens/account/planInvoices.messages.ts"
   },
   "account.invoices.title": {
@@ -6437,6 +6464,17 @@
     "maxLength": 20,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
+  "account.plan.cheaperHere": {
+    "en": "Pro costs less here: {month} or {year}. To move, cancel it in {store, select, apple {the App Store} other {Google Play}}; you can then continue Pro here from the day it ends.",
+    "context": "Small text on the plan page on the website for Pro bought in the App Store or Google Play: the website’s prices are lower, and how to move.",
+    "params": {
+      "month": "The monthly price, such as \"€4.99 a month\".",
+      "store": "\"apple\" or \"google\".",
+      "year": "The yearly price, such as \"€49 a year\"."
+    },
+    "maxLength": 190,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
   "account.plan.checkAgain": {
     "en": "Check again",
     "context": "Button that asks again whether the payment was confirmed.",
@@ -6465,6 +6503,18 @@
     "en": "What you get",
     "context": "Header of the table’s first column (the row names), read out by screen readers.",
     "maxLength": 30,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.continueHere": {
+    "en": "Continue Pro on tiledash.app",
+    "context": "Button on the plan page on the website after Pro bought in the App Store or Google Play was cancelled there: shows the website’s prices, to go on paying here. Keep \"tiledash.app\".",
+    "maxLength": 36,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.continuePro": {
+    "en": "Continue Pro",
+    "context": "Button that pays for Pro on the website, after Pro from the App Store or Google Play was cancelled: the first payment is when that ends.",
+    "maxLength": 24,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.dismiss": {
@@ -6578,6 +6628,24 @@
     "maxLength": 30,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
+  "account.plan.managedBody": {
+    "en": "You took Pro in the Tiledash app. Change or cancel it in your {store, select, apple {Apple Account} other {Google account}}’s subscriptions; {store, select, apple {Apple} other {Google}} handles refunds too.",
+    "context": "Text in the box \"Managed in the App Store\" (or Google Play) on the plan page on the website: Tiledash can’t change that subscription.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 190,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.managedIn": {
+    "en": "Managed in {store, select, apple {the App Store} other {Google Play}}",
+    "context": "Title of a box on the plan page on the website, for Pro bought in the Tiledash app: the App Store or Google Play runs the subscription. Keep the store names as they are.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
   "account.plan.monthly": {
     "en": "Monthly",
     "context": "Choice: pay for Pro every month.",
@@ -6594,6 +6662,24 @@
     "en": "Open PayPal",
     "context": "Link in the failed-payment warning that opens PayPal in a new tab.",
     "maxLength": 24,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.openStore": {
+    "en": "Open {store, select, apple {App Store} other {Google Play}}",
+    "context": "Link in the warning that the App Store or Google Play couldn’t take the last payment: opens its page of subscriptions.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.openSubscriptions": {
+    "en": "Open {store, select, apple {App Store} other {Google Play}} subscriptions",
+    "context": "Button in the box \"Managed in the App Store\" (or Google Play): opens the store’s page of the account’s subscriptions. Keep the store names as they are.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 40,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.orPrice": {
@@ -6750,6 +6836,16 @@
     "maxLength": 170,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
+  "account.plan.storeFirstPayment": {
+    "en": "Your first payment is on {date}; until then you have Pro from {store, select, apple {the App Store} other {Google Play}}.",
+    "context": "Small text under the website’s prices when continuing Pro here after cancelling it in the App Store or Google Play: nothing is paid before that date.",
+    "params": {
+      "date": "A date, such as \"12 November 2026\".",
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
   "account.plan.storeSucceeded": {
     "en": "<b>Welcome to Pro.</b> {store, select, apple {The App Store} other {Google Play}} confirmed your purchase.",
     "context": "Notice at the top of the plan page in the Tiledash app once Pro, bought in the App Store or Google Play, has started. The first sentence is bold. Keep the store names as they are.",
@@ -6783,6 +6879,15 @@
   "account.plan.throughStore": {
     "en": "Through {store, select, apple {the App Store} other {Google Play}}",
     "context": "Small line with the store’s logo on Pro bought in the App Store or Google Play.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.turnBackOn": {
+    "en": "Turn it back on in {store, select, apple {the App Store} other {Google Play}}",
+    "context": "Button in the box \"Managed in the App Store\" (or Google Play) after Pro was cancelled there: opens the store’s page, where it can renew again. Keep the store names as they are.",
     "params": {
       "store": "\"apple\" or \"google\"."
     },

@@ -2351,6 +2351,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.delete.storeCancelFirst": {
+    "text": "Att radera kontot säger inte upp det. Säg upp det under prenumerationerna på ditt {store, select, apple {Apple-konto} other {Google-konto}}, annars fortsätter {store, select, apple {Apple} other {Google}} att debitera dig.",
+    "source": "def36e2b09",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.delete.storeRenews": {
+    "text": "Din Pro från {store, select, apple {App Store} other {Google Play}} förnyas fortfarande",
+    "source": "6ddf93bb2a",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.delete.themes": {
     "text": "{count, plural, one {# eget tema} other {# egna teman}}",
     "source": "e038d64401",
@@ -3212,6 +3224,12 @@
   "account.invoices.refundedPart": {
     "text": "{amount} återbetalt: kreditnota {number}",
     "source": "7ee3be891a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.invoices.storeNote": {
+    "text": "{store, select, apple {Apple skickar kvittona för Pro från App Store till e-posten på ditt Apple-konto.} other {Google skickar kvittona för Pro från Google Play till e-posten på ditt Google-konto.}} Tiledash fakturerar det inte.",
+    "source": "2c5a84da78",
     "by": "ai",
     "reviewed": false
   },
@@ -5663,6 +5681,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.cheaperHere": {
+    "text": "Pro kostar mindre här: {month} eller {year}. För att byta, säg upp det i {store, select, apple {App Store} other {Google Play}}; sedan kan du fortsätta Pro här från dagen det slutar.",
+    "source": "35d504d084",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.checkAgain": {
     "text": "Kontrollera igen",
     "source": "fb7099ad8e",
@@ -5690,6 +5714,18 @@
   "account.plan.compareWhat": {
     "text": "Det här får du",
     "source": "41a1acbef2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.continueHere": {
+    "text": "Fortsätt Pro på tiledash.app",
+    "source": "a084ff3c76",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.continuePro": {
+    "text": "Fortsätt Pro",
+    "source": "15adb4b6eb",
     "by": "ai",
     "reviewed": false
   },
@@ -5783,6 +5819,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.managedBody": {
+    "text": "Du tog Pro i Tiledash-appen. Ändra eller säg upp det under prenumerationerna på ditt {store, select, apple {Apple-konto} other {Google-konto}}; {store, select, apple {Apple} other {Google}} sköter även återbetalningar.",
+    "source": "8fa07b0014",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.managedIn": {
+    "text": "Hanteras i {store, select, apple {App Store} other {Google Play}}",
+    "source": "6c796394f2",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.monthly": {
     "text": "Månadsvis",
     "source": "9b11f6b707",
@@ -5798,6 +5846,18 @@
   "account.plan.openPaypal": {
     "text": "Öppna PayPal",
     "source": "4ab124892e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.openStore": {
+    "text": "Öppna {store, select, apple {App Store} other {Google Play}}",
+    "source": "41ed1a58fa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.openSubscriptions": {
+    "text": "Prenumerationer i {store, select, apple {App Store} other {Google Play}}",
+    "source": "ddba02402f",
     "by": "ai",
     "reviewed": false
   },
@@ -5915,6 +5975,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.storeFirstPayment": {
+    "text": "Din första betalning sker {date}; fram till dess har du Pro från {store, select, apple {App Store} other {Google Play}}.",
+    "source": "4d76829ca9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.storeSucceeded": {
     "text": "<b>Välkommen till Pro.</b> {store, select, apple {App Store} other {Google Play}} bekräftade ditt köp.",
     "source": "bba5e2afc9",
@@ -5942,6 +6008,12 @@
   "account.plan.throughStore": {
     "text": "Via {store, select, apple {App Store} other {Google Play}}",
     "source": "17b4547b8a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.turnBackOn": {
+    "text": "Slå på det igen i {store, select, apple {App Store} other {Google Play}}",
+    "source": "abf5855137",
     "by": "ai",
     "reviewed": false
   },

@@ -713,9 +713,21 @@
     "by": "ai",
     "reviewed": false
   },
+  "shell.paymentFailed.openStore": {
+    "text": "{store, select, apple {App Store} other {Google Play}} öffnen",
+    "source": "41ed1a58fa",
+    "by": "ai",
+    "reviewed": false
+  },
   "shell.paymentFailed.paypal": {
     "text": "<b>Ihre letzte Zahlung ist fehlgeschlagen.</b> Prüfen Sie Ihre Zahlungsmethode in PayPal bis zum {date}, um Pro zu behalten.",
     "source": "f6b936e724",
+    "by": "ai",
+    "reviewed": false
+  },
+  "shell.paymentFailed.store": {
+    "text": "<b>{store, select, apple {Der App Store} other {Google Play}} konnte Ihre letzte Zahlung nicht einziehen.</b> Prüfen Sie vor dem {date} die Zahlungsmethode Ihres {store, select, apple {Apple Accounts} other {Google-Kontos}}, um Pro zu behalten.",
+    "source": "6d8a7a2d09",
     "by": "ai",
     "reviewed": false
   },
