@@ -4439,6 +4439,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.nothingToRestore": {
+    "text": "Aucun Pro à restaurer",
+    "source": "eabba0a5c8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.panelFailed": {
     "text": "Impossible de modifier « {panel} »",
     "source": "d7a2b96d9e",
@@ -4484,6 +4490,42 @@
   "account.page.proKeepsGoing": {
     "text": "Pro continue",
     "source": "b826ed675c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmed": {
+    "text": "Achat non confirmé",
+    "source": "a51e360dfa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmedBody": {
+    "text": "Essayez Restaurer les achats dans un instant. Si vous avez payé, Pro démarre une fois confirmé.",
+    "source": "b7b714d631",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePending": {
+    "text": "En attente d’approbation",
+    "source": "10c5739b95",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePendingBody": {
+    "text": "Pro démarre dès que l’achat est approuvé.",
+    "source": "49291f2636",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeTryAgain": {
+    "text": "Rien n’a été acheté. Réessayez dans un instant.",
+    "source": "9ed4dc0f69",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeUnavailable": {
+    "text": "Le store n’a pas répondu",
+    "source": "10a590ba36",
     "by": "ai",
     "reviewed": false
   },
@@ -5735,6 +5777,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.manageSubscription": {
+    "text": "Gérer l’abonnement",
+    "source": "9041c6aa2c",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.monthly": {
     "text": "Mensuel",
     "source": "9b11f6b707",
@@ -5795,9 +5843,33 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.privacy": {
+    "text": "Confidentialité",
+    "source": "54a57c3147",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.proIsOn": {
+    "text": "Pro est actif pour ce compte.",
+    "source": "ca0ccc46e9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.renews": {
     "text": "{price} · renouvelé le {date}",
     "source": "edc1e50d22",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restorePurchases": {
+    "text": "Restaurer les achats",
+    "source": "c6399925b3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restoredElsewhere": {
+    "text": "<b>Ce Pro appartient à un autre compte Tiledash.</b> L’abonnement de ce {store, select, apple {compte Apple} other {compte Google}} a été pris avec {account} connecté. Connectez-vous avec ce compte pour l’utiliser.",
+    "source": "5c4af195fe",
     "by": "ai",
     "reviewed": false
   },
@@ -5819,6 +5891,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.storeConfirming": {
+    "text": "<b>Confirmation auprès {store, select, apple {de l’App Store} other {de Google Play}}.</b> Cela prend quelques secondes.",
+    "source": "c73e655dc3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeEnding": {
+    "text": "<b>Pro jusqu’au {date}.</b> Vous avez résilié dans {store, select, apple {l’App Store} other {Google Play}} : ensuite, c’est de nouveau Free. Rien n’est supprimé.",
+    "source": "c6d24a3715",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFailed": {
+    "text": "<b>{store, select, apple {L’App Store} other {Google Play}} n’a pas pu prélever votre dernier paiement.</b> {store, select, apple {Apple} other {Google}} réessaie ; vérifiez le moyen de paiement de votre {store, select, apple {compte Apple} other {compte Google}} avant le {date} pour garder Pro.",
+    "source": "61de42b976",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFine": {
+    "text": "Facturé sur votre {store, select, apple {compte Apple} other {compte Google}}. Renouvelé automatiquement jusqu’à résiliation dans {store, select, apple {l’App Store} other {Google Play}}, au moins un jour avant le renouvellement.",
+    "source": "f4752311c7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeSucceeded": {
+    "text": "<b>Bienvenue dans Pro.</b> {store, select, apple {L’App Store} other {Google Play}} a confirmé votre achat.",
+    "source": "bba5e2afc9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.stripeNote": {
     "text": "Paiement par Stripe. Votre carte n’arrive jamais à Tiledash.",
     "source": "13d6abc447",
@@ -5828,6 +5930,18 @@
   "account.plan.switchTo": {
     "text": "{interval, select, year {Passer au paiement annuel} other {Passer au paiement mensuel}}",
     "source": "a9ac990d18",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.terms": {
+    "text": "Conditions",
+    "source": "ede5489964",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.throughStore": {
+    "text": "Via {store, select, apple {l’App Store} other {Google Play}}",
+    "source": "17b4547b8a",
     "by": "ai",
     "reviewed": false
   },

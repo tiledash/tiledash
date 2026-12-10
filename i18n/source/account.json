@@ -4998,6 +4998,12 @@
     "maxLength": 40,
     "file": "apps/web/src/account/AccountPage.messages.ts"
   },
+  "account.page.nothingToRestore": {
+    "en": "No Pro to restore",
+    "context": "Message after Restore purchases in the Tiledash app when the App Store or Google Play has no Pro for this account.",
+    "maxLength": 40,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
   "account.page.panelFailed": {
     "en": "Couldn’t change “{panel}”",
     "context": "Red message when switching whether a wall panel wakes for alerts failed.",
@@ -5049,6 +5055,42 @@
   "account.page.proKeepsGoing": {
     "en": "Pro keeps going",
     "context": "Green message after subscribing to Pro again before it ended.",
+    "maxLength": 40,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.storeNotConfirmed": {
+    "en": "Couldn’t confirm your purchase",
+    "context": "Title of a red message in the Tiledash app when Tiledash couldn’t check a purchase of Pro with the App Store or Google Play.",
+    "maxLength": 40,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.storeNotConfirmedBody": {
+    "en": "Try Restore purchases in a moment. If you were charged, Pro starts once it’s confirmed.",
+    "context": "Text under “Couldn’t confirm your purchase”. Restore purchases is the name of a link on the same page.",
+    "maxLength": 110,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.storePending": {
+    "en": "Waiting for approval",
+    "context": "Title of a message in the Tiledash app after buying Pro in the App Store or Google Play when the purchase waits (for example for a parent’s approval). Pro starts once it is approved.",
+    "maxLength": 40,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.storePendingBody": {
+    "en": "Pro starts as soon as the purchase is approved.",
+    "context": "Text under “Waiting for approval”, after buying Pro in the app’s store.",
+    "maxLength": 80,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.storeTryAgain": {
+    "en": "Nothing was bought. Try again in a moment.",
+    "context": "Text under “The store didn’t answer”.",
+    "maxLength": 80,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.storeUnavailable": {
+    "en": "The store didn’t answer",
+    "context": "Title of a red message in the Tiledash app when the App Store or Google Play couldn’t be reached to buy or restore Pro.",
     "maxLength": 40,
     "file": "apps/web/src/account/AccountPage.messages.ts"
   },
@@ -6530,6 +6572,12 @@
     "maxLength": 24,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
+  "account.plan.manageSubscription": {
+    "en": "Manage subscription",
+    "context": "Button on Pro bought in the App Store or Google Play: opens the store’s own page for the subscription, where it is changed or cancelled.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
   "account.plan.monthly": {
     "en": "Monthly",
     "context": "Choice: pay for Pro every month.",
@@ -6602,6 +6650,18 @@
     "maxLength": 16,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
+  "account.plan.privacy": {
+    "en": "Privacy",
+    "context": "Link to the privacy policy, under the button that buys Pro in the Tiledash app.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.proIsOn": {
+    "en": "Pro is on for this account.",
+    "context": "Line on the plan page in the Tiledash app when Pro was paid or given outside the app. Says nothing about where or what it costs, as the store rules ask.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
   "account.plan.renews": {
     "en": "{price} · renews on {date}",
     "context": "Line on the plan page on Pro: what it costs and when it renews.",
@@ -6610,6 +6670,22 @@
       "price": "The price, such as \"€4 a month\"."
     },
     "maxLength": 70,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.restorePurchases": {
+    "en": "Restore purchases",
+    "context": "Link under the button that buys Pro in the Tiledash app: asks the App Store or Google Play again for Pro bought before.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.restoredElsewhere": {
+    "en": "<b>That Pro is on another Tiledash account.</b> The subscription on this {store, select, apple {Apple Account} other {Google account}} was taken while signed in as {account}. Sign in with that account to use it.",
+    "context": "Notice on the plan page in the Tiledash app when Restore purchases found Pro that belongs to another Tiledash account. {account} is that account’s email address, partly hidden (s•••@g•••.com). The first sentence is bold.",
+    "params": {
+      "account": "The other account’s email, partly hidden.",
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 220,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.seeRecorded": {
@@ -6636,6 +6712,53 @@
     "maxLength": 170,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
+  "account.plan.storeConfirming": {
+    "en": "<b>Confirming with {store, select, apple {the App Store} other {Google Play}}.</b> This takes a few seconds.",
+    "context": "Line on the plan page in the Tiledash app after buying Pro in the store, while Tiledash checks the purchase. The first sentence is bold.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.storeEnding": {
+    "en": "<b>Pro until {date}.</b> You cancelled in {store, select, apple {the App Store} other {Google Play}}: after that it’s Free again. Nothing is deleted.",
+    "context": "Line on the plan page after Pro bought in the App Store or Google Play was cancelled there: it runs until the end of the paid period. The first sentence is bold.",
+    "params": {
+      "date": "The date Pro ends, as \"12 November 2026\".",
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 150,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.storeFailed": {
+    "en": "<b>{store, select, apple {The App Store} other {Google Play}} couldn’t take your last payment.</b> {store, select, apple {Apple} other {Google}} tries again; check the payment method on your {store, select, apple {Apple Account} other {Google account}} before {date} to keep Pro.",
+    "context": "Warning on the plan page when the App Store or Google Play could not take the last payment for Pro. The first sentence is bold.",
+    "params": {
+      "date": "The date Pro ends otherwise, as \"12 November 2026\".",
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 190,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.storeFine": {
+    "en": "Billed to your {store, select, apple {Apple Account} other {Google account}}. It renews by itself until you cancel it in {store, select, apple {the App Store} other {Google Play}}, at least a day before it renews.",
+    "context": "Small text under the prices of Pro in the Tiledash app, as the App Store and Google Play ask: who charges, and how it renews and stops. Keep the store names as they are.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 170,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.storeSucceeded": {
+    "en": "<b>Welcome to Pro.</b> {store, select, apple {The App Store} other {Google Play}} confirmed your purchase.",
+    "context": "Notice at the top of the plan page in the Tiledash app once Pro, bought in the App Store or Google Play, has started. The first sentence is bold. Keep the store names as they are.",
+    "params": {
+      "store": "\"apple\" (the App Store) or \"google\" (Google Play)."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
   "account.plan.stripeNote": {
     "en": "Payment by Stripe. Your card never reaches Tiledash.",
     "context": "Small text under the button that pays for Pro through Stripe.",
@@ -6649,6 +6772,21 @@
       "interval": "\"year\" or \"month\": what to switch to."
     },
     "maxLength": 30,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.terms": {
+    "en": "Terms",
+    "context": "Link to the terms of service, under the button that buys Pro in the Tiledash app.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.throughStore": {
+    "en": "Through {store, select, apple {the App Store} other {Google Play}}",
+    "context": "Small line with the store’s logo on Pro bought in the App Store or Google Play.",
+    "params": {
+      "store": "\"apple\" or \"google\"."
+    },
+    "maxLength": 40,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.unavailable": {

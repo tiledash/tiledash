@@ -228,6 +228,8 @@ terms:
     da: { preferred: til / fra }
   - term: wall panel
     meaning: A screen fixed to a wall (often a tablet) that shows a dashboard all day.
+    # Names the Tiledash Homey app's driver as Homey shows it (English in nb, sv and da).
+    except: [account.manageScreen.notInHomeyBody]
     nl: { preferred: wandpaneel }
     de: { preferred: Wandpanel }
     es: { preferred: panel de pared }

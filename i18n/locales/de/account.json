@@ -4439,6 +4439,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.nothingToRestore": {
+    "text": "Kein Pro zum Wiederherstellen",
+    "source": "eabba0a5c8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.panelFailed": {
     "text": "„{panel}“ konnte nicht geändert werden",
     "source": "d7a2b96d9e",
@@ -4484,6 +4490,42 @@
   "account.page.proKeepsGoing": {
     "text": "Pro läuft weiter",
     "source": "b826ed675c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmed": {
+    "text": "Kauf nicht bestätigt",
+    "source": "a51e360dfa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmedBody": {
+    "text": "Tippen Sie gleich auf Käufe wiederherstellen. Wurde bezahlt, startet Pro nach der Bestätigung.",
+    "source": "b7b714d631",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePending": {
+    "text": "Wartet auf Genehmigung",
+    "source": "10c5739b95",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePendingBody": {
+    "text": "Pro startet, sobald der Kauf genehmigt ist.",
+    "source": "49291f2636",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeTryAgain": {
+    "text": "Es wurde nichts gekauft. Versuchen Sie es gleich noch einmal.",
+    "source": "9ed4dc0f69",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeUnavailable": {
+    "text": "Der Store hat nicht geantwortet",
+    "source": "10a590ba36",
     "by": "ai",
     "reviewed": false
   },
@@ -5735,6 +5777,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.manageSubscription": {
+    "text": "Abo verwalten",
+    "source": "9041c6aa2c",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.monthly": {
     "text": "Monatlich",
     "source": "9b11f6b707",
@@ -5795,9 +5843,33 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.privacy": {
+    "text": "Datenschutz",
+    "source": "54a57c3147",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.proIsOn": {
+    "text": "Pro ist für dieses Konto aktiv.",
+    "source": "ca0ccc46e9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.renews": {
     "text": "{price} · verlängert sich am {date}",
     "source": "edc1e50d22",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restorePurchases": {
+    "text": "Käufe wiederherstellen",
+    "source": "c6399925b3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restoredElsewhere": {
+    "text": "<b>Dieses Pro gehört zu einem anderen Tiledash-Konto.</b> Das Abo auf diesem {store, select, apple {Apple Account} other {Google-Konto}} wurde abgeschlossen, als {account} angemeldet war. Melden Sie sich mit diesem Konto an, um es zu nutzen.",
+    "source": "5c4af195fe",
     "by": "ai",
     "reviewed": false
   },
@@ -5819,6 +5891,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.storeConfirming": {
+    "text": "<b>Bestätigung durch {store, select, apple {den App Store} other {Google Play}}.</b> Das dauert ein paar Sekunden.",
+    "source": "c73e655dc3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeEnding": {
+    "text": "<b>Pro bis {date}.</b> Sie haben im {store, select, apple {App Store} other {Google Play Store}} gekündigt: danach ist es wieder Free. Nichts wird gelöscht.",
+    "source": "c6d24a3715",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFailed": {
+    "text": "<b>{store, select, apple {Der App Store} other {Google Play}} konnte Ihre letzte Zahlung nicht einziehen.</b> {store, select, apple {Apple} other {Google}} versucht es erneut; prüfen Sie vor dem {date} die Zahlungsmethode Ihres {store, select, apple {Apple Accounts} other {Google-Kontos}}, um Pro zu behalten.",
+    "source": "61de42b976",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFine": {
+    "text": "Abgerechnet über Ihr {store, select, apple {Apple Account} other {Google-Konto}}. Verlängert sich automatisch, bis Sie im {store, select, apple {App Store} other {Google Play Store}} kündigen, spätestens einen Tag vor der Verlängerung.",
+    "source": "f4752311c7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeSucceeded": {
+    "text": "<b>Willkommen bei Pro.</b> {store, select, apple {Der App Store} other {Google Play}} hat Ihren Kauf bestätigt.",
+    "source": "bba5e2afc9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.stripeNote": {
     "text": "Zahlung über Stripe. Ihre Kartendaten erreichen Tiledash nie.",
     "source": "13d6abc447",
@@ -5828,6 +5930,18 @@
   "account.plan.switchTo": {
     "text": "{interval, select, year {Auf jährlich umstellen} other {Auf monatlich umstellen}}",
     "source": "a9ac990d18",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.terms": {
+    "text": "AGB",
+    "source": "ede5489964",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.throughStore": {
+    "text": "Über {store, select, apple {den App Store} other {Google Play}}",
+    "source": "17b4547b8a",
     "by": "ai",
     "reviewed": false
   },

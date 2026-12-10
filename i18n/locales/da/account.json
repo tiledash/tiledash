@@ -4439,6 +4439,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.nothingToRestore": {
+    "text": "Ingen Pro at gendanne",
+    "source": "eabba0a5c8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.panelFailed": {
     "text": "Kunne ikke ændre »{panel}«",
     "source": "d7a2b96d9e",
@@ -4484,6 +4490,42 @@
   "account.page.proKeepsGoing": {
     "text": "Pro fortsætter",
     "source": "b826ed675c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmed": {
+    "text": "Købet kunne ikke bekræftes",
+    "source": "a51e360dfa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmedBody": {
+    "text": "Prøv Gendan køb om lidt. Hvis du blev opkrævet, starter Pro, når det er bekræftet.",
+    "source": "b7b714d631",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePending": {
+    "text": "Venter på godkendelse",
+    "source": "10c5739b95",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePendingBody": {
+    "text": "Pro starter, så snart købet er godkendt.",
+    "source": "49291f2636",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeTryAgain": {
+    "text": "Intet blev købt. Prøv igen om lidt.",
+    "source": "9ed4dc0f69",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeUnavailable": {
+    "text": "Butikken svarede ikke",
+    "source": "10a590ba36",
     "by": "ai",
     "reviewed": false
   },
@@ -5735,6 +5777,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.manageSubscription": {
+    "text": "Administrer abonnement",
+    "source": "9041c6aa2c",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.monthly": {
     "text": "Månedligt",
     "source": "9b11f6b707",
@@ -5795,9 +5843,33 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.privacy": {
+    "text": "Privatliv",
+    "source": "54a57c3147",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.proIsOn": {
+    "text": "Pro er slået til for denne konto.",
+    "source": "ca0ccc46e9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.renews": {
     "text": "{price} · fornyes den {date}",
     "source": "edc1e50d22",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restorePurchases": {
+    "text": "Gendan køb",
+    "source": "c6399925b3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restoredElsewhere": {
+    "text": "<b>Den Pro hører til en anden Tiledash-konto.</b> Abonnementet på denne {store, select, apple {Apple-konto} other {Google-konto}} blev tegnet, mens {account} var logget ind. Log ind med den konto for at bruge det.",
+    "source": "5c4af195fe",
     "by": "ai",
     "reviewed": false
   },
@@ -5819,6 +5891,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.storeConfirming": {
+    "text": "<b>Bekræfter med {store, select, apple {App Store} other {Google Play}}.</b> Det tager et par sekunder.",
+    "source": "c73e655dc3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeEnding": {
+    "text": "<b>Pro til {date}.</b> Du opsagde i {store, select, apple {App Store} other {Google Play}}: derefter er det Free igen. Intet slettes.",
+    "source": "c6d24a3715",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFailed": {
+    "text": "<b>{store, select, apple {App Store} other {Google Play}} kunne ikke trække din seneste betaling.</b> {store, select, apple {Apple} other {Google}} prøver igen; tjek betalingsmetoden på din {store, select, apple {Apple-konto} other {Google-konto}} før {date} for at beholde Pro.",
+    "source": "61de42b976",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFine": {
+    "text": "Opkræves på din {store, select, apple {Apple-konto} other {Google-konto}}. Fornyes automatisk, indtil du opsiger det i {store, select, apple {App Store} other {Google Play}}, mindst en dag før fornyelsen.",
+    "source": "f4752311c7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeSucceeded": {
+    "text": "<b>Velkommen til Pro.</b> {store, select, apple {App Store} other {Google Play}} bekræftede dit køb.",
+    "source": "bba5e2afc9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.stripeNote": {
     "text": "Betaling via Stripe. Dit kort når aldrig Tiledash.",
     "source": "13d6abc447",
@@ -5828,6 +5930,18 @@
   "account.plan.switchTo": {
     "text": "{interval, select, year {Skift til årligt} other {Skift til månedligt}}",
     "source": "a9ac990d18",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.terms": {
+    "text": "Vilkår",
+    "source": "ede5489964",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.throughStore": {
+    "text": "Via {store, select, apple {App Store} other {Google Play}}",
+    "source": "17b4547b8a",
     "by": "ai",
     "reviewed": false
   },

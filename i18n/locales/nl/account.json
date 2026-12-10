@@ -4439,6 +4439,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.nothingToRestore": {
+    "text": "Geen Pro om te herstellen",
+    "source": "eabba0a5c8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.panelFailed": {
     "text": "“{panel}” kon niet worden gewijzigd",
     "source": "d7a2b96d9e",
@@ -4484,6 +4490,42 @@
   "account.page.proKeepsGoing": {
     "text": "Pro loopt door",
     "source": "b826ed675c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmed": {
+    "text": "Aankoop niet bevestigd",
+    "source": "a51e360dfa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmedBody": {
+    "text": "Probeer zo Aankopen herstellen. Is er betaald, dan start Pro zodra het bevestigd is.",
+    "source": "b7b714d631",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePending": {
+    "text": "Wacht op goedkeuring",
+    "source": "10c5739b95",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePendingBody": {
+    "text": "Pro start zodra de aankoop is goedgekeurd.",
+    "source": "49291f2636",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeTryAgain": {
+    "text": "Er is niets gekocht. Probeer het zo opnieuw.",
+    "source": "9ed4dc0f69",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeUnavailable": {
+    "text": "De store gaf geen antwoord",
+    "source": "10a590ba36",
     "by": "ai",
     "reviewed": false
   },
@@ -5735,6 +5777,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.manageSubscription": {
+    "text": "Abonnement beheren",
+    "source": "9041c6aa2c",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.monthly": {
     "text": "Maandelijks",
     "source": "9b11f6b707",
@@ -5795,9 +5843,33 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.privacy": {
+    "text": "Privacy",
+    "source": "54a57c3147",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.proIsOn": {
+    "text": "Pro staat aan voor dit account.",
+    "source": "ca0ccc46e9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.renews": {
     "text": "{price} · wordt verlengd op {date}",
     "source": "edc1e50d22",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restorePurchases": {
+    "text": "Aankopen herstellen",
+    "source": "c6399925b3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restoredElsewhere": {
+    "text": "<b>Die Pro hoort bij een ander Tiledash-account.</b> Het abonnement op dit {store, select, apple {Apple Account} other {Google account}} is afgesloten toen {account} was ingelogd. Log in met dat account om het te gebruiken.",
+    "source": "5c4af195fe",
     "by": "ai",
     "reviewed": false
   },
@@ -5819,6 +5891,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.storeConfirming": {
+    "text": "<b>Bevestigen bij {store, select, apple {de App Store} other {Google Play}}.</b> Dit duurt een paar seconden.",
+    "source": "c73e655dc3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeEnding": {
+    "text": "<b>Pro tot {date}.</b> Je hebt opgezegd in {store, select, apple {de App Store} other {Google Play}}: daarna is het weer Free. Er wordt niets verwijderd.",
+    "source": "c6d24a3715",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFailed": {
+    "text": "<b>{store, select, apple {De App Store} other {Google Play}} kon jouw laatste betaling niet innen.</b> {store, select, apple {Apple} other {Google}} probeert het opnieuw; controleer vóór {date} de betaalmethode van je {store, select, apple {Apple Account} other {Google account}} om Pro te houden.",
+    "source": "61de42b976",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFine": {
+    "text": "Betaald via jouw {store, select, apple {Apple Account} other {Google account}}. Het verlengt vanzelf tot je het opzegt in {store, select, apple {de App Store} other {Google Play}}, minstens een dag voor de verlenging.",
+    "source": "f4752311c7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeSucceeded": {
+    "text": "<b>Welkom bij Pro.</b> {store, select, apple {De App Store} other {Google Play}} heeft jouw aankoop bevestigd.",
+    "source": "bba5e2afc9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.stripeNote": {
     "text": "Betaling via Stripe. Jouw kaart komt nooit bij Tiledash.",
     "source": "13d6abc447",
@@ -5828,6 +5930,18 @@
   "account.plan.switchTo": {
     "text": "{interval, select, year {Overstappen op jaarlijks} other {Overstappen op maandelijks}}",
     "source": "a9ac990d18",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.terms": {
+    "text": "Voorwaarden",
+    "source": "ede5489964",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.throughStore": {
+    "text": "Via {store, select, apple {de App Store} other {Google Play}}",
+    "source": "17b4547b8a",
     "by": "ai",
     "reviewed": false
   },

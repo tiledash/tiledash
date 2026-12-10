@@ -4439,6 +4439,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.nothingToRestore": {
+    "text": "Inget Pro att återställa",
+    "source": "eabba0a5c8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.panelFailed": {
     "text": "Det gick inte att ändra ”{panel}”",
     "source": "d7a2b96d9e",
@@ -4484,6 +4490,42 @@
   "account.page.proKeepsGoing": {
     "text": "Pro fortsätter",
     "source": "b826ed675c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmed": {
+    "text": "Köpet kunde inte bekräftas",
+    "source": "a51e360dfa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeNotConfirmedBody": {
+    "text": "Prova Återställ köp om en stund. Om du debiterades startar Pro när det är bekräftat.",
+    "source": "b7b714d631",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePending": {
+    "text": "Väntar på godkännande",
+    "source": "10c5739b95",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storePendingBody": {
+    "text": "Pro startar så snart köpet är godkänt.",
+    "source": "49291f2636",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeTryAgain": {
+    "text": "Inget köptes. Försök igen om en stund.",
+    "source": "9ed4dc0f69",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.storeUnavailable": {
+    "text": "Butiken svarade inte",
+    "source": "10a590ba36",
     "by": "ai",
     "reviewed": false
   },
@@ -5735,6 +5777,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.manageSubscription": {
+    "text": "Hantera prenumeration",
+    "source": "9041c6aa2c",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.monthly": {
     "text": "Månadsvis",
     "source": "9b11f6b707",
@@ -5795,9 +5843,33 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.privacy": {
+    "text": "Integritet",
+    "source": "54a57c3147",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.proIsOn": {
+    "text": "Pro är på för det här kontot.",
+    "source": "ca0ccc46e9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.renews": {
     "text": "{price} · förnyas {date}",
     "source": "edc1e50d22",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restorePurchases": {
+    "text": "Återställ köp",
+    "source": "c6399925b3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.restoredElsewhere": {
+    "text": "<b>Det Pro hör till ett annat Tiledash-konto.</b> Prenumerationen på det här {store, select, apple {Apple-kontot} other {Google-kontot}} tecknades när {account} var inloggat. Logga in med det kontot för att använda den.",
+    "source": "5c4af195fe",
     "by": "ai",
     "reviewed": false
   },
@@ -5819,6 +5891,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.plan.storeConfirming": {
+    "text": "<b>Bekräftar med {store, select, apple {App Store} other {Google Play}}.</b> Det tar några sekunder.",
+    "source": "c73e655dc3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeEnding": {
+    "text": "<b>Pro till {date}.</b> Du sa upp i {store, select, apple {App Store} other {Google Play}}: sedan är det Free igen. Inget raderas.",
+    "source": "c6d24a3715",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFailed": {
+    "text": "<b>{store, select, apple {App Store} other {Google Play}} kunde inte dra din senaste betalning.</b> {store, select, apple {Apple} other {Google}} försöker igen; kontrollera betalningssättet på ditt {store, select, apple {Apple-konto} other {Google-konto}} före {date} för att behålla Pro.",
+    "source": "61de42b976",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeFine": {
+    "text": "Debiteras ditt {store, select, apple {Apple-konto} other {Google-konto}}. Förnyas automatiskt tills du säger upp den i {store, select, apple {App Store} other {Google Play}}, minst en dag före förnyelsen.",
+    "source": "f4752311c7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.storeSucceeded": {
+    "text": "<b>Välkommen till Pro.</b> {store, select, apple {App Store} other {Google Play}} bekräftade ditt köp.",
+    "source": "bba5e2afc9",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.plan.stripeNote": {
     "text": "Betalning via Stripe. Ditt kort når aldrig Tiledash.",
     "source": "13d6abc447",
@@ -5828,6 +5930,18 @@
   "account.plan.switchTo": {
     "text": "{interval, select, year {Byt till årsvis} other {Byt till månadsvis}}",
     "source": "a9ac990d18",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.terms": {
+    "text": "Villkor",
+    "source": "ede5489964",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.throughStore": {
+    "text": "Via {store, select, apple {App Store} other {Google Play}}",
+    "source": "17b4547b8a",
     "by": "ai",
     "reviewed": false
   },
