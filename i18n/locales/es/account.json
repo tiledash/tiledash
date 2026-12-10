@@ -449,9 +449,45 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.aiTopUp.added": {
+    "text": "Se añadieron {amount} a tu saldo de IA.",
+    "source": "50aac92554",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.aiTopUp.back": {
     "text": "Volver",
     "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.buyInStore": {
+    "text": "Comprar {amount} por {price}",
+    "source": "263820cd27",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.confirmingApple": {
+    "text": "Confirmando con la App Store…",
+    "source": "27200dce0a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.confirmingGoogle": {
+    "text": "Confirmando con Google Play…",
+    "source": "0ef47b51bf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.fineApple": {
+    "text": "Se paga con tu cuenta de Apple; la App Store te envía el recibo. El saldo es de esta cuenta de Tiledash, también en la web.",
+    "source": "76d2048721",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.fineGoogle": {
+    "text": "Se paga con tu cuenta de Google; Google Play te envía el recibo. El saldo es de esta cuenta de Tiledash, también en la web.",
+    "source": "6962b78fa9",
     "by": "ai",
     "reviewed": false
   },
@@ -2789,6 +2825,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.purchaseAppStore": {
+    "text": "Recarga · App Store",
+    "source": "9e66432480",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.purchasePlay": {
+    "text": "Recarga · Google Play",
+    "source": "c9e45039e1",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.purchaseStripe": {
     "text": "Recarga · Stripe",
     "source": "3f7f395780",
@@ -4559,6 +4607,30 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.topUpNotConfirmedBody": {
+    "text": "Si se te cobró, se añade a tu saldo de IA en cuanto se confirme. Vuelve a abrir esta página en un momento.",
+    "source": "1c5a38dce1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.topUpOtherAccount": {
+    "text": "Esta compra es de otra cuenta",
+    "source": "8ecd59f0c0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.topUpOtherAccountBody": {
+    "text": "Se compró para {account}. Inicia sesión con esa cuenta para usarla.",
+    "source": "fe62c648d0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.topUpPendingBody": {
+    "text": "Se añade a tu saldo de IA en cuanto se apruebe la compra.",
+    "source": "dcde85be36",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.tryAgain": {
     "text": "Reintentar",
     "source": "d8b8392e2c",
@@ -6002,6 +6074,30 @@
   "account.plan.terms": {
     "text": "Términos",
     "source": "ede5489964",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.testBuyApple": {
+    "text": "Compra de prueba en la App Store: solo para cuentas con el flag Store test purchases. Pro pagado fuera de la app tiene prioridad; la compra queda en esta cuenta.",
+    "source": "abae03f180",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.testBuyButtonApple": {
+    "text": "Comprar Pro en la App Store igualmente",
+    "source": "780a45f346",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.testBuyButtonGoogle": {
+    "text": "Comprar Pro en Google Play igualmente",
+    "source": "93c40063b7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.testBuyGoogle": {
+    "text": "Compra de prueba en Google Play: solo para cuentas con el flag Store test purchases. Pro pagado fuera de la app tiene prioridad; la compra queda en esta cuenta.",
+    "source": "40e70466ac",
     "by": "ai",
     "reviewed": false
   },

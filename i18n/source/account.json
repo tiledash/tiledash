@@ -499,10 +499,53 @@
     "maxLength": 20,
     "file": "apps/web/src/account/AiAssistantsTab.messages.ts"
   },
+  "account.aiTopUp.added": {
+    "en": "{amount} added to your AI balance.",
+    "context": "Message at the top of the top-up page once a purchase in the app’s store was confirmed, such as \"€10 added to your AI balance.\".",
+    "params": {
+      "amount": "The amount added, such as \"€10\"."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
   "account.aiTopUp.back": {
     "en": "Back",
     "context": "Link at the top of the top-up page that goes back to the page it was opened from.",
     "maxLength": 16,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.buyInStore": {
+    "en": "Buy {amount} for {price}",
+    "context": "Button in the Tiledash phone app that opens the App Store’s or Google Play’s purchase sheet: add {amount} to the AI balance, paying the store’s price, such as \"Buy €10 for €11.99\".",
+    "params": {
+      "amount": "The amount added to the AI balance, such as \"€10\".",
+      "price": "The store’s price for it, as the store writes it, such as \"€11.99\"."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.confirmingApple": {
+    "en": "Confirming with the App Store…",
+    "context": "The button while Tiledash checks a purchase that was just made in the App Store. \"App Store\" is Apple’s store’s name; use its name in the language.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.confirmingGoogle": {
+    "en": "Confirming with Google Play…",
+    "context": "The button while Tiledash checks a purchase that was just made in Google Play. \"Google Play\" is the store’s name; keep it as is.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.fineApple": {
+    "en": "Paid with your Apple Account; the App Store sends the receipt. The balance is this Tiledash account’s, on the web too.",
+    "context": "Small print under the buy button in the Tiledash iPhone app: Apple takes the payment and sends the receipt, and the AI balance belongs to the Tiledash account, so it can be used on the website too. \"Apple Account\" and \"App Store\" are Apple’s names; use their names in the language.",
+    "maxLength": 160,
+    "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
+  },
+  "account.aiTopUp.fineGoogle": {
+    "en": "Paid with your Google account; Google Play sends the receipt. The balance is this Tiledash account’s, on the web too.",
+    "context": "Small print under the buy button in the Tiledash Android app: Google takes the payment and sends the receipt, and the AI balance belongs to the Tiledash account, so it can be used on the website too. \"Google Play\" is the store’s name; keep it as is.",
+    "maxLength": 160,
     "file": "packages/ui/src/screens/account/AiTopUpScreen.messages.ts"
   },
   "account.aiTopUp.now": {
@@ -3121,6 +3164,18 @@
     "maxLength": 50,
     "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
   },
+  "account.houseCredits.purchaseAppStore": {
+    "en": "Topped up · App Store",
+    "context": "Line in the balance history for money added to the AI balance, bought in the App Store in the Tiledash app. \"App Store\" is Apple’s store’s name; use its name in the language. The amount shows next to it.",
+    "maxLength": 50,
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
+  },
+  "account.houseCredits.purchasePlay": {
+    "en": "Topped up · Google Play",
+    "context": "Line in the balance history for money added to the AI balance, bought in Google Play in the Tiledash app. \"Google Play\" is the store’s name; keep it as is. The amount shows next to it.",
+    "maxLength": 50,
+    "file": "packages/ui-elements/src/render/account/HouseCreditsSection.messages.ts"
+  },
   "account.houseCredits.purchaseStripe": {
     "en": "Topped up · Stripe",
     "context": "Line in the balance history for money added to the AI balance, paid through Stripe. Stripe is the payment provider’s name; keep it as is. The amount shows next to it.",
@@ -5133,6 +5188,33 @@
     "maxLength": 60,
     "file": "apps/web/src/account/AccountPage.messages.ts"
   },
+  "account.page.topUpNotConfirmedBody": {
+    "en": "If you were charged, it’s added to your AI balance once it’s confirmed. Open this page again in a moment.",
+    "context": "Text under “Couldn’t confirm your purchase”, after topping up the AI balance in the app’s store (App Store or Google Play).",
+    "maxLength": 130,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.topUpOtherAccount": {
+    "en": "This purchase is another account’s",
+    "context": "Title of a red message in the Tiledash app when an AI balance top-up bought in the App Store or Google Play belongs to another Tiledash account.",
+    "maxLength": 50,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.topUpOtherAccountBody": {
+    "en": "It was bought for {account}. Sign in with that account to use it.",
+    "context": "Text under “This purchase is another account’s”.",
+    "params": {
+      "account": "The other account’s email address, partly hidden, such as \"w•••@e•••.com\"."
+    },
+    "maxLength": 100,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.topUpPendingBody": {
+    "en": "It’s added to your AI balance as soon as the purchase is approved.",
+    "context": "Text under “Waiting for approval”, after topping up the AI balance in the app’s store (App Store or Google Play).",
+    "maxLength": 90,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
   "account.page.tryAgain": {
     "en": "Try again",
     "context": "Button under \"Couldn’t load your account\" that loads it again.",
@@ -6874,6 +6956,30 @@
     "en": "Terms",
     "context": "Link to the terms of service, under the button that buys Pro in the Tiledash app.",
     "maxLength": 20,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.testBuyApple": {
+    "en": "Test buying in the App Store: only for accounts on the Store test purchases flag. Pro paid outside the app stays first; the purchase is kept with this account.",
+    "context": "Note on the plan page in the Tiledash iPhone app, shown only to Tiledash’s own testers, above a button that buys Pro in the App Store although Pro is on already. \"Store test purchases\" is the name of a feature flag; keep it in English.",
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.testBuyButtonApple": {
+    "en": "Buy Pro in the App Store anyway",
+    "context": "Button under the test buying note: opens the App Store’s sheet to buy Pro monthly although Pro is on already.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.testBuyButtonGoogle": {
+    "en": "Buy Pro in Google Play anyway",
+    "context": "Button under the test buying note: opens Google Play’s sheet to buy Pro monthly although Pro is on already.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.testBuyGoogle": {
+    "en": "Test buying in Google Play: only for accounts on the Store test purchases flag. Pro paid outside the app stays first; the purchase is kept with this account.",
+    "context": "Note on the plan page in the Tiledash Android app, shown only to Tiledash’s own testers, above a button that buys Pro in Google Play although Pro is on already. \"Store test purchases\" is the name of a feature flag; keep it in English. \"Google Play\" is the store’s name; keep it as is.",
+    "maxLength": 200,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.throughStore": {

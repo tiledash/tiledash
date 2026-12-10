@@ -449,9 +449,45 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.aiTopUp.added": {
+    "text": "{amount} er lagt til din AI-saldo.",
+    "source": "50aac92554",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.aiTopUp.back": {
     "text": "Tilbage",
     "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.buyInStore": {
+    "text": "Køb {amount} for {price}",
+    "source": "263820cd27",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.confirmingApple": {
+    "text": "Bekræfter med App Store…",
+    "source": "27200dce0a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.confirmingGoogle": {
+    "text": "Bekræfter med Google Play…",
+    "source": "0ef47b51bf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.fineApple": {
+    "text": "Betalt med din Apple-konto; App Store sender kvitteringen. Saldoen hører til denne Tiledash-konto, også på nettet.",
+    "source": "76d2048721",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.aiTopUp.fineGoogle": {
+    "text": "Betalt med din Google-konto; Google Play sender kvitteringen. Saldoen hører til denne Tiledash-konto, også på nettet.",
+    "source": "6962b78fa9",
     "by": "ai",
     "reviewed": false
   },
@@ -2789,6 +2825,18 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.houseCredits.purchaseAppStore": {
+    "text": "Tanket op · App Store",
+    "source": "9e66432480",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.houseCredits.purchasePlay": {
+    "text": "Tanket op · Google Play",
+    "source": "c9e45039e1",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.houseCredits.purchaseStripe": {
     "text": "Tanket op · Stripe",
     "source": "3f7f395780",
@@ -4559,6 +4607,30 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.topUpNotConfirmedBody": {
+    "text": "Hvis du blev trukket, lægges beløbet til din AI-saldo, når det er bekræftet. Åbn siden igen om lidt.",
+    "source": "1c5a38dce1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.topUpOtherAccount": {
+    "text": "Købet hører til en anden konto",
+    "source": "8ecd59f0c0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.topUpOtherAccountBody": {
+    "text": "Det blev købt til {account}. Log ind med den konto for at bruge det.",
+    "source": "fe62c648d0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.topUpPendingBody": {
+    "text": "Det lægges til din AI-saldo, så snart købet er godkendt.",
+    "source": "dcde85be36",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.tryAgain": {
     "text": "Prøv igen",
     "source": "d8b8392e2c",
@@ -6002,6 +6074,30 @@
   "account.plan.terms": {
     "text": "Vilkår",
     "source": "ede5489964",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.testBuyApple": {
+    "text": "Testkøb i App Store: kun for konti med flaget Store test purchases. Pro betalt uden for appen går forud; købet gemmes på denne konto.",
+    "source": "abae03f180",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.testBuyButtonApple": {
+    "text": "Køb Pro i App Store alligevel",
+    "source": "780a45f346",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.testBuyButtonGoogle": {
+    "text": "Køb Pro i Google Play alligevel",
+    "source": "93c40063b7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.testBuyGoogle": {
+    "text": "Testkøb i Google Play: kun for konti med flaget Store test purchases. Pro betalt uden for appen går forud; købet gemmes på denne konto.",
+    "source": "40e70466ac",
     "by": "ai",
     "reviewed": false
   },
