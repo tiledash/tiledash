@@ -17,6 +17,18 @@
     "maxLength": 24,
     "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
   },
+  "pairing.firstStart.demo": {
+    "en": "Try the demo house",
+    "context": "Third answer at the first start, under the other two: opens a pretend smart home to look around in, without an account. Store reviewers are told to tap it.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
+  "pairing.firstStart.demoText": {
+    "en": "Look around a made-up home with lights, sensors, energy and a floor plan. No Homey or account needed.",
+    "context": "Explains the Try the demo house answer at the first start.",
+    "maxLength": 200,
+    "file": "packages/ui/src/screens/pairing/FirstStartScreen.messages.ts"
+  },
   "pairing.firstStart.later": {
     "en": "You can switch later without reinstalling.",
     "context": "Line under the two answers at the first start.",

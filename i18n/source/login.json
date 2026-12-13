@@ -1346,6 +1346,66 @@
     "maxLength": 40,
     "file": "packages/ui/src/screens/HomeyPickerScreen.messages.ts"
   },
+  "login.reviewSignIn.back": {
+    "en": "Back to the demo house",
+    "context": "Link under the reviewers’ sign-in form: back to the start page with the demo button.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.busy": {
+    "en": "Too many tries from here. Please wait a while and try again.",
+    "context": "Error under the reviewers’ sign-in form when one address tried too often.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.email": {
+    "en": "Email address",
+    "context": "Label of the email field in the reviewers’ sign-in form.",
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.lead": {
+    "en": "For App Store and Google Play reviewers. The email address and password are in the review notes.",
+    "context": "Line under the heading: who this form is for, and where they find what to type.",
+    "maxLength": 140,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.locked": {
+    "en": "Too many wrong passwords. This account is locked for an hour.",
+    "context": "Error under the reviewers’ sign-in form after five wrong passwords: the account can be tried again in an hour.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.open": {
+    "en": "Sign in with a review account",
+    "context": "Small link on the public demo’s start page, under its main button. Only App Store and Google Play reviewers have such an account; the store’s review notes name this link.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.password": {
+    "en": "Password",
+    "context": "Label of the password field in the reviewers’ sign-in form.",
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.submit": {
+    "en": "Sign in",
+    "context": "Button of the reviewers’ sign-in form.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.title": {
+    "en": "Sign in with a review account",
+    "context": "Heading of the form for App Store and Google Play reviewers on the public demo.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
+  "login.reviewSignIn.wrong": {
+    "en": "That email address and password don’t match a review account.",
+    "context": "Error under the reviewers’ sign-in form after a wrong email address or password.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/login/reviewSignIn.messages.ts"
+  },
   "login.screen.deletionHint": {
     "en": "You’re signed out everywhere. Log in before then to keep it.",
     "context": "Second line of the account-deletion notice on the login page: the person was logged out on all their devices, and logging in again before the deletion date cancels the deletion. \"It\" is the account.",
