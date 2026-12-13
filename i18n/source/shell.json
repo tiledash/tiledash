@@ -161,6 +161,126 @@
     "maxLength": 50,
     "file": "apps/web/src/account/useConnectedApps.messages.ts"
   },
+  "shell.demo.accountBody": {
+    "en": "The demo house has no account to download, back up or delete.",
+    "context": "On the account page (download your data, backups, delete the account) in the demo, instead of those parts.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.assistantsBody": {
+    "en": "AI assistants and API keys reach into your own Homey, so they’re only for your account.",
+    "context": "On the page where you connect AI assistants (MCP) and make API keys, in the demo, instead of the page.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.barBody": {
+    "en": "Try anything: your changes stay until you refresh.",
+    "context": "Rest of the demo bar after \"Demo house.\". Everyone gets their own copy of the pretend home, and reloading the page starts over with a clean one.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.barShort": {
+    "en": "Demo house · resets when you refresh",
+    "context": "The demo bar on a phone, where there is room for one short line: says this is the pretend home and that reloading the page starts over.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.barTitle": {
+    "en": "Demo house.",
+    "context": "Bold start of the slim bar on top of every page of the public demo, where people try Tiledash on a pretend smart home without an account. Followed by barBody.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.billingBody": {
+    "en": "Plans and payments belong to your own account. In the demo house everything is unlocked.",
+    "context": "On the plan and billing page in the demo, instead of the page: there is nothing to pay for, and the demo has every Pro feature on.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.ownHomey": {
+    "en": "Use your own Homey",
+    "context": "Button in the demo bar, in the toast and on pages the demo leaves out: leaves the demo for the real Tiledash, where you log in with your own Homey (the smart-home hub; keep the name).",
+    "maxLength": 26,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.ownHomeyHint": {
+    "en": "It takes a minute. The demo house stays here to come back to.",
+    "context": "Small print under \"Use your own Homey\" on a page the demo leaves out: logging in with Homey is quick, and you can still come back to the demo.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.ownHomeyShort": {
+    "en": "Your Homey",
+    "context": "The same button as ownHomey, on a phone where there is little room.",
+    "maxLength": 14,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.peopleBody": {
+    "en": "Inviting people needs a real household. Connect your Homey, then invite them from here.",
+    "context": "On the People page (sharing your home with family) in the demo, instead of the page.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.reviewBody": {
+    "en": "Everything you change is put back each night.",
+    "context": "Rest of the review account bar: the account and its pretend home are reset to the start every night, so the next reviewer starts clean.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.reviewShort": {
+    "en": "Review account · put back each night",
+    "context": "The review account bar on a phone: one short line.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.reviewTitle": {
+    "en": "Review account.",
+    "context": "Bold start of the bar on top of every page for the accounts app store reviewers (Apple, Google) sign in with on the demo. Followed by reviewBody.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.savedBody": {
+    "en": "This is the demo house, so your changes are gone after a refresh.",
+    "context": "Second line of the \"Saved for now\" toast in the demo.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.savedTitle": {
+    "en": "Saved for now",
+    "context": "Toast after a change was saved in the demo house (shown at most once a minute). The change is real but only lasts until the page is reloaded.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.sharingBody": {
+    "en": "Share links and paired screens would outlive the demo, so they’re only for your own house.",
+    "context": "On the share links and screens page in the demo, instead of the page. A share link and a paired wall screen keep working for months; the demo is gone after a refresh.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.signOut": {
+    "en": "Sign out",
+    "context": "Button in the review account bar: signs the reviewer out.",
+    "maxLength": 14,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.unavailableBody": {
+    "en": "That one is only for your own Homey.",
+    "context": "Second line of the \"Not in the demo house\" toast.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.unavailableTitle": {
+    "en": "Not in the demo house",
+    "context": "Toast, and title of a page, when someone tries something the demo leaves out (payments, share links, uploads…): those are only for your own account.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
+  "shell.demo.uploadsBody": {
+    "en": "Uploading pictures, fonts and 3D models is for your own account. The demo has plenty to pick from.",
+    "context": "In a picture, font or 3D model picker in the demo, where the upload button would be.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/demo/demo.messages.ts"
+  },
   "shell.homeyProblem.dismiss": {
     "en": "Hide for now",
     "context": "Label of the close button of the banner; it comes back on the next visit.",
@@ -1863,6 +1983,30 @@
     "maxLength": 60,
     "file": "packages/ui/src/screens/ThisScreenDialog.messages.ts"
   },
+  "shell.tour.demoWelcomeEyebrow": {
+    "en": "The demo house",
+    "context": "Small label above the welcome card of the public demo (a pretend smart home anyone can try without an account or a Homey).",
+    "maxLength": 30,
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
+  },
+  "shell.tour.demoWelcomeLead": {
+    "en": "A real Tiledash on a pretend house that runs all day. Switch things, edit, break it: nobody else sees it.",
+    "context": "Text under \"Welcome to the demo house\". Every visitor gets their own copy of the pretend house, so what they change is only theirs.",
+    "maxLength": 140,
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
+  },
+  "shell.tour.demoWelcomeLength": {
+    "en": "6 short steps, about a minute",
+    "context": "Small print under the demo house’s welcome card buttons: how long the tour is.",
+    "maxLength": 60,
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
+  },
+  "shell.tour.demoWelcomeTitle": {
+    "en": "Welcome to the demo house",
+    "context": "Title of the card the public demo opens with: a pretend smart home with finished dashboards, which the visitor can try freely. It offers a short guided tour.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
+  },
   "shell.tour.exploreMyself": {
     "en": "I’ll explore myself",
     "context": "Second button of the welcome card: skips the guided tour. The getting-started list still shows.",
@@ -1884,6 +2028,12 @@
   "shell.tour.historyHintTitle": {
     "en": "New: your dashboard’s history",
     "context": "Title of a one-time \"Did you know?\" note pointing at the dashboard’s ⋯ button, telling people about the new History: every dashboard now keeps its earlier versions.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
+  },
+  "shell.tour.lookAtDemo": {
+    "en": "Look at a demo house first",
+    "context": "Link on the first question a new account gets (\"Where will you use Tiledash?\"): opens the public demo, a pretend smart home with finished dashboards, in a new tab, to get ideas before making your own.",
     "maxLength": 40,
     "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },

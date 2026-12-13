@@ -12309,7 +12309,9 @@ var I18N_BUNDLES = [
   "wallpanels",
   "site",
   // Tiledash AI, the chat beside every page (phase 97): loaded when the chat first opens.
-  "assistant"
+  "assistant",
+  // The public demo's tour and its things to try (61.7): only demo.tiledash.app loads it.
+  "demo"
 ];
 
 // packages/shared/src/i18n/messageSyntax.ts

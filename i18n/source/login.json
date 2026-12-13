@@ -1379,6 +1379,12 @@
     "maxLength": 110,
     "file": "packages/ui/src/screens/LoginScreen.messages.ts"
   },
+  "login.screen.errorDemoFull": {
+    "en": "The demo house is busy right now. Please try again in a minute.",
+    "context": "Red banner on the public demo's start page when no copy of the pretend smart home could be made: too many visitors at once, or too many visits from this address.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/LoginScreen.messages.ts"
+  },
   "login.screen.errorLoginFailed": {
     "en": "Logging in with Homey didn’t work. Please try again in a moment.",
     "context": "Red banner on the login page when the login with the Homey account failed for a reason we do not know.",
@@ -1437,6 +1443,12 @@
     "en": "<strong>Yours.</strong> Every widget and theme can be restyled.",
     "context": "Second of three short selling points under the login button. The tag marks the bold lead word, followed by a short sentence. A widget is one tile of a dashboard; a theme is its look.",
     "maxLength": 70,
+    "file": "packages/ui/src/screens/LoginScreen.messages.ts"
+  },
+  "login.screen.tryDemo": {
+    "en": "No Homey at hand? Look around the demo house",
+    "context": "Link on the login page, under the \"Log in with Homey\" button: opens the public demo, a pretend smart home anyone can try without an account.",
+    "maxLength": 60,
     "file": "packages/ui/src/screens/LoginScreen.messages.ts"
   },
   "login.screen.whatItAsks": {

@@ -1,0 +1,164 @@
+{
+  "demo.tour.connectHomey": {
+    "en": "Connect my Homey",
+    "context": "Button on the demo tour’s end card and the demo’s list: leaves the demo for my.tiledash.app, where the visitor logs in with their own Homey.",
+    "maxLength": 30,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.dashboardsBody": {
+    "en": "Pin the ones you use most, one per room, one for energy, one for the wall tablet.",
+    "context": "Text of the demo tour step about the sidebar’s dashboards: people often make one dashboard per room, one for energy and one for a tablet on the wall.",
+    "maxLength": 120,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.dashboardsTitle": {
+    "en": "All your dashboards",
+    "context": "Title of the demo tour step pointing at the list of dashboards in the sidebar.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.endBody": {
+    "en": "Keep exploring the demo house. When you like it, connect your own Homey: it takes a minute.",
+    "context": "Text of the card the demo tour ends on. Homey is the smart-home hub Tiledash connects to; connecting one means logging in on my.tiledash.app.",
+    "maxLength": 140,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.endTitle": {
+    "en": "You’re all set",
+    "context": "Title of the card the demo tour ends on.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.jumpBody": {
+    "en": "Find any dashboard, device or page by typing a few letters. ⌘K works from everywhere.",
+    "context": "Text of the demo tour step about the search. ⌘K is the keyboard shortcut (Ctrl+K on Windows); keep the symbol as it is.",
+    "maxLength": 120,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.jumpTitle": {
+    "en": "Jump anywhere",
+    "context": "Title of the demo tour step pointing at the search (\"Jump to…\") in the sidebar.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.keepExploring": {
+    "en": "Keep exploring",
+    "context": "Button on the demo tour’s end card: closes it and shows the list of things to try.",
+    "maxLength": 30,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.listDone": {
+    "en": "That’s the gist. Connect your own Homey to keep what you make.",
+    "context": "Shown on the demo’s list once every task is done. In the demo nothing is kept; with their own Homey it is.",
+    "maxLength": 120,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.liveBody": {
+    "en": "The demo house runs all day: the sun sets, the heat pump starts, the washing finishes.",
+    "context": "Text of the demo tour’s last step: the pretend house changes by itself through the day, like a real one.",
+    "maxLength": 120,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.liveTitle": {
+    "en": "Live from the demo house",
+    "context": "Title of the demo tour’s last step, pointing at the Homey’s name and status at the sidebar’s foot.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.optionsBody": {
+    "en": "Edit the dashboard, add widgets, pick a theme. Go ahead: changes stay until you refresh.",
+    "context": "Text of the demo tour step about the dashboard’s options. In the demo every change is thrown away when the page is refreshed.",
+    "maxLength": 120,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.optionsTitle": {
+    "en": "Make it yours",
+    "context": "Title of the demo tour step pointing at the dashboard’s options button (⋯).",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.summariesBody": {
+    "en": "These chips sum up the dashboard: power, lights on, what’s open. Tap one to see which devices it counts.",
+    "context": "Text of the demo tour’s first step. The chips are small summaries under the dashboard title (power used, how many lights are on, doors open).",
+    "maxLength": 140,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.summariesTitle": {
+    "en": "Your home at a glance",
+    "context": "Title of the demo tour’s first step, pointing at the chips under the dashboard’s title.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.taskEdit": {
+    "en": "Change the dashboard",
+    "context": "A task on the demo’s list of things to try: edit the dashboard.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.taskEditBody": {
+    "en": "Open the options and edit it. Changes stay until you refresh.",
+    "context": "Under \"Change the dashboard\" on the demo’s list.",
+    "maxLength": 100,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.taskJump": {
+    "en": "Jump to something",
+    "context": "A task on the demo’s list of things to try: use the search.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.taskJumpBody": {
+    "en": "Open the search and type a few letters. ⌘K works too.",
+    "context": "Under \"Jump to something\" on the demo’s list. ⌘K is the keyboard shortcut; keep the symbol.",
+    "maxLength": 100,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.taskLight": {
+    "en": "Switch a light",
+    "context": "A task on the demo’s list of things to try.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.taskLightBody": {
+    "en": "Tap a light tile. Only you see it change.",
+    "context": "Under \"Switch a light\" on the demo’s list.",
+    "maxLength": 100,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.taskSummary": {
+    "en": "Look behind a summary",
+    "context": "A task on the demo’s list of things to try: open one of the chips under the dashboard’s title.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.taskSummaryBody": {
+    "en": "Tap a chip under the title to see what it counts.",
+    "context": "Under \"Look behind a summary\" on the demo’s list.",
+    "maxLength": 100,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.tileBody": {
+    "en": "Tap a light to switch it. In the demo house only you see it change.",
+    "context": "Text of the demo tour step about tiles. Every visitor has their own copy of the demo house, so nobody else sees the light change.",
+    "maxLength": 120,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.tileTitle": {
+    "en": "Tiles do what they show",
+    "context": "Title of the demo tour step pointing at a light’s tile on the dashboard.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.tileTried": {
+    "en": "Switched. Nicely done.",
+    "context": "Shown on the demo tour’s tile step once the visitor switched the light.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  },
+  "demo.tour.tileTry": {
+    "en": "Try it: tap the light",
+    "context": "Hint on the demo tour’s tile step, asking the visitor to tap the light tile it points at.",
+    "maxLength": 40,
+    "file": "packages/ui-kit/src/patterns/tour/demoHouseTour.messages.ts"
+  }
+}
