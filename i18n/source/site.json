@@ -686,6 +686,12 @@
     "maxLength": 80,
     "file": "packages/ui-site/src/site/live/SiteContactForm.messages.ts"
   },
+  "site.ctaBand.demoText": {
+    "en": "No Homey at hand? Look around the demo house. Try anything: your changes stay until you refresh.",
+    "context": "Line in that closing band, under its text, for visitors without a Homey: the public demo is a made-up house to click through. Every visitor gets a copy of their own, and a page refresh starts it over. The second sentence is the same as the line in the demo’s own top bar.",
+    "maxLength": 130,
+    "file": "packages/ui-site/src/site/CtaBand.messages.ts"
+  },
   "site.ctaBand.login": {
     "en": "Log in with Homey",
     "context": "Button in that closing band, on the plan cards and on the home page’s first screen: it goes to the Tiledash app, where you log in with your Homey account. Homey is a product name.",
@@ -702,6 +708,12 @@
     "en": "Put your home on a screen tonight.",
     "context": "Heading of the closing band at the bottom of a public site page, inviting the visitor to start. A friendly, short sentence.",
     "maxLength": 60,
+    "file": "packages/ui-site/src/site/CtaBand.messages.ts"
+  },
+  "site.ctaBand.tryDemo": {
+    "en": "Try the demo house",
+    "context": "Button in that closing band and on the home page’s first screen, next to Log in with Homey: it opens demo.tiledash.app, a made-up house to look around in Tiledash without a Homey or an account.",
+    "maxLength": 30,
     "file": "packages/ui-site/src/site/CtaBand.messages.ts"
   },
   "site.docs.currentFallback": {
@@ -1375,6 +1387,12 @@
   "site.links.community": {
     "en": "Community",
     "context": "Link in the public site’s top bar and in its footer to the community site, where people share widgets, themes and 3D models.",
+    "maxLength": 18,
+    "file": "packages/ui-site/src/site/siteLinks.messages.ts"
+  },
+  "site.links.demoHouse": {
+    "en": "Demo house",
+    "context": "Footer link to demo.tiledash.app, the public demo: a made-up house to look around in Tiledash without a Homey or an account. A short menu item.",
     "maxLength": 18,
     "file": "packages/ui-site/src/site/siteLinks.messages.ts"
   },
