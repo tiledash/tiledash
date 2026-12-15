@@ -1487,6 +1487,27 @@
     "maxLength": 28,
     "file": "packages/ui/src/screens/LoginScreen.messages.ts"
   },
+  "login.screen.pairButton": {
+    "en": "Pair this tablet",
+    "context": "Button in the wall-panel notice on the login page: opens the page where this tablet is paired to a panel with a short code.",
+    "maxLength": 28,
+    "file": "packages/ui/src/screens/LoginScreen.messages.ts"
+  },
+  "login.screen.panelHint": {
+    "en": "A panel’s link only opens where you’re logged in. To show a panel on a tablet without logging in, pair it at {address}.",
+    "context": "Second line of the notice on the login page after opening a wall panel's address while logged out. \"Pair\" means linking the tablet to a panel with a short code, which needs no login on the tablet.",
+    "params": {
+      "address": "The web address where a tablet is paired, such as my.tiledash.app/pair. Keep it as it is."
+    },
+    "maxLength": 160,
+    "file": "packages/ui/src/screens/LoginScreen.messages.ts"
+  },
+  "login.screen.panelTitle": {
+    "en": "This screen isn’t logged in",
+    "context": "Title of a blue notice on the login page, shown when someone opened the address of a wall panel (a dashboard shown full screen on a tablet on the wall) in a browser that is not logged in to Tiledash.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/LoginScreen.messages.ts"
+  },
   "login.screen.pointEverywhere": {
     "en": "<strong>Everywhere.</strong> Desktop, tablet on the wall, even e-ink.",
     "context": "Third of three short selling points under the login button. The tag marks the bold lead word, followed by a short sentence listing the screens Tiledash runs on, including e-ink displays.",
