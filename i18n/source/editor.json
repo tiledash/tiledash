@@ -3438,6 +3438,12 @@
     },
     "file": "packages/ui/src/dashboard/HdDataSourceField.messages.ts"
   },
+  "editor.dataSource.feedHome": {
+    "en": "From home network",
+    "context": "Kind of a data feed in the picker: the Tiledash app on Homey fetches its JSON from a server on the home network. Same words as the data feed dialog’s choice.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdDataSourceField.messages.ts"
+  },
   "editor.dataSource.feedLimit": {
     "en": "Free accounts have one data feed, and it’s in use. Pro has {max}.",
     "context": "Under the data feed picker on a Free account that already has its one data feed: why “New data feed” is greyed out.",
@@ -6833,6 +6839,14 @@
     "maxLength": 16,
     "file": "packages/ui/src/dashboard/model/modelSetting.messages.ts"
   },
+  "editor.newsFeed.came": {
+    "en": "Last came in {ago}",
+    "context": "Under the picked data feed: when its JSON last came in.",
+    "params": {
+      "ago": "How long ago, already in words, such as “2 min ago”."
+    },
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
   "editor.newsFeed.failing": {
     "en": "Not working: {reason}",
     "context": "Under the picked news feed: why it brings nothing now.",
@@ -6863,6 +6877,12 @@
     "context": "Under the picked news feed: it has never brought any headlines.",
     "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
   },
+  "editor.newsFeed.newDataFeed": {
+    "en": "New data feed…",
+    "context": "Button that opens the dialog to add a data feed (JSON) to the Homey.",
+    "maxLength": 24,
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
   "editor.newsFeed.newFeed": {
     "en": "New news feed…",
     "context": "Button that opens the dialog to add a news feed (an RSS feed of a news site) to the Homey.",
@@ -6874,6 +6894,16 @@
     "context": "Shown under the picker when the Homey has no news (RSS) feeds and you may add one.",
     "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
   },
+  "editor.newsFeed.noneJson": {
+    "en": "This Homey has no data feeds yet. Add one to show its JSON here.",
+    "context": "Shown under a widget’s data feed picker when the Homey has no JSON data feeds and you may add one.",
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.noneJsonMember": {
+    "en": "This Homey has no data feeds yet. Its owner can add them under Settings › Data feeds.",
+    "context": "Shown under a widget’s data feed picker when the Homey has no JSON data feeds and only its owner may add them. Keep \"Settings › Data feeds\" as the screen is called.",
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
   "editor.newsFeed.noneMember": {
     "en": "This Homey has no news feeds yet. Its owner can add them under Settings › Data feeds.",
     "context": "Shown under the picker when the Homey has no news (RSS) feeds and only its owner may add them. Keep \"Settings › Data feeds\" as the screen is called.",
@@ -6882,6 +6912,12 @@
   "editor.newsFeed.pick": {
     "en": "Pick a news feed",
     "context": "Placeholder of the news feed picker when none is picked.",
+    "maxLength": 30,
+    "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
+  },
+  "editor.newsFeed.pickFeed": {
+    "en": "Pick a data feed",
+    "context": "Placeholder of a widget’s data feed picker (a feed it reads as it is) when none is picked.",
     "maxLength": 30,
     "file": "packages/ui/src/dashboard/HdNewsFeedField.messages.ts"
   },

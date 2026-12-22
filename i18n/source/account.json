@@ -2042,6 +2042,35 @@
     "context": "A recommendation shown first in the Data feeds section: prefer a Homey app (which makes a device in Homey) over a data feed.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
+  "account.dataFeeds.approveDone": {
+    "en": "Approved. The first data is in.",
+    "context": "Live status in the dialog once the Homey approved the feed and it fetched.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.approveSteps": {
+    "en": "In the Homey app, open Apps → Tiledash → Configure. Switch on Fetch from my home network, then approve “{name}”.",
+    "context": "Steps to approve a home network data feed in the Homey app. “Fetch from my home network” is the switch’s name in the Tiledash app on Homey.",
+    "params": {
+      "name": "The data feed’s name."
+    },
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.approveTitle": {
+    "en": "Approve it on your Homey",
+    "context": "Heading after making a home network data feed.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.approveWaiting": {
+    "en": "Waiting for your approval…",
+    "context": "Live status in the dialog until the Homey approves the feed.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.approveWhy": {
+    "en": "Your Homey only fetches addresses you approve on it, so nobody else can make it look around your home network.",
+    "context": "Why a home network data feed must be approved on the Homey.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
   "account.dataFeeds.budget": {
     "en": "Fetched {count} of {budget} times today. Feeds are fetched only while something showing them is open.",
     "context": "Under the Data feeds list: how many fetches of the day’s allowance were used. Shown when there are fetched feeds.",
@@ -2234,10 +2263,68 @@
     "maxLength": 24,
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
+  "account.dataFeeds.homeAbout": {
+    "en": "Your Homey fetches this from a server on your home network, such as a NAS or a small computer, and passes it on to Tiledash. The server stays closed to the internet, and tiles show it at home and away.",
+    "context": "Explains a data feed from the home network in the dialog.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.homeFiles": {
+    "en": "Pictures and PDFs from {base} can show on its tiles too.",
+    "context": "Under the address of a home network data feed: files in the same folder can be shown on tiles.",
+    "params": {
+      "base": "The folder’s address, such as http://192.168.1.20:8080/kitchen/."
+    },
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.homeHeaderHint": {
+    "en": "Sent only to this server, by your Homey.",
+    "context": "Under the header fields of a home network data feed.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.homeLimits": {
+    "en": "Up to 1 MB of JSON, 8 MB a picture and 15 MB a PDF. It counts toward your {budget} fetches a day.",
+    "context": "Limits of a home network data feed, at the bottom of the dialog.",
+    "params": {
+      "budget": "Fetches a day, such as 500."
+    },
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.homeNoApp": {
+    "en": "Connect the Tiledash app on your Homey first, in Settings → Homey app.",
+    "context": "Shown instead of the home network fields when the Tiledash app on Homey isn’t connected.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.homePro": {
+    "en": "Needs Tiledash Pro: your Homey passes the data on through Tiledash.",
+    "context": "Shown instead of the home network fields on Free.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.homeUrl": {
+    "en": "Address on your home network",
+    "context": "Label of the address field of a home network data feed.",
+    "maxLength": 40,
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.homeUrlPlaceholder": {
+    "en": "http://192.168.1.20:8080/recipes.json",
+    "context": "Example address of JSON on a home network. Usually kept as is.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.homeUrlProblem": {
+    "en": "Use an address on your home network, such as http://192.168.1.20:8080/recipes.json. For an address on the internet, choose Fetched by Tiledash.",
+    "context": "Shown under the address of a home network data feed that isn’t one.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
   "account.dataFeeds.how": {
     "en": "How it comes in",
     "context": "Label of the choice between sent and fetched.",
     "maxLength": 30,
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.howHome": {
+    "en": "From home network",
+    "context": "Choice: the Tiledash app on the user’s Homey fetches the JSON from a server on their home network (phase 107).",
+    "maxLength": 24,
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
   "account.dataFeeds.howPull": {
@@ -2269,6 +2356,15 @@
     "en": "Ask for an API key too",
     "context": "Switch: a sender must also send the feed’s API key in a header. On by default.",
     "maxLength": 40,
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.kindHome": {
+    "en": "From {host} through your Homey, every {every}",
+    "context": "Under a data feed’s name: the Homey fetches it from a server on the home network.",
+    "params": {
+      "every": "How often, such as “15 min” or “hour”.",
+      "host": "The server’s address on the home network, such as 192.168.1.20:8080."
+    },
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
   "account.dataFeeds.kindPull": {
@@ -2368,6 +2464,26 @@
     "context": "A data feed paused because the account is over the Free plan’s limit.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
+  "account.dataFeeds.problemHomeyOffline": {
+    "en": "your Homey can’t be reached.",
+    "context": "Why a data feed from the home network fails. Lower case.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.problemHttpError": {
+    "en": "the server answered with an error.",
+    "context": "Why a data feed from the home network fails (a 4xx or 5xx answer). Lower case.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.problemLimitReached": {
+    "en": "your Homey was asked for too much at once; it tries again in a minute.",
+    "context": "Why a data feed from the home network fails now. Lower case.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.problemNotApproved": {
+    "en": "your Homey hasn’t approved this address.",
+    "context": "Why a data feed from the home network fails: the owner hasn’t approved it in the Tiledash app on their Homey. Lower case.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
   "account.dataFeeds.problemNotFeed": {
     "en": "what came in isn’t an RSS or Atom feed.",
     "context": "Why a news data feed fails. Lower case, after a colon. Keep RSS and Atom as they are.",
@@ -2376,6 +2492,11 @@
   "account.dataFeeds.problemNotFound": {
     "en": "the address answered “not found”.",
     "context": "Why a fetched data feed fails (404). Lower case.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.problemNotHomeNetwork": {
+    "en": "the address isn’t on your home network.",
+    "context": "Why a data feed from the home network fails: the Homey found the name points outside the home network. Lower case.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
   "account.dataFeeds.problemNotJson": {
@@ -2388,9 +2509,19 @@
     "context": "Why a sent data feed was refused for a while. Lower case.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
+  "account.dataFeeds.problemRedirected": {
+    "en": "the server sent it on to another address, which isn’t followed.",
+    "context": "Why a data feed from the home network fails (a redirect). Lower case.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
   "account.dataFeeds.problemRefused": {
     "en": "the address refused, asking for a key.",
     "context": "Why a fetched data feed fails (401 or 403). Lower case.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.problemSwitchedOff": {
+    "en": "fetching from your home network is switched off on your Homey.",
+    "context": "Why a data feed from the home network fails: the switch in the Tiledash app on Homey is off. Lower case.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
   "account.dataFeeds.problemTimeout": {
@@ -2406,6 +2537,16 @@
   "account.dataFeeds.problemUnreachable": {
     "en": "the address can’t be reached.",
     "context": "Why a fetched data feed fails. Lower case.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.problemUnsupportedType": {
+    "en": "what came back isn’t JSON, a picture or a PDF.",
+    "context": "Why a data feed from the home network fails. Lower case. Keep JSON and PDF as they are.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.problemUpdateApp": {
+    "en": "the Tiledash app on your Homey needs an update.",
+    "context": "Why a data feed from the home network fails: the app on Homey is too old for it. Lower case.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
   "account.dataFeeds.pullIdle": {
@@ -2501,6 +2642,11 @@
   "account.dataFeeds.urlProblem": {
     "en": "An https address on the internet, such as https://api.example.org/now.json.",
     "context": "Shown when the typed address isn’t a public https address.",
+    "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
+  },
+  "account.dataFeeds.waiting": {
+    "en": "Waiting for your approval on the Homey.",
+    "context": "Status of a data feed from the home network that the owner hasn’t approved yet in the Tiledash app on their Homey.",
     "file": "packages/ui/src/dataFeeds/dataFeeds.messages.ts"
   },
   "account.dataFeeds.withKey": {

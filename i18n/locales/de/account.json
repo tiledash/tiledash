@@ -1811,6 +1811,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.approveDone": {
+    "text": "Freigegeben. Die ersten Daten sind da.",
+    "source": "68a24e726b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveSteps": {
+    "text": "Öffnen Sie in der Homey-App Apps → Tiledash → Konfigurieren. Schalten Sie „Aus meinem Heimnetz abrufen“ ein und geben Sie dann „{name}“ frei.",
+    "source": "a5b4d26b4e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveTitle": {
+    "text": "Auf Ihrem Homey freigeben",
+    "source": "0b17237ac8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveWaiting": {
+    "text": "Warten auf Ihre Freigabe…",
+    "source": "18e661cc2d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveWhy": {
+    "text": "Ihr Homey ruft nur Adressen ab, die Sie auf ihm freigeben. So kann niemand sonst ihn in Ihrem Heimnetz herumsuchen lassen.",
+    "source": "d5493f60ab",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.budget": {
     "text": "Heute {count} von {budget} Abrufen genutzt. Datenfeeds werden nur abgerufen, solange etwas geöffnet ist, das sie zeigt.",
     "source": "d53ae30c7b",
@@ -1991,9 +2021,69 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.homeAbout": {
+    "text": "Ihr Homey ruft dies von einem Server in Ihrem Heimnetz ab, etwa einem NAS oder einem kleinen Computer, und gibt es an Tiledash weiter. Der Server bleibt für das Internet geschlossen, und Kacheln zeigen es zu Hause und unterwegs.",
+    "source": "0bf39a1591",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeFiles": {
+    "text": "Bilder und PDFs aus {base} können ebenfalls auf seinen Kacheln erscheinen.",
+    "source": "9680cfdf35",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeHeaderHint": {
+    "text": "Wird nur von Ihrem Homey an diesen Server gesendet.",
+    "source": "711ac75ea7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeLimits": {
+    "text": "Bis zu 1 MB JSON, 8 MB pro Bild und 15 MB pro PDF. Zählt zu Ihren {budget} Abrufen pro Tag.",
+    "source": "be266ffab8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeNoApp": {
+    "text": "Verbinden Sie zuerst die Tiledash-App auf Ihrem Homey, unter Einstellungen → Homey-App.",
+    "source": "0e74720078",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homePro": {
+    "text": "Erfordert Tiledash Pro: Ihr Homey gibt die Daten über Tiledash weiter.",
+    "source": "dd79a6962a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrl": {
+    "text": "Adresse in Ihrem Heimnetz",
+    "source": "b9cfb93a74",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrlPlaceholder": {
+    "text": "http://192.168.1.20:8080/recipes.json",
+    "source": "94ccdcac8c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrlProblem": {
+    "text": "Nutzen Sie eine Adresse in Ihrem Heimnetz, etwa http://192.168.1.20:8080/recipes.json. Für eine Adresse im Internet wählen Sie „Von Tiledash abgerufen“.",
+    "source": "7a62e454b8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.how": {
     "text": "Wie die Daten ankommen",
     "source": "1e11562300",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.howHome": {
+    "text": "Aus dem Heimnetz",
+    "source": "d09b631899",
     "by": "ai",
     "reviewed": false
   },
@@ -2024,6 +2114,12 @@
   "account.dataFeeds.keyRequired": {
     "text": "Auch einen API-Schlüssel verlangen",
     "source": "757932da0f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.kindHome": {
+    "text": "Von {host} über Ihren Homey, Intervall: {every}",
+    "source": "1e429ea376",
     "by": "ai",
     "reviewed": false
   },
@@ -2111,6 +2207,30 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.problemHomeyOffline": {
+    "text": "Ihr Homey ist nicht erreichbar.",
+    "source": "f83b3bd454",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemHttpError": {
+    "text": "der Server hat mit einem Fehler geantwortet.",
+    "source": "33760c52ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemLimitReached": {
+    "text": "Ihr Homey hat zu viele Anfragen auf einmal bekommen; er versucht es in einer Minute erneut.",
+    "source": "fbfefb197d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotApproved": {
+    "text": "diese Adresse ist auf Ihrem Homey nicht freigegeben.",
+    "source": "0f79191c81",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.problemNotFeed": {
     "text": "das Empfangene ist kein RSS- oder Atom-Feed.",
     "source": "759aa7719b",
@@ -2120,6 +2240,12 @@
   "account.dataFeeds.problemNotFound": {
     "text": "die Adresse antwortete „nicht gefunden“.",
     "source": "bb7c745bf9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotHomeNetwork": {
+    "text": "die Adresse liegt nicht in Ihrem Heimnetz.",
+    "source": "c19c388777",
     "by": "ai",
     "reviewed": false
   },
@@ -2135,9 +2261,21 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.problemRedirected": {
+    "text": "der Server leitet an eine andere Adresse weiter, der nicht gefolgt wird.",
+    "source": "57c2cfeff2",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.problemRefused": {
     "text": "die Adresse lehnte ab und verlangt einen Schlüssel.",
     "source": "1528638f64",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemSwitchedOff": {
+    "text": "das Abrufen aus Ihrem Heimnetz ist auf Ihrem Homey ausgeschaltet.",
+    "source": "8c01b0fd9a",
     "by": "ai",
     "reviewed": false
   },
@@ -2156,6 +2294,18 @@
   "account.dataFeeds.problemUnreachable": {
     "text": "die Adresse ist nicht erreichbar.",
     "source": "03bd35768b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemUnsupportedType": {
+    "text": "die Antwort ist kein JSON, kein Bild und kein PDF.",
+    "source": "aec0cd092b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemUpdateApp": {
+    "text": "die Tiledash-App auf Ihrem Homey braucht ein Update.",
+    "source": "144257211c",
     "by": "ai",
     "reviewed": false
   },
@@ -2252,6 +2402,12 @@
   "account.dataFeeds.urlProblem": {
     "text": "Eine https-Adresse im Internet, etwa https://api.example.org/now.json.",
     "source": "f472789792",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.waiting": {
+    "text": "Wartet auf Ihre Freigabe auf dem Homey.",
+    "source": "08cd15eb6d",
     "by": "ai",
     "reviewed": false
   },

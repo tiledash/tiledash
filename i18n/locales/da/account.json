@@ -1811,6 +1811,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.approveDone": {
+    "text": "Godkendt. De første data er hentet.",
+    "source": "68a24e726b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveSteps": {
+    "text": "Åbn Apps → Tiledash → Configure i Homey-appen. Slå »Fetch from my home network« til, og godkend derefter »{name}«.",
+    "source": "a5b4d26b4e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveTitle": {
+    "text": "Godkend det på din Homey",
+    "source": "0b17237ac8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveWaiting": {
+    "text": "Venter på din godkendelse…",
+    "source": "18e661cc2d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveWhy": {
+    "text": "Din Homey henter kun adresser som du har godkendt på den, så ingen andre kan få den til at kigge rundt på dit hjemmenetværk.",
+    "source": "d5493f60ab",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.budget": {
     "text": "Hentet {count} af {budget} gange i dag. Datafeeds hentes kun mens noget der viser dem, er åbent.",
     "source": "d53ae30c7b",
@@ -1991,9 +2021,69 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.homeAbout": {
+    "text": "Din Homey henter dette fra en server på dit hjemmenetværk, fx en NAS eller en lille computer, og sender det videre til Tiledash. Serveren forbliver lukket for internettet, og felterne viser det både hjemme og ude.",
+    "source": "0bf39a1591",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeFiles": {
+    "text": "Billeder og PDF’er fra {base} kan også vises på dets felter.",
+    "source": "9680cfdf35",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeHeaderHint": {
+    "text": "Sendes kun til denne server af din Homey.",
+    "source": "711ac75ea7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeLimits": {
+    "text": "Op til 1 MB JSON, 8 MB pr. billede og 15 MB pr. PDF. Det tæller med i dine {budget} hentninger om dagen.",
+    "source": "be266ffab8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeNoApp": {
+    "text": "Forbind først Tiledash-appen på din Homey under Indstillinger → Homey-app.",
+    "source": "0e74720078",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homePro": {
+    "text": "Kræver Tiledash Pro: din Homey sender data videre gennem Tiledash.",
+    "source": "dd79a6962a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrl": {
+    "text": "Adresse på dit hjemmenetværk",
+    "source": "b9cfb93a74",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrlPlaceholder": {
+    "text": "http://192.168.1.20:8080/recipes.json",
+    "source": "94ccdcac8c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrlProblem": {
+    "text": "Brug en adresse på dit hjemmenetværk, fx http://192.168.1.20:8080/recipes.json. Vælg »Hentes af Tiledash« for en adresse på internettet.",
+    "source": "7a62e454b8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.how": {
     "text": "Hvordan data kommer ind",
     "source": "1e11562300",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.howHome": {
+    "text": "Fra hjemmenetværket",
+    "source": "d09b631899",
     "by": "ai",
     "reviewed": false
   },
@@ -2024,6 +2114,12 @@
   "account.dataFeeds.keyRequired": {
     "text": "Kræv også en API-nøgle",
     "source": "757932da0f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.kindHome": {
+    "text": "Fra {host} via din Homey {every}",
+    "source": "1e429ea376",
     "by": "ai",
     "reviewed": false
   },
@@ -2111,6 +2207,30 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.problemHomeyOffline": {
+    "text": "din Homey kan ikke nås.",
+    "source": "f83b3bd454",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemHttpError": {
+    "text": "serveren svarede med en fejl.",
+    "source": "33760c52ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemLimitReached": {
+    "text": "din Homey fik for mange forespørgsler på én gang; den prøver igen om et minut.",
+    "source": "fbfefb197d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotApproved": {
+    "text": "din Homey har ikke godkendt denne adresse.",
+    "source": "0f79191c81",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.problemNotFeed": {
     "text": "det der kom ind, er ikke et RSS- eller Atom-feed.",
     "source": "759aa7719b",
@@ -2120,6 +2240,12 @@
   "account.dataFeeds.problemNotFound": {
     "text": "adressen svarede »ikke fundet«.",
     "source": "bb7c745bf9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotHomeNetwork": {
+    "text": "adressen er ikke på dit hjemmenetværk.",
+    "source": "c19c388777",
     "by": "ai",
     "reviewed": false
   },
@@ -2135,9 +2261,21 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.problemRedirected": {
+    "text": "serveren sendte videre til en anden adresse, og den følges ikke.",
+    "source": "57c2cfeff2",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.problemRefused": {
     "text": "adressen afviste og bad om en nøgle.",
     "source": "1528638f64",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemSwitchedOff": {
+    "text": "hentning fra dit hjemmenetværk er slået fra på din Homey.",
+    "source": "8c01b0fd9a",
     "by": "ai",
     "reviewed": false
   },
@@ -2156,6 +2294,18 @@
   "account.dataFeeds.problemUnreachable": {
     "text": "adressen kan ikke nås.",
     "source": "03bd35768b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemUnsupportedType": {
+    "text": "det der kom tilbage, er hverken JSON, et billede eller en PDF.",
+    "source": "aec0cd092b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemUpdateApp": {
+    "text": "Tiledash-appen på din Homey skal opdateres.",
+    "source": "144257211c",
     "by": "ai",
     "reviewed": false
   },
@@ -2252,6 +2402,12 @@
   "account.dataFeeds.urlProblem": {
     "text": "En https-adresse på internettet, som https://api.example.org/now.json.",
     "source": "f472789792",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.waiting": {
+    "text": "Venter på at du godkender det på din Homey.",
+    "source": "08cd15eb6d",
     "by": "ai",
     "reviewed": false
   },

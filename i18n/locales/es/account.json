@@ -1811,6 +1811,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.approveDone": {
+    "text": "Aprobada. Ya llegaron los primeros datos.",
+    "source": "68a24e726b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveSteps": {
+    "text": "En la app de Homey, abre Apps → Tiledash → Configurar. Activa «Obtener datos de mi red doméstica» y aprueba «{name}».",
+    "source": "a5b4d26b4e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveTitle": {
+    "text": "Apruébala en tu Homey",
+    "source": "0b17237ac8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveWaiting": {
+    "text": "Esperando tu aprobación…",
+    "source": "18e661cc2d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveWhy": {
+    "text": "Tu Homey solo obtiene las direcciones que apruebas en él, así que nadie más puede hacer que husmee en tu red doméstica.",
+    "source": "d5493f60ab",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.budget": {
     "text": "Hoy: {count} de {budget} consultas. Las fuentes obtenidas solo se consultan mientras está abierto algo que las muestra.",
     "source": "d53ae30c7b",
@@ -1991,9 +2021,69 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.homeAbout": {
+    "text": "Tu Homey obtiene esto de un servidor de tu red doméstica, como un NAS o un ordenador pequeño, y se lo pasa a Tiledash. El servidor sigue cerrado a internet, y los mosaicos lo muestran tanto en casa como fuera.",
+    "source": "0bf39a1591",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeFiles": {
+    "text": "Las imágenes y los PDF de {base} también pueden mostrarse en sus mosaicos.",
+    "source": "9680cfdf35",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeHeaderHint": {
+    "text": "Tu Homey lo envía solo a este servidor.",
+    "source": "711ac75ea7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeLimits": {
+    "text": "Hasta 1 MB de JSON, 8 MB por imagen y 15 MB por PDF. Cuenta para tus {budget} consultas diarias.",
+    "source": "be266ffab8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeNoApp": {
+    "text": "Primero conecta la app de Tiledash de tu Homey, en Ajustes → App para Homey.",
+    "source": "0e74720078",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homePro": {
+    "text": "Requiere Tiledash Pro: tu Homey pasa los datos a través de Tiledash.",
+    "source": "dd79a6962a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrl": {
+    "text": "Dirección en tu red doméstica",
+    "source": "b9cfb93a74",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrlPlaceholder": {
+    "text": "http://192.168.1.20:8080/recipes.json",
+    "source": "94ccdcac8c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrlProblem": {
+    "text": "Usa una dirección de tu red doméstica, como http://192.168.1.20:8080/recipes.json. Para una dirección de internet, elige «Obtenida por Tiledash».",
+    "source": "7a62e454b8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.how": {
     "text": "Cómo llegan los datos",
     "source": "1e11562300",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.howHome": {
+    "text": "Desde la red doméstica",
+    "source": "d09b631899",
     "by": "ai",
     "reviewed": false
   },
@@ -2024,6 +2114,12 @@
   "account.dataFeeds.keyRequired": {
     "text": "Pedir también una clave de API",
     "source": "757932da0f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.kindHome": {
+    "text": "De {host} a través de tu Homey, cada {every}",
+    "source": "1e429ea376",
     "by": "ai",
     "reviewed": false
   },
@@ -2111,6 +2207,30 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.problemHomeyOffline": {
+    "text": "no se puede contactar con tu Homey.",
+    "source": "f83b3bd454",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemHttpError": {
+    "text": "el servidor respondió con un error.",
+    "source": "33760c52ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemLimitReached": {
+    "text": "se le pidió demasiado a la vez a tu Homey; lo intentará de nuevo en un minuto.",
+    "source": "fbfefb197d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotApproved": {
+    "text": "tu Homey no ha aprobado esta dirección.",
+    "source": "0f79191c81",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.problemNotFeed": {
     "text": "lo que llegó no es un canal RSS ni Atom.",
     "source": "759aa7719b",
@@ -2120,6 +2240,12 @@
   "account.dataFeeds.problemNotFound": {
     "text": "la dirección respondió «no encontrado».",
     "source": "bb7c745bf9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotHomeNetwork": {
+    "text": "la dirección no está en tu red doméstica.",
+    "source": "c19c388777",
     "by": "ai",
     "reviewed": false
   },
@@ -2135,9 +2261,21 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.problemRedirected": {
+    "text": "el servidor la redirigió a otra dirección, y las redirecciones no se siguen.",
+    "source": "57c2cfeff2",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.problemRefused": {
     "text": "la dirección se negó y pidió una clave.",
     "source": "1528638f64",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemSwitchedOff": {
+    "text": "obtener datos de tu red doméstica está desactivado en tu Homey.",
+    "source": "8c01b0fd9a",
     "by": "ai",
     "reviewed": false
   },
@@ -2156,6 +2294,18 @@
   "account.dataFeeds.problemUnreachable": {
     "text": "no se puede acceder a la dirección.",
     "source": "03bd35768b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemUnsupportedType": {
+    "text": "lo que llegó no es JSON, ni una imagen ni un PDF.",
+    "source": "aec0cd092b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemUpdateApp": {
+    "text": "hay que actualizar la app de Tiledash de tu Homey.",
+    "source": "144257211c",
     "by": "ai",
     "reviewed": false
   },
@@ -2252,6 +2402,12 @@
   "account.dataFeeds.urlProblem": {
     "text": "Una dirección https de internet, como https://api.example.org/now.json.",
     "source": "f472789792",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.waiting": {
+    "text": "Esperando tu aprobación en el Homey.",
+    "source": "08cd15eb6d",
     "by": "ai",
     "reviewed": false
   },

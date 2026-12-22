@@ -59,6 +59,12 @@
     "maxLength": 60,
     "file": "apps/web/src/dashboards/widgetActions.messages.ts"
   },
+  "viewer.actions.fileUnavailable": {
+    "en": "That file can’t be opened here",
+    "context": "Amber message (toast) when a widget tried to open a PDF from a data feed from the home network that this page can’t open (not a PDF of a feed it shows).",
+    "maxLength": 50,
+    "file": "apps/web/src/dashboards/widgetActions.messages.ts"
+  },
   "viewer.actions.flowFailed": {
     "en": "Couldn’t start “{name}”",
     "context": "Title of a red message (toast) after starting a flow (an automation of the Homey) failed. The reason follows under it. The quotes are around the name of the flow.",
@@ -1813,6 +1819,29 @@
     "context": "Text under the title of a red message (toast) about recording a device’s readings, used when no more specific reason is known.",
     "maxLength": 40,
     "file": "apps/web/src/devices/useDeviceTracking.messages.ts"
+  },
+  "viewer.fileDialog.failed": {
+    "en": "This document can’t be had right now. Your Homey or the server at home may be offline.",
+    "context": "Shown in the PDF dialog when the PDF could not be fetched from the home network.",
+    "file": "apps/web/src/dashboards/fileDialog.messages.ts"
+  },
+  "viewer.fileDialog.loading": {
+    "en": "Getting it from your Homey…",
+    "context": "Shown in the PDF dialog while the PDF is fetched from the home network through the Homey.",
+    "maxLength": 60,
+    "file": "apps/web/src/dashboards/fileDialog.messages.ts"
+  },
+  "viewer.fileDialog.newTab": {
+    "en": "Open in a new tab",
+    "context": "Link in the PDF dialog that opens the PDF in its own browser tab (to scroll it on a tablet).",
+    "maxLength": 30,
+    "file": "apps/web/src/dashboards/fileDialog.messages.ts"
+  },
+  "viewer.fileDialog.title": {
+    "en": "Document",
+    "context": "Title of the dialog that shows a PDF from a data feed over the dashboard.",
+    "maxLength": 30,
+    "file": "apps/web/src/dashboards/fileDialog.messages.ts"
   },
   "viewer.frames.confirmChange": {
     "en": "“{widget}” wants to change {device}. Allow it?",

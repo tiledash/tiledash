@@ -1811,6 +1811,36 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.approveDone": {
+    "text": "Goedgekeurd. De eerste gegevens zijn binnen.",
+    "source": "68a24e726b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveSteps": {
+    "text": "Open in de Homey-app Apps → Tiledash → Configureren. Zet “Ophalen uit mijn thuisnetwerk” aan en keur daarna “{name}” goed.",
+    "source": "a5b4d26b4e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveTitle": {
+    "text": "Keur het goed op jouw Homey",
+    "source": "0b17237ac8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveWaiting": {
+    "text": "Wacht op jouw goedkeuring…",
+    "source": "18e661cc2d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.approveWhy": {
+    "text": "Jouw Homey haalt alleen adressen op die je erop goedkeurt, zodat niemand anders hem in je thuisnetwerk kan laten rondkijken.",
+    "source": "d5493f60ab",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.budget": {
     "text": "Vandaag {count} van {budget} keer opgehaald. Datafeeds worden alleen opgehaald zolang iets dat ze toont open is.",
     "source": "d53ae30c7b",
@@ -1991,9 +2021,69 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.homeAbout": {
+    "text": "Jouw Homey haalt dit op van een server in je thuisnetwerk, zoals een NAS of een kleine computer, en geeft het door aan Tiledash. De server blijft dicht voor internet, en tegels tonen het thuis en onderweg.",
+    "source": "0bf39a1591",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeFiles": {
+    "text": "Afbeeldingen en PDF’s uit {base} kunnen ook op de tegels verschijnen.",
+    "source": "9680cfdf35",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeHeaderHint": {
+    "text": "Alleen naar deze server gestuurd, door jouw Homey.",
+    "source": "711ac75ea7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeLimits": {
+    "text": "Tot 1 MB aan JSON, 8 MB per afbeelding en 15 MB per PDF. Het telt mee voor jouw {budget} ophaalbeurten per dag.",
+    "source": "be266ffab8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeNoApp": {
+    "text": "Koppel eerst de Tiledash-app op jouw Homey, in Instellingen → Homey-app.",
+    "source": "0e74720078",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homePro": {
+    "text": "Hiervoor is Tiledash Pro nodig: jouw Homey geeft de gegevens via Tiledash door.",
+    "source": "dd79a6962a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrl": {
+    "text": "Adres in jouw thuisnetwerk",
+    "source": "b9cfb93a74",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrlPlaceholder": {
+    "text": "http://192.168.1.20:8080/recipes.json",
+    "source": "94ccdcac8c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.homeUrlProblem": {
+    "text": "Gebruik een adres in jouw thuisnetwerk, zoals http://192.168.1.20:8080/recipes.json. Kies voor een adres op internet “Opgehaald door Tiledash”.",
+    "source": "7a62e454b8",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.how": {
     "text": "Hoe het binnenkomt",
     "source": "1e11562300",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.howHome": {
+    "text": "Uit het thuisnetwerk",
+    "source": "d09b631899",
     "by": "ai",
     "reviewed": false
   },
@@ -2024,6 +2114,12 @@
   "account.dataFeeds.keyRequired": {
     "text": "Ook om een API-sleutel vragen",
     "source": "757932da0f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.kindHome": {
+    "text": "Van {host} via jouw Homey, {every}",
+    "source": "1e429ea376",
     "by": "ai",
     "reviewed": false
   },
@@ -2111,6 +2207,30 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.problemHomeyOffline": {
+    "text": "jouw Homey is niet bereikbaar.",
+    "source": "f83b3bd454",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemHttpError": {
+    "text": "de server gaf een foutmelding.",
+    "source": "33760c52ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemLimitReached": {
+    "text": "jouw Homey kreeg te veel tegelijk gevraagd; hij probeert het over een minuut opnieuw.",
+    "source": "fbfefb197d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotApproved": {
+    "text": "jouw Homey heeft dit adres niet goedgekeurd.",
+    "source": "0f79191c81",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.problemNotFeed": {
     "text": "wat binnenkwam is geen RSS- of Atom-feed.",
     "source": "759aa7719b",
@@ -2120,6 +2240,12 @@
   "account.dataFeeds.problemNotFound": {
     "text": "het adres antwoordde “niet gevonden”.",
     "source": "bb7c745bf9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemNotHomeNetwork": {
+    "text": "het adres ligt niet in jouw thuisnetwerk.",
+    "source": "c19c388777",
     "by": "ai",
     "reviewed": false
   },
@@ -2135,9 +2261,21 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.dataFeeds.problemRedirected": {
+    "text": "de server stuurde door naar een ander adres, en dat wordt niet gevolgd.",
+    "source": "57c2cfeff2",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.dataFeeds.problemRefused": {
     "text": "het adres weigerde en vroeg om een sleutel.",
     "source": "1528638f64",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemSwitchedOff": {
+    "text": "ophalen uit jouw thuisnetwerk staat uit op je Homey.",
+    "source": "8c01b0fd9a",
     "by": "ai",
     "reviewed": false
   },
@@ -2156,6 +2294,18 @@
   "account.dataFeeds.problemUnreachable": {
     "text": "het adres is niet bereikbaar.",
     "source": "03bd35768b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemUnsupportedType": {
+    "text": "wat terugkwam is geen JSON, afbeelding of PDF.",
+    "source": "aec0cd092b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.problemUpdateApp": {
+    "text": "de Tiledash-app op jouw Homey moet worden bijgewerkt.",
+    "source": "144257211c",
     "by": "ai",
     "reviewed": false
   },
@@ -2252,6 +2402,12 @@
   "account.dataFeeds.urlProblem": {
     "text": "Een https-adres op internet, zoals https://api.example.org/now.json.",
     "source": "f472789792",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.dataFeeds.waiting": {
+    "text": "Wacht op jouw goedkeuring op de Homey.",
+    "source": "08cd15eb6d",
     "by": "ai",
     "reviewed": false
   },
