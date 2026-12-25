@@ -3479,6 +3479,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.keepChoices.shows": {
+    "text": "Viser {name}",
+    "source": "baa8d123fa",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.keepChoices.today": {
     "text": "Åpnet i dag",
     "source": "69f7782b2a",
@@ -4619,6 +4625,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.keepScreenFailed": {
+    "text": "Kunne ikke lagre hvilket nettbrett som forblir på",
+    "source": "a518f6a6e6",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.loadFailed": {
     "text": "Kunne ikke laste inn kontoen din",
     "source": "0e16889cb9",
@@ -4712,6 +4724,12 @@
   "account.page.proKeepsGoing": {
     "text": "Pro fortsetter",
     "source": "b826ed675c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.screenStays": {
+    "text": "{name} forblir på",
+    "source": "5af16c0cdf",
     "by": "ai",
     "reviewed": false
   },
@@ -6482,6 +6500,12 @@
   "account.planDialogs.switchTitle": {
     "text": "{interval, select, year {Bytte til årlig?} other {Bytte til månedlig?}}",
     "source": "22181b7e84",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plans.creditsOncePaid": {
+    "text": "{start} ved start, {more} når du betaler",
+    "source": "6b227dfbd3",
     "by": "ai",
     "reviewed": false
   },
@@ -8546,6 +8570,384 @@
   "account.tiledashAi.unchecked": {
     "text": "Fikk ikke kontakt med {provider} for å sjekke nøkkelen. Prøv igjen om et minutt.",
     "source": "9b140bd325",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.changed": {
+    "text": "Hva som er endret på Free",
+    "source": "e07f458bd2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.changesOn": {
+    "text": "Hva som endres {date}",
+    "source": "54bf0b44ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.chooseStays": {
+    "text": "Velg hva som blir",
+    "source": "3bf206230c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.close": {
+    "text": "Lukk",
+    "source": "7d9eb7acb1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dashboardsPause": {
+    "text": "{count, plural, one {Ett av dashbordene dine settes på pause.} other {# av dashbordene dine settes på pause.}}",
+    "source": "3c5d07ffc0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dashboardsPaused": {
+    "text": "{count, plural, one {Ett dashbord er satt på pause.} other {# dashbord er satt på pause.}}",
+    "source": "a9fc562255",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.daysLeft": {
+    "text": "{count, plural, one {Prøveperioden din · # dag igjen} other {Prøveperioden din · # dager igjen}}",
+    "source": "7a9f06fd56",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dialogLead": {
+    "text": "Ingenting slettes. Med Pro forblir alt som nå.",
+    "source": "8e1bb90830",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dialogLeadEnded": {
+    "text": "Ingenting slettes. Med Pro kommer alt tilbake som det var.",
+    "source": "30063f374e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.endedOn": {
+    "text": "<b>Prøveperioden din ble avsluttet {date}.</b> Ingenting ble slettet. Det som er på pause, kommer tilbake som før med Pro.",
+    "source": "c840772aac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.endsOn": {
+    "text": "<b>Prøveperioden din med Pro slutter {date}.</b>",
+    "source": "87509ca0f4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.everythingUntil": {
+    "text": "<b>Du har alt i Pro til {date}.</b> Etter det er du på Free. Ingenting slettes, og du betaler ingenting med mindre du velger Pro.",
+    "source": "6672ecd511",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.fits": {
+    "text": "Alt du har laget, får plass i Free, så alt blir.",
+    "source": "dec471ab46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.getBack": {
+    "text": "Få Pro tilbake",
+    "source": "e73ae5872a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.keepPro": {
+    "text": "Behold Pro",
+    "source": "91328b86b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.onFree": {
+    "text": "<b>Du er på Free nå.</b> Ingenting ble slettet.",
+    "source": "40fc02e962",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.oneTablet": {
+    "text": "Free har ett. {others, plural, one {Det andre er} other {De andre er}} på pause til du har Pro.",
+    "source": "7f6fa53764",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.paused": {
+    "text": "På pause",
+    "source": "e159b06187",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.payLater": {
+    "text": "Du betaler ingenting i dag. Den første betalingen din er {date}.",
+    "source": "93a8827b91",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.proUntil": {
+    "text": "<b>Du har alt i Pro til {date}.</b> Etter det er du på Free. Ingenting slettes.",
+    "source": "c40f73c5a2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.putAway": {
+    "text": "Fjern",
+    "source": "2ae913d6d3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.saveChoice": {
+    "text": "Lagre valget mitt",
+    "source": "d242a3a5ec",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.seeChanged": {
+    "text": "Se hva som er endret",
+    "source": "e26ab44421",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.somePauses": {
+    "text": "Noe av det du bruker, hører til Pro.",
+    "source": "0fb1f02b4a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.staying": {
+    "text": "<b>Du blir på Pro.</b> Den første betalingen din er {date}: {price}. Avslutter du før det, betaler du ingenting.",
+    "source": "19fd14fd6f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.stays": {
+    "text": "Blir",
+    "source": "cd797aae8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.tabletPaused": {
+    "text": "{count, plural, one {{name} er på pause.} other {# nettbrett er på pause.}}",
+    "source": "addded3a17",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.tabletsPause": {
+    "text": "{count, plural, =2 {Ett av de to nettbrettene dine settes da på pause.} other {Ett av # nettbrett forblir på, resten settes på pause.}}",
+    "source": "14f582017f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.wallpaperHides": {
+    "text": "{count, plural, one {Bakgrunnen på {name} blir skjult.} other {Bakgrunnene dine blir skjult.}}",
+    "source": "bf3c6ab5b7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.whichTablet": {
+    "text": "Hvilket nettbrett forblir på?",
+    "source": "985a38bc20",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.dashboardsStay": {
+    "text": "{count, plural, one {Dashbordet ditt blir} =2 {Begge dashbordene blir} other {Alle # dashbordene blir}}",
+    "source": "fd5365d264",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.dashboardsStayText": {
+    "text": "Free har plass til {limit}.",
+    "source": "e731d647fb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlan": {
+    "text": "Plantegningen din vises flatt, ikke i 3D",
+    "source": "80245334d7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlanText": {
+    "text": "Alt du har tegnet og plassert, blir.",
+    "source": "169efe5008",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlans": {
+    "text": "Én av de {count} plantegningene dine blir, flat",
+    "source": "1ad68af081",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlansText": {
+    "text": "Det er den eldste. De andre beholdes og åpnes igjen med Pro.",
+    "source": "c5c10292ad",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.homeyTiles": {
+    "text": "Homey Flows slutter å endre flisene dine",
+    "source": "734551b259",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.homeyTilesText": {
+    "text": "Flisene blir på dashbordene dine og virker igjen med Pro.",
+    "source": "fa32370c3d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.links": {
+    "text": "Én av de {count} delingslenkene dine forblir på",
+    "source": "f037fd6d37",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.linksText": {
+    "text": "Det er den som sist ble brukt. De andre er på pause til du har Pro.",
+    "source": "7c7a77ab9d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpaper": {
+    "text": "Bakgrunnen på {name} er skjult",
+    "source": "0e7a406b9f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpaperText": {
+    "text": "Ingenting slettes. Den vises igjen med Pro.",
+    "source": "23c1c37a6f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpapers": {
+    "text": "Bakgrunnene på {count} dashbord er skjult",
+    "source": "ba5ff4296d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.chooseLink": {
+    "text": "Velg hva som blir, eller behold Pro:",
+    "source": "11c9602d71",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.comesBack": {
+    "text": "Med Pro kommer alt tilbake som det var.",
+    "source": "49e957c462",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.dashboards": {
+    "text": "{kept} av dine {total} dashbord blir. De andre er på pause.",
+    "source": "81b2724c0a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.different": {
+    "text": "Dette er annerledes for deg på Free:",
+    "source": "f691904fae",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endedBody": {
+    "text": "Prøveperioden din med Pro sluttet {date}, så du er på Free. Ingenting ble slettet.",
+    "source": "2dc9f95a95",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endedSubject": {
+    "text": "Du er på Free nå",
+    "source": "09b6909345",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endingBody": {
+    "text": "Dine {days} dager med Pro slutter {date}. Etter det er du på Free. Ingenting slettes, og du betaler ingenting.",
+    "source": "2853012c3d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endingSubject": {
+    "text": "Prøveperioden din med Pro slutter {date}",
+    "source": "183856ab7f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.fits": {
+    "text": "Alt du har laget, får plass i Free, så alt blir.",
+    "source": "dec471ab46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.floorPlan": {
+    "text": "Plantegningen din vises flatt, ikke i 3D.",
+    "source": "a1ee09c59f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.floorPlans": {
+    "text": "Én av de {count} plantegningene dine blir, flat. De andre beholdes og åpnes igjen med Pro.",
+    "source": "c3fc4e3056",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.homeyTiles": {
+    "text": "Homey Flows endrer ikke flisene dine.",
+    "source": "d3de8e8dae",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.homeys": {
+    "text": "Én av dine {total} Homey-er forblir tilkoblet. De andre er på pause.",
+    "source": "21ea33f3e8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.links": {
+    "text": "Én av de {count} delingslenkene dine virker. De andre er på pause.",
+    "source": "690e1fec1e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.people": {
+    "text": "{count, plural, one {Én person du deler Homey med, kan ikke bruke den her.} other {# personer du deler Homey med, kan ikke bruke den her.}}",
+    "source": "0e74a28d93",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.planLink": {
+    "text": "Se abonnementet ditt:",
+    "source": "ef565915ec",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.recordings": {
+    "text": "{limit} av dine {total} registrerte måleverdier fortsetter. De andre er på pause.",
+    "source": "291ba3f943",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.tablets": {
+    "text": "{others, plural, one {{name} forblir på. Det andre nettbrettet ditt er på pause.} other {{name} forblir på. De # andre nettbrettene dine er på pause.}}",
+    "source": "ecb2c188b5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.wallpaper": {
+    "text": "Bakgrunnen på {name} er skjult.",
+    "source": "846986b257",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.wallpapers": {
+    "text": "Bakgrunnene på {count} dashbord er skjult.",
+    "source": "daf16b04cf",
     "by": "ai",
     "reviewed": false
   },

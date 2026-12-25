@@ -3479,6 +3479,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.keepChoices.shows": {
+    "text": "Toont {name}",
+    "source": "baa8d123fa",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.keepChoices.today": {
     "text": "Vandaag geopend",
     "source": "69f7782b2a",
@@ -4619,6 +4625,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.keepScreenFailed": {
+    "text": "Kon niet opslaan welke tablet aan blijft",
+    "source": "a518f6a6e6",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.loadFailed": {
     "text": "Jouw account kon niet worden geladen",
     "source": "0e16889cb9",
@@ -4712,6 +4724,12 @@
   "account.page.proKeepsGoing": {
     "text": "Pro loopt door",
     "source": "b826ed675c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.screenStays": {
+    "text": "{name} blijft aan",
+    "source": "5af16c0cdf",
     "by": "ai",
     "reviewed": false
   },
@@ -6482,6 +6500,12 @@
   "account.planDialogs.switchTitle": {
     "text": "{interval, select, year {Overstappen op jaarlijks?} other {Overstappen op maandelijks?}}",
     "source": "22181b7e84",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plans.creditsOncePaid": {
+    "text": "{start} als begin, {more} zodra je betaalt",
+    "source": "6b227dfbd3",
     "by": "ai",
     "reviewed": false
   },
@@ -8546,6 +8570,384 @@
   "account.tiledashAi.unchecked": {
     "text": "Kon {provider} niet bereiken om de sleutel te controleren. Probeer het zo opnieuw.",
     "source": "9b140bd325",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.changed": {
+    "text": "Wat er op Free is veranderd",
+    "source": "e07f458bd2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.changesOn": {
+    "text": "Wat er verandert op {date}",
+    "source": "54bf0b44ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.chooseStays": {
+    "text": "Kies wat blijft",
+    "source": "3bf206230c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.close": {
+    "text": "Sluiten",
+    "source": "7d9eb7acb1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dashboardsPause": {
+    "text": "{count, plural, one {Een van jouw dashboards pauzeert.} other {# van jouw dashboards pauzeren.}}",
+    "source": "3c5d07ffc0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dashboardsPaused": {
+    "text": "{count, plural, one {Eén dashboard is gepauzeerd.} other {# dashboards zijn gepauzeerd.}}",
+    "source": "a9fc562255",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.daysLeft": {
+    "text": "{count, plural, one {Jouw proefperiode · nog # dag} other {Jouw proefperiode · nog # dagen}}",
+    "source": "7a9f06fd56",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dialogLead": {
+    "text": "Er wordt niets verwijderd. Met Pro blijft alles zoals het nu is.",
+    "source": "8e1bb90830",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dialogLeadEnded": {
+    "text": "Er wordt niets verwijderd. Met Pro komt alles terug zoals het was.",
+    "source": "30063f374e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.endedOn": {
+    "text": "<b>Jouw proefperiode is op {date} afgelopen.</b> Er is niets verwijderd. Wat gepauzeerd is, komt terug zoals het was als je Pro neemt.",
+    "source": "c840772aac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.endsOn": {
+    "text": "<b>Jouw proefperiode van Pro eindigt op {date}.</b>",
+    "source": "87509ca0f4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.everythingUntil": {
+    "text": "<b>Je hebt alles van Pro tot {date}.</b> Daarna zit je op Free. Er wordt niets verwijderd en je betaalt niets, tenzij je Pro kiest.",
+    "source": "6672ecd511",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.fits": {
+    "text": "Alles wat je maakte past in Free, dus alles blijft.",
+    "source": "dec471ab46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.getBack": {
+    "text": "Pro terughalen",
+    "source": "e73ae5872a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.keepPro": {
+    "text": "Pro houden",
+    "source": "91328b86b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.onFree": {
+    "text": "<b>Je zit nu op Free.</b> Er is niets verwijderd.",
+    "source": "40fc02e962",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.oneTablet": {
+    "text": "Free heeft er één. De andere {others, plural, one {blijft} other {blijven}} gepauzeerd tot je Pro hebt.",
+    "source": "7f6fa53764",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.paused": {
+    "text": "Gepauzeerd",
+    "source": "e159b06187",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.payLater": {
+    "text": "Je betaalt vandaag niets. Jouw eerste betaling is op {date}.",
+    "source": "93a8827b91",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.proUntil": {
+    "text": "<b>Je hebt alles van Pro tot {date}.</b> Daarna zit je op Free. Er wordt niets verwijderd.",
+    "source": "c40f73c5a2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.putAway": {
+    "text": "Wegdoen",
+    "source": "2ae913d6d3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.saveChoice": {
+    "text": "Mijn keuze opslaan",
+    "source": "d242a3a5ec",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.seeChanged": {
+    "text": "Bekijk wat er veranderde",
+    "source": "e26ab44421",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.somePauses": {
+    "text": "Een deel van wat je gebruikt, hoort bij Pro.",
+    "source": "0fb1f02b4a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.staying": {
+    "text": "<b>Je blijft op Pro.</b> Jouw eerste betaling is op {date}: {price}. Zeg je daarvoor op, dan betaal je niets.",
+    "source": "19fd14fd6f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.stays": {
+    "text": "Blijft",
+    "source": "cd797aae8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.tabletPaused": {
+    "text": "{count, plural, one {{name} is gepauzeerd.} other {# tablets zijn gepauzeerd.}}",
+    "source": "addded3a17",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.tabletsPause": {
+    "text": "{count, plural, =2 {Een van jouw twee tablets pauzeert dan.} other {Een van jouw # tablets blijft aan, de rest pauzeert.}}",
+    "source": "14f582017f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.wallpaperHides": {
+    "text": "{count, plural, one {De achtergrond van {name} wordt verborgen.} other {Jouw achtergronden worden verborgen.}}",
+    "source": "bf3c6ab5b7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.whichTablet": {
+    "text": "Welke tablet blijft aan?",
+    "source": "985a38bc20",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.dashboardsStay": {
+    "text": "{count, plural, one {Jouw dashboard blijft} =2 {Beide dashboards blijven} other {Alle # dashboards blijven}}",
+    "source": "fd5365d264",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.dashboardsStayText": {
+    "text": "Free heeft plaats voor {limit}.",
+    "source": "e731d647fb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlan": {
+    "text": "Jouw plattegrond is plat te zien, niet in 3D",
+    "source": "80245334d7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlanText": {
+    "text": "Alles wat je tekende en plaatste blijft.",
+    "source": "169efe5008",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlans": {
+    "text": "Een van jouw {count} plattegronden blijft, plat",
+    "source": "1ad68af081",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlansText": {
+    "text": "Dat is de oudste. De andere blijven bewaard en gaan met Pro weer open.",
+    "source": "c5c10292ad",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.homeyTiles": {
+    "text": "Homey Flows veranderen jouw tegels niet meer",
+    "source": "734551b259",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.homeyTilesText": {
+    "text": "De tegels blijven op jouw dashboards en werken weer met Pro.",
+    "source": "fa32370c3d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.links": {
+    "text": "Een van jouw {count} deellinks blijft aan",
+    "source": "f037fd6d37",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.linksText": {
+    "text": "Dat is de laatst gebruikte. De andere pauzeren tot je Pro hebt.",
+    "source": "7c7a77ab9d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpaper": {
+    "text": "De achtergrond van {name} is verborgen",
+    "source": "0e7a406b9f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpaperText": {
+    "text": "Er wordt niets verwijderd. Met Pro zie je hem weer.",
+    "source": "23c1c37a6f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpapers": {
+    "text": "De achtergronden van {count} dashboards zijn verborgen",
+    "source": "ba5ff4296d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.chooseLink": {
+    "text": "Kies wat blijft, of houd Pro:",
+    "source": "11c9602d71",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.comesBack": {
+    "text": "Met Pro komt alles terug zoals het was.",
+    "source": "49e957c462",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.dashboards": {
+    "text": "{kept} van jouw {total} dashboards blijven. De andere zijn gepauzeerd.",
+    "source": "81b2724c0a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.different": {
+    "text": "Wat er voor jou anders is op Free:",
+    "source": "f691904fae",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endedBody": {
+    "text": "Jouw proefperiode van Pro is op {date} afgelopen, dus je zit op Free. Er is niets verwijderd.",
+    "source": "2dc9f95a95",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endedSubject": {
+    "text": "Je zit nu op Free",
+    "source": "09b6909345",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endingBody": {
+    "text": "Jouw {days} dagen Pro eindigen op {date}. Daarna zit je op Free. Er wordt niets verwijderd en je betaalt niets.",
+    "source": "2853012c3d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endingSubject": {
+    "text": "Jouw proefperiode van Pro eindigt op {date}",
+    "source": "183856ab7f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.fits": {
+    "text": "Alles wat je maakte past in Free, dus alles blijft.",
+    "source": "dec471ab46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.floorPlan": {
+    "text": "Jouw plattegrond is plat te zien, niet in 3D.",
+    "source": "a1ee09c59f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.floorPlans": {
+    "text": "Een van jouw {count} plattegronden blijft, plat. De andere blijven bewaard en gaan met Pro weer open.",
+    "source": "c3fc4e3056",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.homeyTiles": {
+    "text": "Homey Flows veranderen jouw tegels niet.",
+    "source": "d3de8e8dae",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.homeys": {
+    "text": "Een van jouw {total} Homeys blijft verbonden. De andere zijn gepauzeerd.",
+    "source": "21ea33f3e8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.links": {
+    "text": "Een van jouw {count} deellinks werkt. De andere zijn gepauzeerd.",
+    "source": "690e1fec1e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.people": {
+    "text": "{count, plural, one {Eén persoon met wie je jouw Homey deelt, kan hem hier niet gebruiken.} other {# mensen met wie je jouw Homey deelt, kunnen hem hier niet gebruiken.}}",
+    "source": "0e74a28d93",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.planLink": {
+    "text": "Bekijk jouw plan:",
+    "source": "ef565915ec",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.recordings": {
+    "text": "{limit} van jouw {total} vastgelegde meetwaarden lopen door. De andere zijn gepauzeerd.",
+    "source": "291ba3f943",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.tablets": {
+    "text": "{others, plural, one {{name} blijft aan. Jouw andere tablet is gepauzeerd.} other {{name} blijft aan. Jouw # andere tablets zijn gepauzeerd.}}",
+    "source": "ecb2c188b5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.wallpaper": {
+    "text": "De achtergrond van {name} is verborgen.",
+    "source": "846986b257",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.wallpapers": {
+    "text": "De achtergronden van {count} dashboards zijn verborgen.",
+    "source": "daf16b04cf",
     "by": "ai",
     "reviewed": false
   },

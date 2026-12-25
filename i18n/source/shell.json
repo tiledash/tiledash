@@ -1577,6 +1577,15 @@
     "maxLength": 40,
     "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
   },
+  "shell.sidebar.trialDays": {
+    "en": "{count, plural, one {# day of Pro} other {# days of Pro}}",
+    "context": "Small line under the person's name at the foot of the sidebar during the 14 days of Pro a new account gets: how many days are left. \"Pro\" is the name of the plan and stays.",
+    "params": {
+      "count": "How many days are left, 1 to 14."
+    },
+    "maxLength": 22,
+    "file": "packages/ui-kit/src/patterns/sidebar/sidebar.messages.ts"
+  },
   "shell.storeOrigin.builtin": {
     "en": "{title} (built into Tiledash)",
     "context": "The first item of the line when it is one that comes with Tiledash.",
@@ -2106,6 +2115,15 @@
   "shell.tour.questionLead": {
     "en": "So we can suggest the right first steps. You can use it everywhere either way.",
     "context": "Text under that question.",
+    "maxLength": 120,
+    "file": "packages/ui-kit/src/patterns/tour/messages.ts"
+  },
+  "shell.tour.questionPro": {
+    "en": "<b>You have Pro until {date}.</b> No card needed. After that you’re on Free.",
+    "context": "Line in the first window a new account sees: it starts with 14 days of the paid plan. The first sentence is bold. Pro and Free are the names of the plans and stay.",
+    "params": {
+      "date": "A date, such as \"7 January 2027\"."
+    },
     "maxLength": 120,
     "file": "packages/ui-kit/src/patterns/tour/messages.ts"
   },

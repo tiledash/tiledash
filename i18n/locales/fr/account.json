@@ -3479,6 +3479,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.keepChoices.shows": {
+    "text": "Affiche {name}",
+    "source": "baa8d123fa",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.keepChoices.today": {
     "text": "Ouvert aujourd’hui",
     "source": "69f7782b2a",
@@ -4619,6 +4625,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.page.keepScreenFailed": {
+    "text": "Impossible d’enregistrer la tablette qui reste active",
+    "source": "a518f6a6e6",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.page.loadFailed": {
     "text": "Impossible de charger votre compte",
     "source": "0e16889cb9",
@@ -4712,6 +4724,12 @@
   "account.page.proKeepsGoing": {
     "text": "Pro continue",
     "source": "b826ed675c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.page.screenStays": {
+    "text": "{name} reste active",
+    "source": "5af16c0cdf",
     "by": "ai",
     "reviewed": false
   },
@@ -6482,6 +6500,12 @@
   "account.planDialogs.switchTitle": {
     "text": "{interval, select, year {Passer au paiement annuel ?} other {Passer au paiement mensuel ?}}",
     "source": "22181b7e84",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plans.creditsOncePaid": {
+    "text": "{start} au départ, {more} dès que vous payez",
+    "source": "6b227dfbd3",
     "by": "ai",
     "reviewed": false
   },
@@ -8546,6 +8570,384 @@
   "account.tiledashAi.unchecked": {
     "text": "Impossible de joindre {provider} pour vérifier la clé. Réessayez dans une minute.",
     "source": "9b140bd325",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.changed": {
+    "text": "Ce qui a changé avec Free",
+    "source": "e07f458bd2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.changesOn": {
+    "text": "Ce qui change le {date}",
+    "source": "54bf0b44ee",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.chooseStays": {
+    "text": "Choisir ce qui reste",
+    "source": "3bf206230c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.close": {
+    "text": "Fermer",
+    "source": "7d9eb7acb1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dashboardsPause": {
+    "text": "{count, plural, one {Un de vos tableaux de bord sera en pause.} other {# de vos tableaux de bord seront en pause.}}",
+    "source": "3c5d07ffc0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dashboardsPaused": {
+    "text": "{count, plural, one {Un tableau de bord est en pause.} other {# tableaux de bord sont en pause.}}",
+    "source": "a9fc562255",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.daysLeft": {
+    "text": "{count, plural, one {Votre essai · # jour restant} other {Votre essai · # jours restants}}",
+    "source": "7a9f06fd56",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dialogLead": {
+    "text": "Rien n’est supprimé. Avec Pro, tout reste comme maintenant.",
+    "source": "8e1bb90830",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.dialogLeadEnded": {
+    "text": "Rien n’est supprimé. Avec Pro, tout revient comme avant.",
+    "source": "30063f374e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.endedOn": {
+    "text": "<b>Votre essai a pris fin le {date}.</b> Rien n’a été supprimé. Ce qui est en pause revient comme avant avec Pro.",
+    "source": "c840772aac",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.endsOn": {
+    "text": "<b>Votre essai de Pro se termine le {date}.</b>",
+    "source": "87509ca0f4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.everythingUntil": {
+    "text": "<b>Vous avez tout Pro jusqu’au {date}.</b> Ensuite, vous passez à Free. Rien n’est supprimé ni facturé, sauf si vous choisissez Pro.",
+    "source": "6672ecd511",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.fits": {
+    "text": "Tout ce que vous avez créé tient dans Free : tout reste.",
+    "source": "dec471ab46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.getBack": {
+    "text": "Retrouver Pro",
+    "source": "e73ae5872a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.keepPro": {
+    "text": "Garder Pro",
+    "source": "91328b86b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.onFree": {
+    "text": "<b>Vous êtes maintenant sur Free.</b> Rien n’a été supprimé.",
+    "source": "40fc02e962",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.oneTablet": {
+    "text": "Free en a une. {others, plural, one {L’autre reste} other {Les autres restent}} en pause jusqu’à Pro.",
+    "source": "7f6fa53764",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.paused": {
+    "text": "En pause",
+    "source": "e159b06187",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.payLater": {
+    "text": "Vous ne payez rien aujourd’hui. Votre premier paiement aura lieu le {date}.",
+    "source": "93a8827b91",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.proUntil": {
+    "text": "<b>Vous avez tout Pro jusqu’au {date}.</b> Ensuite, vous passez à Free. Rien n’est supprimé.",
+    "source": "c40f73c5a2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.putAway": {
+    "text": "Masquer",
+    "source": "2ae913d6d3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.saveChoice": {
+    "text": "Enregistrer mon choix",
+    "source": "d242a3a5ec",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.seeChanged": {
+    "text": "Voir les changements",
+    "source": "e26ab44421",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.somePauses": {
+    "text": "Une partie de ce que vous utilisez fait partie de Pro.",
+    "source": "0fb1f02b4a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.staying": {
+    "text": "<b>Vous restez sur Pro.</b> Votre premier paiement aura lieu le {date} : {price}. Résiliez avant et vous ne payez rien.",
+    "source": "19fd14fd6f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.stays": {
+    "text": "Reste",
+    "source": "cd797aae8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.tabletPaused": {
+    "text": "{count, plural, one {{name} est en pause.} other {# tablettes sont en pause.}}",
+    "source": "addded3a17",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.tabletsPause": {
+    "text": "{count, plural, =2 {L’une de vos deux tablettes sera en pause.} other {Une de vos # tablettes reste active, pas les autres.}}",
+    "source": "14f582017f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.wallpaperHides": {
+    "text": "{count, plural, one {Le fond d’écran de {name} sera masqué.} other {Vos fonds d’écran seront masqués.}}",
+    "source": "bf3c6ab5b7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trial.whichTablet": {
+    "text": "Quelle tablette reste active ?",
+    "source": "985a38bc20",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.dashboardsStay": {
+    "text": "{count, plural, one {Votre tableau de bord reste} =2 {Les deux restent} other {Les # restent}}",
+    "source": "fd5365d264",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.dashboardsStayText": {
+    "text": "Free en accepte {limit}.",
+    "source": "e731d647fb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlan": {
+    "text": "Votre plan d’étage s’affiche à plat, pas en 3D",
+    "source": "80245334d7",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlanText": {
+    "text": "Tout ce que vous avez dessiné et placé reste.",
+    "source": "169efe5008",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlans": {
+    "text": "Un de vos {count} plans d’étage reste, à plat",
+    "source": "1ad68af081",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.floorPlansText": {
+    "text": "C’est le plus ancien. Les autres sont conservés et s’ouvrent à nouveau avec Pro.",
+    "source": "c5c10292ad",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.homeyTiles": {
+    "text": "Les Flows Homey ne changent plus vos tuiles",
+    "source": "734551b259",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.homeyTilesText": {
+    "text": "Les tuiles restent sur vos tableaux de bord et refonctionnent avec Pro.",
+    "source": "fa32370c3d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.links": {
+    "text": "Un de vos {count} liens de partage reste actif",
+    "source": "f037fd6d37",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.linksText": {
+    "text": "C’est le dernier utilisé. Les autres sont en pause jusqu’à Pro.",
+    "source": "7c7a77ab9d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpaper": {
+    "text": "Le fond d’écran de {name} est masqué",
+    "source": "0e7a406b9f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpaperText": {
+    "text": "Rien n’est supprimé. Il réapparaît avec Pro.",
+    "source": "23c1c37a6f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialLines.wallpapers": {
+    "text": "Les fonds d’écran de {count} tableaux de bord sont masqués",
+    "source": "ba5ff4296d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.chooseLink": {
+    "text": "Choisissez ce qui reste, ou gardez Pro :",
+    "source": "11c9602d71",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.comesBack": {
+    "text": "Avec Pro, tout revient comme avant.",
+    "source": "49e957c462",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.dashboards": {
+    "text": "{kept} de vos {total} tableaux de bord restent. Les autres sont en pause.",
+    "source": "81b2724c0a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.different": {
+    "text": "Ce qui est différent pour vous avec Free :",
+    "source": "f691904fae",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endedBody": {
+    "text": "Votre essai de Pro a pris fin le {date} : vous êtes sur Free. Rien n’a été supprimé.",
+    "source": "2dc9f95a95",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endedSubject": {
+    "text": "Vous êtes maintenant sur Free",
+    "source": "09b6909345",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endingBody": {
+    "text": "Vos {days} jours de Pro se terminent le {date}. Ensuite, vous passez à Free. Rien n’est supprimé ni facturé.",
+    "source": "2853012c3d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.endingSubject": {
+    "text": "Votre essai de Pro se termine le {date}",
+    "source": "183856ab7f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.fits": {
+    "text": "Tout ce que vous avez créé tient dans Free : tout reste.",
+    "source": "dec471ab46",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.floorPlan": {
+    "text": "Votre plan d’étage s’affiche à plat, pas en 3D.",
+    "source": "a1ee09c59f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.floorPlans": {
+    "text": "Un de vos {count} plans d’étage reste, à plat. Les autres sont conservés et s’ouvrent à nouveau avec Pro.",
+    "source": "c3fc4e3056",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.homeyTiles": {
+    "text": "Les Flows Homey ne changent pas vos tuiles.",
+    "source": "d3de8e8dae",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.homeys": {
+    "text": "Un de vos {total} Homey reste connecté. Les autres sont en pause.",
+    "source": "21ea33f3e8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.links": {
+    "text": "Un de vos {count} liens de partage fonctionne. Les autres sont en pause.",
+    "source": "690e1fec1e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.people": {
+    "text": "{count, plural, one {Une personne avec qui vous partagez votre Homey ne peut pas l’utiliser ici.} other {# personnes avec qui vous partagez votre Homey ne peuvent pas l’utiliser ici.}}",
+    "source": "0e74a28d93",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.planLink": {
+    "text": "Voir votre forfait :",
+    "source": "ef565915ec",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.recordings": {
+    "text": "{limit} de vos {total} mesures enregistrées continuent. Les autres sont en pause.",
+    "source": "291ba3f943",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.tablets": {
+    "text": "{others, plural, one {{name} reste active. Votre autre tablette est en pause.} other {{name} reste active. Vos # autres tablettes sont en pause.}}",
+    "source": "ecb2c188b5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.wallpaper": {
+    "text": "Le fond d’écran de {name} est masqué.",
+    "source": "846986b257",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.trialMail.wallpapers": {
+    "text": "Les fonds d’écran de {count} tableaux de bord sont masqués.",
+    "source": "daf16b04cf",
     "by": "ai",
     "reviewed": false
   },
