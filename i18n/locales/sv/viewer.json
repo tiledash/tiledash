@@ -60,8 +60,8 @@
     "reviewed": false
   },
   "viewer.actions.flowFailed": {
-    "text": "Det gick inte att starta ”{name}”",
-    "source": "809bd3838b",
+    "text": "{name} startade inte",
+    "source": "1bdaa1366f",
     "by": "ai",
     "reviewed": false
   },
@@ -78,8 +78,14 @@
     "reviewed": false
   },
   "viewer.actions.flowStarted": {
-    "text": "Startade ”{name}”",
-    "source": "478ddb4b72",
+    "text": "{name} har startat",
+    "source": "b705f7f13d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.flowStarting": {
+    "text": "Startar {name}…",
+    "source": "7cdbc088ad",
     "by": "ai",
     "reviewed": false
   },
@@ -126,8 +132,8 @@
     "reviewed": false
   },
   "viewer.actions.moodFailed": {
-    "text": "Det gick inte att ställa in ”{name}”",
-    "source": "1c796ba3ee",
+    "text": "Det gick inte att ställa in {name}",
+    "source": "2c26c1abed",
     "by": "ai",
     "reviewed": false
   },
@@ -138,8 +144,14 @@
     "reviewed": false
   },
   "viewer.actions.moodSet": {
-    "text": "Stämningen ”{name}” är inställd",
-    "source": "264eeaf91c",
+    "text": "Stämningen {name} är aktiv",
+    "source": "ee4e6cbd73",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.moodSetting": {
+    "text": "Ställer in stämningen {name}…",
+    "source": "140a1d8757",
     "by": "ai",
     "reviewed": false
   },
@@ -236,6 +248,12 @@
   "viewer.actions.stepNotNumber": {
     "text": "Steget måste vara ett tal",
     "source": "cbb50d59b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.tryAgain": {
+    "text": "Försök igen",
+    "source": "d8b8392e2c",
     "by": "ai",
     "reviewed": false
   },
@@ -362,6 +380,84 @@
   "viewer.alertActions.openDevice": {
     "text": "Öppna enhet",
     "source": "021a82bd48",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pause": {
+    "text": "Pausa…",
+    "source": "21c6ad21f2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseBack": {
+    "text": "Tillbaka",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseDay": {
+    "text": "Pausa i 1 dag",
+    "source": "ec6e29c746",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseFailed": {
+    "text": "Det gick inte att pausa larmen.",
+    "source": "f5c27c86c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseHour": {
+    "text": "Pausa i 1 timme",
+    "source": "2a7fc1163e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseTenMinutes": {
+    "text": "Pausa i 10 minuter",
+    "source": "63fbc814ab",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.paused": {
+    "text": "{name} är pausad",
+    "source": "ecebb06609",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pausedText": {
+    "text": "Inga larm på någon skärm eller telefon förrän {time}.",
+    "source": "05af337930",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinDay": {
+    "text": "Pausa {name} i 1 dag",
+    "source": "f1eb62f20d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinHour": {
+    "text": "Pausa {name} i 1 timme",
+    "source": "fc18bc25b1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinTenMinutes": {
+    "text": "Pausa {name} i 10 minuter",
+    "source": "effda5868d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resume": {
+    "text": "Återuppta",
+    "source": "d640c7421d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resumeFailed": {
+    "text": "Det gick inte att återuppta larmen.",
+    "source": "53c80eca52",
     "by": "ai",
     "reviewed": false
   },

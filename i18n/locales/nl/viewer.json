@@ -60,8 +60,8 @@
     "reviewed": false
   },
   "viewer.actions.flowFailed": {
-    "text": "“{name}” kon niet worden gestart",
-    "source": "809bd3838b",
+    "text": "{name} is niet gestart",
+    "source": "1bdaa1366f",
     "by": "ai",
     "reviewed": false
   },
@@ -78,8 +78,14 @@
     "reviewed": false
   },
   "viewer.actions.flowStarted": {
-    "text": "“{name}” gestart",
-    "source": "478ddb4b72",
+    "text": "{name} is gestart",
+    "source": "b705f7f13d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.flowStarting": {
+    "text": "{name} starten…",
+    "source": "7cdbc088ad",
     "by": "ai",
     "reviewed": false
   },
@@ -126,8 +132,8 @@
     "reviewed": false
   },
   "viewer.actions.moodFailed": {
-    "text": "“{name}” kon niet worden ingesteld",
-    "source": "1c796ba3ee",
+    "text": "{name} is niet ingesteld",
+    "source": "2c26c1abed",
     "by": "ai",
     "reviewed": false
   },
@@ -138,8 +144,14 @@
     "reviewed": false
   },
   "viewer.actions.moodSet": {
-    "text": "Sfeer “{name}” ingesteld",
-    "source": "264eeaf91c",
+    "text": "{name} is ingesteld",
+    "source": "ee4e6cbd73",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.moodSetting": {
+    "text": "{name} instellen…",
+    "source": "140a1d8757",
     "by": "ai",
     "reviewed": false
   },
@@ -236,6 +248,12 @@
   "viewer.actions.stepNotNumber": {
     "text": "De stap moet een getal zijn",
     "source": "cbb50d59b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.tryAgain": {
+    "text": "Opnieuw proberen",
+    "source": "d8b8392e2c",
     "by": "ai",
     "reviewed": false
   },
@@ -362,6 +380,84 @@
   "viewer.alertActions.openDevice": {
     "text": "Apparaat openen",
     "source": "021a82bd48",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pause": {
+    "text": "Pauzeren…",
+    "source": "21c6ad21f2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseBack": {
+    "text": "Terug",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseDay": {
+    "text": "1 dag pauzeren",
+    "source": "ec6e29c746",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseFailed": {
+    "text": "De meldingen konden niet worden gepauzeerd.",
+    "source": "f5c27c86c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseHour": {
+    "text": "1 uur pauzeren",
+    "source": "2a7fc1163e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseTenMinutes": {
+    "text": "10 minuten pauzeren",
+    "source": "63fbc814ab",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.paused": {
+    "text": "{name} is gepauzeerd",
+    "source": "ecebb06609",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pausedText": {
+    "text": "Geen meldingen tot {time}, op elk scherm en elke telefoon.",
+    "source": "05af337930",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinDay": {
+    "text": "{name} pauzeren voor 1 dag",
+    "source": "f1eb62f20d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinHour": {
+    "text": "{name} pauzeren voor 1 uur",
+    "source": "fc18bc25b1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinTenMinutes": {
+    "text": "{name} pauzeren voor 10 minuten",
+    "source": "effda5868d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resume": {
+    "text": "Hervatten",
+    "source": "d640c7421d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resumeFailed": {
+    "text": "De meldingen konden niet worden hervat.",
+    "source": "53c80eca52",
     "by": "ai",
     "reviewed": false
   },

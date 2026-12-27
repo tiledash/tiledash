@@ -168,6 +168,24 @@
     "maxLength": 100,
     "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
   },
+  "editor.appTap.androidUrl": {
+    "en": "Its address, for a browser",
+    "context": "Label of the field holding an Android app’s own address (a URL scheme like spotify:). It is used when the dashboard is open in a web browser such as Chrome.",
+    "maxLength": 36,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.androidUrlHint": {
+    "en": "Chrome opens an app only by its own address, like spotify:. Without one it goes to the Play Store. Fully Kiosk Browser needs only the app above.",
+    "context": "Hint under the address field for an Android app. \"The app above\" is the field with the app’s package name. \"Chrome\", \"Play Store\" and \"Fully Kiosk Browser\" are product names.",
+    "maxLength": 190,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.androidUrlInvalid": {
+    "en": "Enter the app’s address, like spotify:",
+    "context": "Error under the Android app’s address field when it isn’t an address.",
+    "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
   "editor.appTap.elsewhere": {
     "en": "Also elsewhere",
     "context": "Title of a folded section: what the tap opens on other devices, such as a computer.",
@@ -3112,6 +3130,48 @@
     "maxLength": 90,
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
+  "editor.dashboardSettings.flowFailures": {
+    "en": "Only if it fails",
+    "context": "Choice under \"When a Flow starts\": nothing shows when it works. Kept short.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
+  },
+  "editor.dashboardSettings.flowFailuresHint": {
+    "en": "Nothing shows when it works. If it fails, you get a message.",
+    "context": "Hint while \"Only if it fails\" is chosen.",
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
+  },
+  "editor.dashboardSettings.flowFeedback": {
+    "en": "When a Flow starts",
+    "context": "Label in the General tab: where a tap that starts a flow (an automation of the Homey), or sets a mood, shows that it is starting and has started.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
+  },
+  "editor.dashboardSettings.flowInMessage": {
+    "en": "In a message",
+    "context": "Choice under \"When a Flow starts\": in a small message in the corner. Kept short.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
+  },
+  "editor.dashboardSettings.flowInMessageHint": {
+    "en": "A message shows that it is starting, and when it has started.",
+    "context": "Hint while \"In a message\" is chosen.",
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
+  },
+  "editor.dashboardSettings.flowOnTile": {
+    "en": "On the tile",
+    "context": "Choice under \"When a Flow starts\": on the tile that was tapped. Kept short.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
+  },
+  "editor.dashboardSettings.flowOnTileHint": {
+    "en": "The tile you tapped shows it. If it fails, you also get a message.",
+    "context": "Hint while \"On the tile\" is chosen.",
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
+  },
   "editor.dashboardSettings.followsTheme": {
     "en": "Follows your theme: {gap} px.",
     "context": "Line under the spacing cards while the dashboard uses its theme’s spacing. px is pixels.",
@@ -3765,6 +3825,76 @@
     "context": "Reason shown in small warning text under a picked device that no longer fits the tile, when no more specific reason is known: the device changed so it is not the kind of device the tile needs any more.",
     "maxLength": 70,
     "file": "packages/ui/src/dashboard/devicesPicker.messages.ts"
+  },
+  "editor.discardChanges.backAt": {
+    "en": "{name} is back as it was at {time}.",
+    "context": "Text of that message: the dashboard is as it was when editing started.",
+    "params": {
+      "name": "The dashboard’s name. Not translated.",
+      "time": "The time editing started, such as 14:32."
+    },
+    "maxLength": 90,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.discardAll": {
+    "en": "Discard all changes",
+    "context": "Button in that question: discards the person’s changes and the others too.",
+    "maxLength": 32,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.discarded": {
+    "en": "Changes discarded",
+    "context": "Title of the message (toast) after the person discarded what they changed.",
+    "maxLength": 40,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.elsewhereText": {
+    "en": "Since you started editing at {time}, this dashboard was changed in another tab or by an assistant. Discarding puts it back to {time}, so those changes go too. You can undo it.",
+    "context": "Text of that question.",
+    "params": {
+      "time": "The time editing started, such as 14:32."
+    },
+    "maxLength": 260,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.elsewhereTitle": {
+    "en": "{name} was also changed elsewhere",
+    "context": "Title of the question asked before discarding when the dashboard was also changed in another tab or by an assistant while the person was editing.",
+    "params": {
+      "name": "The dashboard’s name. Not translated."
+    },
+    "maxLength": 90,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.failed": {
+    "en": "Couldn’t discard your changes.",
+    "context": "Red message (toast) when discarding failed; the dashboard is as it was before.",
+    "maxLength": 60,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.keepEditing": {
+    "en": "Keep editing",
+    "context": "Button in that question: nothing is discarded and editing goes on.",
+    "maxLength": 28,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.undo": {
+    "en": "Undo",
+    "context": "Button in that message: brings the discarded changes back.",
+    "maxLength": 20,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.undoFailed": {
+    "en": "Couldn’t bring your changes back. They are in History.",
+    "context": "Red message (toast) when Undo failed. \"History\" is the item in the dashboard’s menu that lists its earlier versions.",
+    "maxLength": 90,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
+  },
+  "editor.discardChanges.undone": {
+    "en": "Your changes are back",
+    "context": "Message (toast) after Undo brought the discarded changes back.",
+    "maxLength": 50,
+    "file": "apps/web/src/dashboards/useDiscardChanges.messages.ts"
   },
   "editor.docks.describe": {
     "en": "{selected, select, yes {{label}, selected.} other {{label}.}} Docked {edge, select, top {at the top} bottom {at the bottom} left {on the left} other {on the right}}.",
@@ -7579,6 +7709,12 @@
     "en": "Close",
     "context": "Label of the close (×) button on the sheet with the screen size and hidden tiles.",
     "maxLength": 20,
+    "file": "packages/ui/src/dashboard/HdEditBar.messages.ts"
+  },
+  "editor.phoneEditBar.discard": {
+    "en": "Discard changes",
+    "context": "Button in the edit bar (on a phone and tablet the last item of its More menu), shown once something changed. It puts the dashboard back as it was when editing started and stops editing; a message then offers Undo.",
+    "maxLength": 24,
     "file": "packages/ui/src/dashboard/HdEditBar.messages.ts"
   },
   "editor.phoneEditBar.editing": {

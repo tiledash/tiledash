@@ -60,8 +60,8 @@
     "reviewed": false
   },
   "viewer.actions.flowFailed": {
-    "text": "„{name}“ konnte nicht gestartet werden",
-    "source": "809bd3838b",
+    "text": "{name} konnte nicht gestartet werden",
+    "source": "1bdaa1366f",
     "by": "ai",
     "reviewed": false
   },
@@ -78,8 +78,14 @@
     "reviewed": false
   },
   "viewer.actions.flowStarted": {
-    "text": "„{name}“ gestartet",
-    "source": "478ddb4b72",
+    "text": "{name} gestartet",
+    "source": "b705f7f13d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.flowStarting": {
+    "text": "{name} wird gestartet…",
+    "source": "7cdbc088ad",
     "by": "ai",
     "reviewed": false
   },
@@ -126,8 +132,8 @@
     "reviewed": false
   },
   "viewer.actions.moodFailed": {
-    "text": "„{name}“ konnte nicht aktiviert werden",
-    "source": "1c796ba3ee",
+    "text": "{name} konnte nicht aktiviert werden",
+    "source": "2c26c1abed",
     "by": "ai",
     "reviewed": false
   },
@@ -138,8 +144,14 @@
     "reviewed": false
   },
   "viewer.actions.moodSet": {
-    "text": "Stimmung „{name}“ aktiviert",
-    "source": "264eeaf91c",
+    "text": "{name} aktiviert",
+    "source": "ee4e6cbd73",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.moodSetting": {
+    "text": "{name} wird aktiviert…",
+    "source": "140a1d8757",
     "by": "ai",
     "reviewed": false
   },
@@ -236,6 +248,12 @@
   "viewer.actions.stepNotNumber": {
     "text": "Die Schrittweite muss eine Zahl sein",
     "source": "cbb50d59b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.tryAgain": {
+    "text": "Erneut versuchen",
+    "source": "d8b8392e2c",
     "by": "ai",
     "reviewed": false
   },
@@ -362,6 +380,84 @@
   "viewer.alertActions.openDevice": {
     "text": "Gerät öffnen",
     "source": "021a82bd48",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pause": {
+    "text": "Pausieren…",
+    "source": "21c6ad21f2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseBack": {
+    "text": "Zurück",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseDay": {
+    "text": "Für 1 Tag pausieren",
+    "source": "ec6e29c746",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseFailed": {
+    "text": "Die Alarme konnten nicht pausiert werden.",
+    "source": "f5c27c86c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseHour": {
+    "text": "Für 1 Stunde pausieren",
+    "source": "2a7fc1163e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseTenMinutes": {
+    "text": "Für 10 Minuten pausieren",
+    "source": "63fbc814ab",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.paused": {
+    "text": "{name} ist pausiert",
+    "source": "ecebb06609",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pausedText": {
+    "text": "Keine Alarme bis {time}, auf keinem Bildschirm und keinem Handy.",
+    "source": "05af337930",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinDay": {
+    "text": "{name} für 1 Tag pausieren",
+    "source": "f1eb62f20d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinHour": {
+    "text": "{name} für 1 Stunde pausieren",
+    "source": "fc18bc25b1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinTenMinutes": {
+    "text": "{name} für 10 Minuten pausieren",
+    "source": "effda5868d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resume": {
+    "text": "Fortsetzen",
+    "source": "d640c7421d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resumeFailed": {
+    "text": "Die Alarme konnten nicht fortgesetzt werden.",
+    "source": "53c80eca52",
     "by": "ai",
     "reviewed": false
   },

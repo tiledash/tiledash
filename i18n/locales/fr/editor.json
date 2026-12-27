@@ -149,6 +149,24 @@
     "by": "ai",
     "reviewed": false
   },
+  "editor.appTap.androidUrl": {
+    "text": "Son adresse, pour un navigateur",
+    "source": "3626550c82",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.appTap.androidUrlHint": {
+    "text": "Chrome n’ouvre une app que par sa propre adresse, comme spotify:. Sans elle, il va au Play Store. Fully Kiosk Browser n’a besoin que de l’app ci-dessus.",
+    "source": "7cbaf9774b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.appTap.androidUrlInvalid": {
+    "text": "Saisissez l’adresse de l’app, comme spotify:",
+    "source": "011cabbad8",
+    "by": "ai",
+    "reviewed": false
+  },
   "editor.appTap.elsewhere": {
     "text": "Ailleurs aussi",
     "source": "8e01c11c07",
@@ -2837,6 +2855,48 @@
     "by": "ai",
     "reviewed": false
   },
+  "editor.dashboardSettings.flowFailures": {
+    "text": "Échecs seulement",
+    "source": "5cc9bfa468",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowFailuresHint": {
+    "text": "Rien ne s’affiche quand tout va bien. En cas d’échec, un message s’affiche.",
+    "source": "63708981b4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowFeedback": {
+    "text": "Au lancement d’un Flow",
+    "source": "bb79abe560",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowInMessage": {
+    "text": "Dans un message",
+    "source": "f87e41e52f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowInMessageHint": {
+    "text": "Un message indique que le Flow se lance, puis qu’il est lancé.",
+    "source": "01834f7f61",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowOnTile": {
+    "text": "Sur la tuile",
+    "source": "2d30cf1c9c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowOnTileHint": {
+    "text": "La tuile touchée l’indique. En cas d’échec, un message s’affiche aussi.",
+    "source": "3f9ecf6f3d",
+    "by": "ai",
+    "reviewed": false
+  },
   "editor.dashboardSettings.followsTheme": {
     "text": "Suit votre thème : {gap} px.",
     "source": "12d26b7ff8",
@@ -3458,6 +3518,66 @@
   "editor.devicesPicker.wrongKind": {
     "text": "N’est plus le bon type d’appareil",
     "source": "ce6496e268",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.backAt": {
+    "text": "{name} est revenu à son état de {time}.",
+    "source": "033f49b883",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.discardAll": {
+    "text": "Ignorer tous les changements",
+    "source": "f5f4744dfa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.discarded": {
+    "text": "Changements ignorés",
+    "source": "6fb7a46510",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.elsewhereText": {
+    "text": "Depuis que vous avez commencé à modifier à {time}, ce tableau de bord a été changé dans un autre onglet ou par un assistant. Ignorer les changements le ramène à son état de {time} : ceux-là disparaissent aussi. Vous pourrez annuler.",
+    "source": "f7af785809",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.elsewhereTitle": {
+    "text": "{name} a aussi été modifié ailleurs",
+    "source": "678ac95eed",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.failed": {
+    "text": "Impossible d’ignorer vos changements.",
+    "source": "0b253c9ac3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.keepEditing": {
+    "text": "Continuer à modifier",
+    "source": "e76fd2add0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.undo": {
+    "text": "Annuler",
+    "source": "a8283ade31",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.undoFailed": {
+    "text": "Impossible de rétablir vos changements. Ils sont dans Historique.",
+    "source": "c40fb4451a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.undone": {
+    "text": "Vos changements sont de retour",
+    "source": "c42c863ccc",
     "by": "ai",
     "reviewed": false
   },
@@ -6926,6 +7046,12 @@
   "editor.phoneEditBar.close": {
     "text": "Fermer",
     "source": "7d9eb7acb1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.phoneEditBar.discard": {
+    "text": "Ignorer les changements",
+    "source": "f9bfa3dc7c",
     "by": "ai",
     "reviewed": false
   },

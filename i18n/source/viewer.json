@@ -66,8 +66,8 @@
     "file": "apps/web/src/dashboards/widgetActions.messages.ts"
   },
   "viewer.actions.flowFailed": {
-    "en": "Couldn’t start “{name}”",
-    "context": "Title of a red message (toast) after starting a flow (an automation of the Homey) failed. The reason follows under it. The quotes are around the name of the flow.",
+    "en": "{name} didn’t start",
+    "context": "Title of a red message (toast) after starting a flow (an automation of the Homey) failed. The reason follows under it.",
     "params": {
       "name": "The name of the flow. Not translated."
     },
@@ -90,8 +90,17 @@
     "file": "apps/web/src/dashboards/widgetActions.messages.ts"
   },
   "viewer.actions.flowStarted": {
-    "en": "Started “{name}”",
-    "context": "Green message (toast) after a tile started a flow (an automation of the Homey). The quotes are around the name of the flow.",
+    "en": "{name} started",
+    "context": "Message (toast) with a checkmark once the Homey has started a flow (an automation of the Homey). It has started, not finished.",
+    "params": {
+      "name": "The name of the flow. Not translated."
+    },
+    "maxLength": 50,
+    "file": "apps/web/src/dashboards/widgetActions.messages.ts"
+  },
+  "viewer.actions.flowStarting": {
+    "en": "Starting {name}…",
+    "context": "Message (toast) with a turning gear while the Homey is asked to start a flow (an automation of the Homey).",
     "params": {
       "name": "The name of the flow. Not translated."
     },
@@ -147,8 +156,8 @@
     "file": "apps/web/src/dashboards/widgetActions.messages.ts"
   },
   "viewer.actions.moodFailed": {
-    "en": "Couldn’t set “{name}”",
-    "context": "Title of a red message (toast) after setting a mood (a scene of the Homey) failed. The reason follows under it. The quotes are around the name of the mood.",
+    "en": "{name} wasn’t set",
+    "context": "Title of a red message (toast) after setting a mood (a scene of the Homey) failed. The reason follows under it.",
     "params": {
       "name": "The name of the mood. Not translated."
     },
@@ -162,8 +171,17 @@
     "file": "apps/web/src/dashboards/widgetActions.messages.ts"
   },
   "viewer.actions.moodSet": {
-    "en": "Mood “{name}” set",
-    "context": "Green message (toast) after a tile set a mood (a scene of the Homey, such as Evening). The quotes are around the name of the mood.",
+    "en": "{name} is set",
+    "context": "Message (toast) with a checkmark once the Homey has set a mood (a scene of the Homey, such as Evening).",
+    "params": {
+      "name": "The name of the mood. Not translated."
+    },
+    "maxLength": 50,
+    "file": "apps/web/src/dashboards/widgetActions.messages.ts"
+  },
+  "viewer.actions.moodSetting": {
+    "en": "Setting {name}…",
+    "context": "Message (toast) with a turning gear while the Homey is asked to set a mood (a scene of the Homey, such as Evening).",
     "params": {
       "name": "The name of the mood. Not translated."
     },
@@ -293,6 +311,12 @@
     "en": "The step must be a number",
     "context": "Red message (toast) when a widget asked to raise or lower a value by a step that is not a number.",
     "maxLength": 50,
+    "file": "apps/web/src/dashboards/widgetActions.messages.ts"
+  },
+  "viewer.actions.tryAgain": {
+    "en": "Try again",
+    "context": "Button in the red message after starting a flow or setting a mood failed. A command.",
+    "maxLength": 20,
     "file": "apps/web/src/dashboards/widgetActions.messages.ts"
   },
   "viewer.actions.variableMissing": {
@@ -446,6 +470,99 @@
     "en": "Open device",
     "context": "Big button on the alert screen, with an arrow. It opens the page of the device that raised the alert, with its details.",
     "maxLength": 24,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pause": {
+    "en": "Pause…",
+    "context": "Big button on the alert screen of a milder alert (motion, a door, the doorbell), for a false alarm such as a camera in the fog. It opens the choice of how long the alerts of this device stay quiet.",
+    "maxLength": 20,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pauseBack": {
+    "en": "Back",
+    "context": "Button next to the times to pause for: back to the usual buttons, nothing is paused.",
+    "maxLength": 20,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pauseDay": {
+    "en": "Pause for 1 day",
+    "context": "Big button after \"Pause…\": this device raises no alerts for a day (24 hours).",
+    "maxLength": 34,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pauseFailed": {
+    "en": "Couldn’t pause the alerts.",
+    "context": "Red message (toast) when pausing failed; the device still alerts.",
+    "maxLength": 60,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pauseHour": {
+    "en": "Pause for 1 hour",
+    "context": "Big button after \"Pause…\": this device raises no alerts for an hour.",
+    "maxLength": 34,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pauseTenMinutes": {
+    "en": "Pause for 10 minutes",
+    "context": "Big button after \"Pause…\": this device raises no alerts for 10 minutes.",
+    "maxLength": 34,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.paused": {
+    "en": "{name} is paused",
+    "context": "Title of the message (toast) after a device’s alerts were paused.",
+    "params": {
+      "name": "The name of the device. Not translated."
+    },
+    "maxLength": 50,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pausedText": {
+    "en": "No alerts until {time}, on every screen and phone.",
+    "context": "Text of that message.",
+    "params": {
+      "time": "When the pause is over: a clock time such as 15:32, or a day and time."
+    },
+    "maxLength": 90,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pinDay": {
+    "en": "Pause {name} for 1 day",
+    "context": "Title of the dialog that asks for the account’s PIN before the pause starts.",
+    "params": {
+      "name": "The name of the device. Not translated."
+    },
+    "maxLength": 60,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pinHour": {
+    "en": "Pause {name} for 1 hour",
+    "context": "Title of the dialog that asks for the account’s PIN before the pause starts.",
+    "params": {
+      "name": "The name of the device. Not translated."
+    },
+    "maxLength": 60,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.pinTenMinutes": {
+    "en": "Pause {name} for 10 minutes",
+    "context": "Title of the dialog that asks for the account’s PIN before the pause starts.",
+    "params": {
+      "name": "The name of the device. Not translated."
+    },
+    "maxLength": 60,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.resume": {
+    "en": "Resume",
+    "context": "Button in that message: the device alerts again right away. A command.",
+    "maxLength": 20,
+    "file": "apps/web/src/alerts/alerts.messages.ts"
+  },
+  "viewer.alertActions.resumeFailed": {
+    "en": "Couldn’t resume the alerts.",
+    "context": "Red message (toast) when resuming failed; the device is still paused.",
+    "maxLength": 60,
     "file": "apps/web/src/alerts/alerts.messages.ts"
   },
   "viewer.alertActions.startFlow": {

@@ -149,6 +149,24 @@
     "by": "ai",
     "reviewed": false
   },
+  "editor.appTap.androidUrl": {
+    "text": "Appens adress, för en webbläsare",
+    "source": "3626550c82",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.appTap.androidUrlHint": {
+    "text": "Chrome öppnar en app bara via appens egen adress, t.ex. spotify:. Utan den öppnas Play Butik. Fully Kiosk Browser behöver bara appen ovanför.",
+    "source": "7cbaf9774b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.appTap.androidUrlInvalid": {
+    "text": "Ange appens adress, t.ex. spotify:",
+    "source": "011cabbad8",
+    "by": "ai",
+    "reviewed": false
+  },
   "editor.appTap.elsewhere": {
     "text": "Även annanstans",
     "source": "8e01c11c07",
@@ -2837,6 +2855,48 @@
     "by": "ai",
     "reviewed": false
   },
+  "editor.dashboardSettings.flowFailures": {
+    "text": "Bara vid fel",
+    "source": "5cc9bfa468",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowFailuresHint": {
+    "text": "Inget visas när det fungerar. Om det misslyckas får du ett meddelande.",
+    "source": "63708981b4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowFeedback": {
+    "text": "När ett Flow startar",
+    "source": "bb79abe560",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowInMessage": {
+    "text": "I ett meddelande",
+    "source": "f87e41e52f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowInMessageHint": {
+    "text": "Ett meddelande visar att det startar och när det har startat.",
+    "source": "01834f7f61",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowOnTile": {
+    "text": "På rutan",
+    "source": "2d30cf1c9c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.dashboardSettings.flowOnTileHint": {
+    "text": "Rutan du tryckte på visar det. Om det misslyckas får du även ett meddelande.",
+    "source": "3f9ecf6f3d",
+    "by": "ai",
+    "reviewed": false
+  },
   "editor.dashboardSettings.followsTheme": {
     "text": "Följer ditt tema: {gap} px.",
     "source": "12d26b7ff8",
@@ -3458,6 +3518,66 @@
   "editor.devicesPicker.wrongKind": {
     "text": "Inte längre rätt sorts enhet",
     "source": "ce6496e268",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.backAt": {
+    "text": "{name} är tillbaka som den var kl. {time}.",
+    "source": "033f49b883",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.discardAll": {
+    "text": "Förkasta alla ändringar",
+    "source": "f5f4744dfa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.discarded": {
+    "text": "Ändringarna är förkastade",
+    "source": "6fb7a46510",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.elsewhereText": {
+    "text": "Sedan du började redigera kl. {time} har den här dashboarden ändrats i en annan flik eller av en assistent. Om du förkastar blir den som den var kl. {time}, så de ändringarna försvinner också. Du kan ångra det.",
+    "source": "f7af785809",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.elsewhereTitle": {
+    "text": "{name} har också ändrats någon annanstans",
+    "source": "678ac95eed",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.failed": {
+    "text": "Det gick inte att förkasta dina ändringar.",
+    "source": "0b253c9ac3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.keepEditing": {
+    "text": "Fortsätt redigera",
+    "source": "e76fd2add0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.undo": {
+    "text": "Ångra",
+    "source": "a8283ade31",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.undoFailed": {
+    "text": "Det gick inte att ta tillbaka dina ändringar. De finns i Historik.",
+    "source": "c40fb4451a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.discardChanges.undone": {
+    "text": "Dina ändringar är tillbaka",
+    "source": "c42c863ccc",
     "by": "ai",
     "reviewed": false
   },
@@ -6926,6 +7046,12 @@
   "editor.phoneEditBar.close": {
     "text": "Stäng",
     "source": "7d9eb7acb1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "editor.phoneEditBar.discard": {
+    "text": "Förkasta ändringar",
+    "source": "f9bfa3dc7c",
     "by": "ai",
     "reviewed": false
   },

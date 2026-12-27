@@ -61,7 +61,7 @@
   },
   "viewer.actions.flowFailed": {
     "text": "No se pudo iniciar «{name}»",
-    "source": "809bd3838b",
+    "source": "1bdaa1366f",
     "by": "ai",
     "reviewed": false
   },
@@ -79,7 +79,13 @@
   },
   "viewer.actions.flowStarted": {
     "text": "Se inició «{name}»",
-    "source": "478ddb4b72",
+    "source": "b705f7f13d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.flowStarting": {
+    "text": "Iniciando «{name}»…",
+    "source": "7cdbc088ad",
     "by": "ai",
     "reviewed": false
   },
@@ -127,7 +133,7 @@
   },
   "viewer.actions.moodFailed": {
     "text": "No se pudo activar «{name}»",
-    "source": "1c796ba3ee",
+    "source": "2c26c1abed",
     "by": "ai",
     "reviewed": false
   },
@@ -139,7 +145,13 @@
   },
   "viewer.actions.moodSet": {
     "text": "Ambiente «{name}» activado",
-    "source": "264eeaf91c",
+    "source": "ee4e6cbd73",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.moodSetting": {
+    "text": "Activando «{name}»…",
+    "source": "140a1d8757",
     "by": "ai",
     "reviewed": false
   },
@@ -236,6 +248,12 @@
   "viewer.actions.stepNotNumber": {
     "text": "El paso debe ser un número",
     "source": "cbb50d59b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.tryAgain": {
+    "text": "Reintentar",
+    "source": "d8b8392e2c",
     "by": "ai",
     "reviewed": false
   },
@@ -362,6 +380,84 @@
   "viewer.alertActions.openDevice": {
     "text": "Abrir dispositivo",
     "source": "021a82bd48",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pause": {
+    "text": "Pausar…",
+    "source": "21c6ad21f2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseBack": {
+    "text": "Atrás",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseDay": {
+    "text": "Pausar 1 día",
+    "source": "ec6e29c746",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseFailed": {
+    "text": "No se pudieron pausar las alertas.",
+    "source": "f5c27c86c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseHour": {
+    "text": "Pausar 1 hora",
+    "source": "2a7fc1163e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseTenMinutes": {
+    "text": "Pausar 10 minutos",
+    "source": "63fbc814ab",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.paused": {
+    "text": "{name} está en pausa",
+    "source": "ecebb06609",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pausedText": {
+    "text": "Sin alertas en ninguna pantalla ni teléfono hasta: {time}.",
+    "source": "05af337930",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinDay": {
+    "text": "Pausar {name} durante 1 día",
+    "source": "f1eb62f20d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinHour": {
+    "text": "Pausar {name} durante 1 hora",
+    "source": "fc18bc25b1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinTenMinutes": {
+    "text": "Pausar {name} durante 10 minutos",
+    "source": "effda5868d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resume": {
+    "text": "Reanudar",
+    "source": "d640c7421d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resumeFailed": {
+    "text": "No se pudieron reanudar las alertas.",
+    "source": "53c80eca52",
     "by": "ai",
     "reviewed": false
   },

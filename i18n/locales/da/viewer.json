@@ -60,8 +60,8 @@
     "reviewed": false
   },
   "viewer.actions.flowFailed": {
-    "text": "Kunne ikke starte »{name}«",
-    "source": "809bd3838b",
+    "text": "»{name}« startede ikke",
+    "source": "1bdaa1366f",
     "by": "ai",
     "reviewed": false
   },
@@ -78,8 +78,14 @@
     "reviewed": false
   },
   "viewer.actions.flowStarted": {
-    "text": "Startede »{name}«",
-    "source": "478ddb4b72",
+    "text": "»{name}« er startet",
+    "source": "b705f7f13d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.flowStarting": {
+    "text": "Starter »{name}«…",
+    "source": "7cdbc088ad",
     "by": "ai",
     "reviewed": false
   },
@@ -126,8 +132,8 @@
     "reviewed": false
   },
   "viewer.actions.moodFailed": {
-    "text": "Kunne ikke vælge »{name}«",
-    "source": "1c796ba3ee",
+    "text": "»{name}« blev ikke valgt",
+    "source": "2c26c1abed",
     "by": "ai",
     "reviewed": false
   },
@@ -138,8 +144,14 @@
     "reviewed": false
   },
   "viewer.actions.moodSet": {
-    "text": "Stemningen »{name}« er valgt",
-    "source": "264eeaf91c",
+    "text": "»{name}« er valgt",
+    "source": "ee4e6cbd73",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.moodSetting": {
+    "text": "Vælger »{name}«…",
+    "source": "140a1d8757",
     "by": "ai",
     "reviewed": false
   },
@@ -236,6 +248,12 @@
   "viewer.actions.stepNotNumber": {
     "text": "Trinnet skal være et tal",
     "source": "cbb50d59b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.actions.tryAgain": {
+    "text": "Prøv igen",
+    "source": "d8b8392e2c",
     "by": "ai",
     "reviewed": false
   },
@@ -362,6 +380,84 @@
   "viewer.alertActions.openDevice": {
     "text": "Åbn enhed",
     "source": "021a82bd48",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pause": {
+    "text": "Sæt på pause…",
+    "source": "21c6ad21f2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseBack": {
+    "text": "Tilbage",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseDay": {
+    "text": "Sæt på pause i 1 døgn",
+    "source": "ec6e29c746",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseFailed": {
+    "text": "Kunne ikke sætte alarmerne på pause.",
+    "source": "f5c27c86c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseHour": {
+    "text": "Sæt på pause i 1 time",
+    "source": "2a7fc1163e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pauseTenMinutes": {
+    "text": "Sæt på pause i 10 minutter",
+    "source": "63fbc814ab",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.paused": {
+    "text": "{name} er sat på pause",
+    "source": "ecebb06609",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pausedText": {
+    "text": "Ingen alarmer indtil {time} på nogen skærm eller telefon.",
+    "source": "05af337930",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinDay": {
+    "text": "Sæt {name} på pause i 1 døgn",
+    "source": "f1eb62f20d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinHour": {
+    "text": "Sæt {name} på pause i 1 time",
+    "source": "fc18bc25b1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.pinTenMinutes": {
+    "text": "Sæt {name} på pause i 10 minutter",
+    "source": "effda5868d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resume": {
+    "text": "Genoptag",
+    "source": "d640c7421d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "viewer.alertActions.resumeFailed": {
+    "text": "Kunne ikke genoptage alarmerne.",
+    "source": "53c80eca52",
     "by": "ai",
     "reviewed": false
   },

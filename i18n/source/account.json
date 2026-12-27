@@ -833,6 +833,48 @@
     "maxLength": 30,
     "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
   },
+  "account.alertRules.clearAlways": {
+    "en": "After every alert",
+    "context": "Choice under \"Show “All clear”\".",
+    "maxLength": 32,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.clearAlwaysHint": {
+    "en": "The screen turns green for 10 seconds when an alert stops.",
+    "context": "Hint while \"After every alert\" is chosen.",
+    "maxLength": 110,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.clearDanger": {
+    "en": "Only after danger",
+    "context": "Choice under \"Show “All clear”\": only after smoke, CO, water or a siren.",
+    "maxLength": 32,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.clearDangerHint": {
+    "en": "Green for 10 seconds after smoke, CO, water or a siren. Other alerts just close.",
+    "context": "Hint while \"Only after danger\" is chosen. CO is carbon monoxide.",
+    "maxLength": 130,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.clearLabel": {
+    "en": "Show “All clear”",
+    "context": "Label of the choice after which alerts the screen turns green and says “All clear” when they stop. Use the same words as the alert screen’s “All clear”.",
+    "maxLength": 40,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.clearNever": {
+    "en": "Never",
+    "context": "Choice under \"Show “All clear”\": the green screen never shows.",
+    "maxLength": 20,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.clearNeverHint": {
+    "en": "The alert screen closes as soon as the alert stops.",
+    "context": "Hint while \"Never\" is chosen.",
+    "maxLength": 90,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
   "account.alertRules.danger": {
     "en": "Danger",
     "context": "Heading of the group of devices that raise danger alerts.",
@@ -861,6 +903,48 @@
     "en": "Home alarm",
     "context": "Name of the choice of home alarm, read out by screen readers.",
     "maxLength": 30,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.layoutBeside": {
+    "en": "Beside the text",
+    "context": "Choice under \"Camera on the alert screen\", with a small drawing: next to the text.",
+    "maxLength": 28,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.layoutBesideHint": {
+    "en": "The alert is big, the camera next to it.",
+    "context": "Line under the choice \"Beside the text\".",
+    "maxLength": 70,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.layoutFill": {
+    "en": "Fills the screen",
+    "context": "Choice under \"Camera on the alert screen\", with a small drawing: the whole screen.",
+    "maxLength": 28,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.layoutFillHint": {
+    "en": "The alert lies over the picture.",
+    "context": "Line under the choice \"Fills the screen\".",
+    "maxLength": 70,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.layoutLarge": {
+    "en": "Large",
+    "context": "Choice under \"Camera on the alert screen\", with a small drawing: a large picture.",
+    "maxLength": 28,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.layoutLargeHint": {
+    "en": "The camera is big, the alert a line below it.",
+    "context": "Line under the choice \"Large\", a big picture.",
+    "maxLength": 70,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.layoutTitle": {
+    "en": "Camera on the alert screen",
+    "context": "Heading of the choice of how big the camera’s picture is when an alert shows.",
+    "maxLength": 50,
     "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
   },
   "account.alertRules.never": {
@@ -977,6 +1061,15 @@
     "maxLength": 60,
     "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
   },
+  "account.alertRules.pausedUntil": {
+    "en": "Paused until {time}",
+    "context": "Line in the row of a device whose alerts someone paused from the alert screen, for a false alarm.",
+    "params": {
+      "time": "When the pause is over: a clock time such as 15:32, or a day and time."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
   "account.alertRules.phonesLabel": {
     "en": "Send {device} to the phones",
     "context": "Name of the bell button at the end of a device’s alert row, read out by screen readers: on, the device’s alert also goes to the phones that get alerts; off, only to the screens.",
@@ -984,6 +1077,12 @@
       "device": "The name of the device. Not translated."
     },
     "maxLength": 70,
+    "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
+  },
+  "account.alertRules.resume": {
+    "en": "Resume",
+    "context": "Button next to \"Paused until 15:32\": the device alerts again right away. A command.",
+    "maxLength": 20,
     "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
   },
   "account.alertRules.roomCameras": {
@@ -5368,6 +5467,12 @@
     "en": "Pro keeps going",
     "context": "Green message after subscribing to Pro again before it ended.",
     "maxLength": 40,
+    "file": "apps/web/src/account/AccountPage.messages.ts"
+  },
+  "account.page.resumeFailed": {
+    "en": "Couldn’t resume the alerts.",
+    "context": "Red message (toast) when _Resume_ on a device whose alerts are paused failed; it is still paused.",
+    "maxLength": 60,
     "file": "apps/web/src/account/AccountPage.messages.ts"
   },
   "account.page.screenStays": {
