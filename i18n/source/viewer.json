@@ -170,6 +170,27 @@
     "maxLength": 50,
     "file": "apps/web/src/dashboards/widgetActions.messages.ts"
   },
+  "viewer.actions.musicNotHere": {
+    "en": "Music can’t be played from this page.",
+    "context": "Reason under “The music didn’t change”: the page is a share link, which has no music.",
+    "maxLength": 60,
+    "file": "apps/web/src/dashboards/widgetActions.messages.ts"
+  },
+  "viewer.actions.musicNotSent": {
+    "en": "The music didn’t change",
+    "context": "Title of a red message (toast) when playing a playlist, pausing, skipping or changing the volume from a music tile didn’t work. The reason follows under it.",
+    "maxLength": 40,
+    "file": "apps/web/src/dashboards/widgetActions.messages.ts"
+  },
+  "viewer.actions.musicWhy": {
+    "en": "{problem, select, homey_offline {Your Homey isn’t in touch. Music is back as soon as Homey is.} update_app {Update the Tiledash app on your Homey first.} not_connected {Music Assistant isn’t connected on your Homey.} unreachable {Your Homey can’t reach Music Assistant. Check that the server is on.} token_refused {Music Assistant refused the token. Enter a new one in the Tiledash app’s settings in Homey.} server_too_old {Your Music Assistant is too old. Update it first.} speaker_gone {That speaker isn’t available now.} playlist_gone {That playlist is no longer in Music Assistant.} not_playable {Music Assistant can’t play any song of that playlist now.} limit_reached {That was a lot at once. Try again in a minute.} cannot_group {Those speakers can’t play together.} not_allowed {A speaker isn’t switched on for Tiledash. Switch it on in the Tiledash app’s settings in Homey.} other {Music Assistant couldn’t do it. Try again.}}",
+    "context": "Reason under “The music didn’t change”. Music Assistant is a music server the person runs at home (keep its name); the Tiledash app on their Homey (a smart-home hub) talks to it.",
+    "params": {
+      "problem": "Which reason."
+    },
+    "maxLength": 120,
+    "file": "apps/web/src/dashboards/widgetActions.messages.ts"
+  },
   "viewer.actions.noCapability": {
     "en": "{device} has no “{capability}”",
     "context": "Red message (toast) when a tile tried to use a capability (one thing a device can do or report) that the device does not have. The quotes are around the technical name of the capability.",

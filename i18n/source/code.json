@@ -2175,6 +2175,12 @@
     "maxLength": 50,
     "file": "packages/ui/src/screens/widgets/settingKindPicker.messages.ts"
   },
+  "code.kindPicker.music": {
+    "en": "playlists and speakers from Music Assistant",
+    "context": "What a music setting gives the widget: the playlists and speakers of the person’s own Music Assistant server (a music server at home; keep its name).",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/widgets/settingKindPicker.messages.ts"
+  },
   "code.kindPicker.news": {
     "en": "the latest headlines of one of your news feeds",
     "context": "What a news setting picks: a news (RSS) feed of the Homey, whose headlines the widget shows.",
@@ -6612,7 +6618,7 @@
     "file": "packages/ui/src/screens/widgets/settingViews.messages.ts"
   },
   "code.settingViews.kind": {
-    "en": "{type, select, device {A device} capability {A capability} flow {A Flow} mood {A Mood} dashboard {A dashboard} zone {A zone} person {A person} calendars {Calendars} news {A news feed} feed {A data feed} stop {A stop} pins {PINs} floorplan {A floor plan} house {A house} model {A model} modelCamera {A 3D view} floorplanPicture {A floor plan picture} number {A number} percentage {A percentage} boolean {Yes/no} text {Text} choice {A choice} color {A colour} icon {An icon} size {A size} spot {A spot} other {Tiles}}",
+    "en": "{type, select, device {A device} capability {A capability} flow {A Flow} mood {A Mood} dashboard {A dashboard} zone {A zone} person {A person} calendars {Calendars} news {A news feed} feed {A data feed} stop {A stop} music {Music} pins {PINs} floorplan {A floor plan} house {A house} model {A model} modelCamera {A 3D view} floorplanPicture {A floor plan picture} number {A number} percentage {A percentage} boolean {Yes/no} text {Text} choice {A choice} color {A colour} icon {An icon} size {A size} spot {A spot} other {Tiles}}",
     "context": "A kind of setting, in the Add a setting menu and at the start of a setting’s summary line. A capability is a reading or control of a device; a flow a Homey automation; a mood a Homey preset of device states; a floor plan a drawing of the house seen from above; a house a picture of the home, with places marked on it, for the Energy house; a model a piece of furniture or another object in 3D from the model library; a 3D view how that model is turned and zoomed; a spot one of nine places on a tile; Tiles are widgets placed inside this one.",
     "params": {
       "type": "The kind."
@@ -6651,7 +6657,7 @@
     "file": "packages/ui/src/screens/widgets/settingViews.messages.ts"
   },
   "code.settingViews.newLabel": {
-    "en": "{type, select, device {Device} capability {Capability} flow {Flow} mood {Mood} dashboard {Dashboard} zone {Zone} person {Person} calendars {Calendars} news {News feed} feed {Data feed} stop {Stop} pins {PINs} floorplan {Floor plan} house {House} model {Model} modelCamera {3D view} floorplanPicture {Floor plan picture} number {Number} percentage {Percentage} boolean {Yes/no} text {Text} choice {Choice} color {Colour} icon {Icon} size {Size} spot {Spot} other {Tiles}}",
+    "en": "{type, select, device {Device} capability {Capability} flow {Flow} mood {Mood} dashboard {Dashboard} zone {Zone} person {Person} calendars {Calendars} news {News feed} feed {Data feed} stop {Stop} music {Music} pins {PINs} floorplan {Floor plan} house {House} model {Model} modelCamera {3D view} floorplanPicture {Floor plan picture} number {Number} percentage {Percentage} boolean {Yes/no} text {Text} choice {Choice} color {Colour} icon {Icon} size {Size} spot {Spot} other {Tiles}}",
     "context": "The label a new setting of a kind gets. The person can change it.",
     "params": {
       "type": "The kind."

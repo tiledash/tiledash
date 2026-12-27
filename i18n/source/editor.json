@@ -6839,6 +6839,64 @@
     "maxLength": 16,
     "file": "packages/ui/src/dashboard/model/modelSetting.messages.ts"
   },
+  "editor.musicSpeakers.always": {
+    "en": "Always here",
+    "context": "Option: a tap on a playlist plays at once on the speakers ticked below. The other option is \"Ask every time\".",
+    "maxLength": 22,
+    "file": "packages/ui/src/dashboard/HdMusicSpeakers.messages.ts"
+  },
+  "editor.musicSpeakers.apart": {
+    "en": "can’t play along with {speaker}",
+    "context": "After the name of a speaker that can’t be ticked, because it can’t play together with the first ticked one (often another make).",
+    "params": {
+      "speaker": "The first ticked speaker’s name."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdMusicSpeakers.messages.ts"
+  },
+  "editor.musicSpeakers.ask": {
+    "en": "Ask every time",
+    "context": "Option: after a tap on a playlist, the tile asks on which speaker it should play. The other option is \"Always here\".",
+    "maxLength": 22,
+    "file": "packages/ui/src/dashboard/HdMusicSpeakers.messages.ts"
+  },
+  "editor.musicSpeakers.choose": {
+    "en": "Tick the speakers this tile plays on. Until then it asks.",
+    "context": "Note under \"Always here\" while no speaker is ticked yet.",
+    "maxLength": 90,
+    "file": "packages/ui/src/dashboard/HdMusicSpeakers.messages.ts"
+  },
+  "editor.musicSpeakers.gone": {
+    "en": "{count, plural, one {# speaker isn’t available now} other {# speakers aren’t available now}}",
+    "context": "A ticked box for chosen speakers that are switched off or gone, so their names aren’t known. Unticking it removes them.",
+    "params": {
+      "count": "How many."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdMusicSpeakers.messages.ts"
+  },
+  "editor.musicSpeakers.leads": {
+    "en": "{others, plural, =0 {Plays on this speaker.} one {The other one plays along with {speaker}.} other {The others play along with {speaker}.}}",
+    "context": "Note under the ticked speakers: the first one ticked leads the music and the others follow it. \"others\" is how many follow.",
+    "params": {
+      "others": "How many speakers play along.",
+      "speaker": "The first ticked speaker’s name."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/dashboard/HdMusicSpeakers.messages.ts"
+  },
+  "editor.musicSpeakers.none": {
+    "en": "No speakers to choose from now. Check that Music Assistant is connected in the Tiledash app’s settings in Homey.",
+    "context": "Note when the speakers can’t be read. Music Assistant is a music server at home (keep its name); the Tiledash app is installed on the Homey, a smart-home hub.",
+    "maxLength": 150,
+    "file": "packages/ui/src/dashboard/HdMusicSpeakers.messages.ts"
+  },
+  "editor.musicSpeakers.where": {
+    "en": "Where it plays",
+    "context": "Screen reader label of a two-way choice in a music tile’s settings: Ask every time, or Always here.",
+    "maxLength": 30,
+    "file": "packages/ui/src/dashboard/HdMusicSpeakers.messages.ts"
+  },
   "editor.newsFeed.came": {
     "en": "Last came in {ago}",
     "context": "Under the picked data feed: when its JSON last came in.",
@@ -7148,6 +7206,12 @@
       "label": "The name of the setting, such as \"Brightness\". Comes from the widget, not translated by this message."
     },
     "maxLength": 60,
+    "file": "packages/ui/src/dashboard/ownSettingsForm.messages.ts"
+  },
+  "editor.ownSettings.musicNote": {
+    "en": "Shows the music of this Homey. Set up Music Assistant and its speakers in the Tiledash app’s settings in Homey.",
+    "context": "Note where a tile’s music setting is: there is nothing to choose. Music Assistant is a music server at home (keep its name); the Tiledash app is installed on the Homey, a smart-home hub.",
+    "maxLength": 140,
     "file": "packages/ui/src/dashboard/ownSettingsForm.messages.ts"
   },
   "editor.ownSettings.none": {

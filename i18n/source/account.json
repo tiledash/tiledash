@@ -3176,6 +3176,75 @@
     "maxLength": 60,
     "file": "apps/web/src/account/HomeyAppGroupHost.messages.ts"
   },
+  "account.homeyAppMusic.addWidget": {
+    "en": "See the widget",
+    "context": "Button that opens the page of the Music Assistant widget, where it is put on a dashboard.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.connected": {
+    "en": "Connected",
+    "context": "Status: the Homey is connected to Music Assistant.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.lead": {
+    "en": "Show playlists from your own Music Assistant server, and play them on your speakers.",
+    "context": "What this part is for, before it is set up.",
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.problem": {
+    "en": "{problem, select, unreachable {Music Assistant is out of reach} token_refused {Music Assistant refused the token} update_app {Update the Tiledash app on your Homey} server_too_old {Your Music Assistant is too old} homey_offline {Your Homey isn’t in touch} other {Music Assistant doesn’t answer}}",
+    "context": "Status line with an amber dot: why there is no music now.",
+    "params": {
+      "problem": "Which problem."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.problemText": {
+    "en": "{problem, select, unreachable {Your Homey keeps trying. Check that the server is on.} token_refused {Enter a new one in the Tiledash app’s settings in Homey.} update_app {Music needs a newer version of it.} server_too_old {Update it to 2.11.2 or newer.} homey_offline {Music is back as soon as it is.} other {Your Homey keeps trying.}}",
+    "context": "Grey line under that status: what to do about it.",
+    "params": {
+      "problem": "Which problem."
+    },
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.step1": {
+    "en": "Open the Homey app: More → Apps → Tiledash → Configure app.",
+    "context": "First of three steps. The words between the arrows are menus in the Homey mobile app: use the words that app has in this language.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.step2": {
+    "en": "Under Music Assistant, enter your server and a token.",
+    "context": "Second step, on that page. A token is a long password made in Music Assistant.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.step3": {
+    "en": "Turn off the speakers Tiledash shouldn’t use.",
+    "context": "Third step, on that page: every speaker is on until the person turns it off.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.tokenNote": {
+    "en": "Your token stays on your Homey.",
+    "context": "Grey note under the steps: Tiledash never receives the token.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
+  "account.homeyAppMusic.version": {
+    "en": "Music Assistant {version}",
+    "context": "Grey line under “Connected”.",
+    "params": {
+      "version": "The version of the server, like 2.11.2."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/homeyApp/HomeyAppMusic.messages.ts"
+  },
   "account.houseCredits.assistant": {
     "en": "Chat with Tiledash AI",
     "context": "Line in the balance history for a message in the chat with Tiledash’s AI assistant. Tiledash AI is the assistant’s name; keep it.",
