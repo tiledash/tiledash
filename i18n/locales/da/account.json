@@ -335,6 +335,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.aiAssistants.denyUnlessLet": {
+    "text": "Tænde og slukke dine enheder eller starte Flows, medmindre du giver den lov, når du forbinder den",
+    "source": "5868c15c4e",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.aiAssistants.disconnect": {
     "text": "Afbryd",
     "source": "acfc5be785",
@@ -1025,6 +1031,198 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.assistantControl.change": {
+    "text": "Skift",
+    "source": "c0bf75bd78",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.did": {
+    "text": "Hvad den har gjort",
+    "source": "59bbe72008",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.everyRoom": {
+    "text": "Styrer enheder i alle rum",
+    "source": "16f21636fa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.failed": {
+    "text": "Din Homey accepterede det ikke",
+    "source": "4102c94a1b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.flowLabel": {
+    "text": "Flow",
+    "source": "f1273dc72c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.kept": {
+    "text": "De seneste 50, gemt i 30 dage.",
+    "source": "e947a81e6c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.lastTime": {
+    "text": "senest {when}: {what}",
+    "source": "16286302df",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.noDevices": {
+    "text": "Styrer ingen enheder",
+    "source": "16dc1d596f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.offline": {
+    "text": "Din Homey kunne ikke nås",
+    "source": "eacfdc09c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.onlyReads": {
+    "text": "Læser kun dine enheder. Forbind den igen for at lade den styre dem.",
+    "source": "4b403dd735",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.paused": {
+    "text": "At styre dit hjem kræver Pro. Indtil da læser den kun dine enheder.",
+    "source": "e9ceb0c372",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedAccess": {
+    "text": "Afvist: du kan ikke selv styre denne enhed",
+    "source": "7177f1c5de",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedFlow": {
+    "text": "Afvist: et Flow du ikke har valgt",
+    "source": "e969d63895",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedOpens": {
+    "text": "Afvist: aldrig låse, alarmer eller garageporte",
+    "source": "311befa0db",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedRoom": {
+    "text": "Afvist: ikke i et rum du har valgt",
+    "source": "e794270dcc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedValue": {
+    "text": "Afvist: det kan enheden ikke indstilles til",
+    "source": "d7ec5752a6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.rooms": {
+    "text": "Styrer enheder i {rooms}",
+    "source": "78072aecc4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.set": {
+    "text": "Indstillede {device} · {setting}: {value}",
+    "source": "a7bfb498a9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.someRooms": {
+    "text": "{count, plural, one {# rum} other {# rum}}",
+    "source": "84cf48f702",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.startedFlow": {
+    "text": "Startede {flow}",
+    "source": "82929bb6ef",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.startsFlows": {
+    "text": "{devices} · starter {count, plural, one {# Flow} other {# Flows}}",
+    "source": "bb5d8072d4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.stop": {
+    "text": "Stop styring",
+    "source": "1fa67e78e0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.tried": {
+    "text": "Prøvede {device} · {setting}: {value}",
+    "source": "d0018263e0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.triedFlow": {
+    "text": "Prøvede at starte {flow}",
+    "source": "d06c353ece",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.turnedOff": {
+    "text": "Slukkede {device}",
+    "source": "0d0f66105d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.turnedOn": {
+    "text": "Tændte {device}",
+    "source": "384d79cdff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.twoRooms": {
+    "text": "{first} og {second}",
+    "source": "a8c60ace0c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.valueOff": {
+    "text": "Fra",
+    "source": "ca7981b46e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.valueOn": {
+    "text": "Til",
+    "source": "1300117561",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControlSaved.changed": {
+    "text": "Ændrede hvad {app} må styre",
+    "source": "1d3e1fac78",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControlSaved.failed": {
+    "text": "Kunne ikke ændre hvad {app} må styre.",
+    "source": "189cdece63",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControlSaved.stopped": {
+    "text": "{app} læser nu kun dine enheder",
+    "source": "8fe5407e13",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.billing.choose": {
     "text": "Vælg",
     "source": "c7f937836f",
@@ -1076,6 +1274,12 @@
   "account.billing.monthsFree": {
     "text": "{count, plural, one {# måned gratis} other {# måneder gratis}}",
     "source": "d79c061334",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billing.moveHomeyText": {
+    "text": "Vælg hvilken. Den anden sættes på pause med sine dashboards og registreringer, indtil du får Pro.",
+    "source": "cc9a629dca",
     "by": "ai",
     "reviewed": false
   },
@@ -1766,6 +1970,528 @@
   "account.configImport.tooNewTitle": {
     "text": "Lavet af en nyere Tiledash",
     "source": "747fffe5f0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.again": {
+    "text": "Prøv igen",
+    "source": "d8b8392e2c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.allFoundBody": {
+    "text": "{count, plural, =0 {Disse dashboards bruger ingen enheder, så der er intet at tjekke.} one {Den ene ting, dine dashboards bruger, er også på {homey}.} other {Alle # ting, dine dashboards bruger, er også på {homey}.}}",
+    "source": "54fed59a7e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.allFoundTitle": {
+    "text": "Alt blev fundet",
+    "source": "2ba10d37aa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.back": {
+    "text": "Tilbage",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.becomes": {
+    "text": "{name} bliver til",
+    "source": "5c84b2b9a1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.beforeRemoving": {
+    "text": "{count, plural, one {Kopiér dens dashboard først?} other {Kopiér dens # dashboards først?}}",
+    "source": "8fd4f1b18f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behind": {
+    "text": "Kommer ikke med",
+    "source": "9da9584618",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindFeed": {
+    "text": "<b>Datafeeds</b>: vælg dem igen på felterne",
+    "source": "7fd141425a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindFloorPlan": {
+    "text": "<b>Plantegninger</b>: deres felter kommer med, men er tomme",
+    "source": "ef3fb0cfce",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindHistory": {
+    "text": "<b>Registreret historik</b>: diagrammer starter forfra på {homey}",
+    "source": "0312b9974f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindHomeyTile": {
+    "text": "<b>Felter fra Tiledash-appen til Homey</b>: vælg dem igen",
+    "source": "db94f25efe",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindHouse": {
+    "text": "<b>Billeder af dit hus</b>: deres felter kommer med, men er tomme",
+    "source": "37ee77d2c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindLink": {
+    "text": "<b>Knappen til {to}</b> på {on} åbner stadig det gamle dashboard, da {to} ikke kopieres",
+    "source": "409cce3fd4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindSettings": {
+    "text": "<b>Hvad felter gør med</b> {names}",
+    "source": "a696576701",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindTiles": {
+    "text": "{count, plural, one {<b># felt</b> med {names}} other {<b># felter</b> med {names}}}",
+    "source": "fac9132201",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindWidgets": {
+    "text": "{count, plural, one {<b>Din widget {names}</b> nævner enheder fra den gamle Homey i sin kode} other {<b>Dine widgets {names}</b> nævner enheder fra den gamle Homey i deres kode}}",
+    "source": "bbf657384f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.bringBody": {
+    "text": "{count, plural, one {{to} er forbundet og har ingen dashboards endnu. Du har # dashboard på {from}, som du kan kopiere over.} other {{to} er forbundet og har ingen dashboards endnu. Du har # dashboards på {from}, som du kan kopiere over.}}",
+    "source": "51edd2662b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.bringTitle": {
+    "text": "Vil du tage dine dashboards med?",
+    "source": "5d0719da23",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.cancel": {
+    "text": "Annuller",
+    "source": "19766ed6cc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.checkAgain": {
+    "text": "Tjek igen",
+    "source": "fb7099ad8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.checkFailed": {
+    "text": "Kunne ikke tjekke dine dashboards. Prøv igen om lidt.",
+    "source": "325d3ae6e4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.choose": {
+    "text": "Vælg…",
+    "source": "7ca41615c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.close": {
+    "text": "Luk",
+    "source": "7d9eb7acb1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.connectIt": {
+    "text": "Forbind den",
+    "source": "00ff22485e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.copy": {
+    "text": "{count, plural, one {Kopiér # dashboard} other {Kopiér # dashboards}}",
+    "source": "f99f72b448",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.copyDashboards": {
+    "text": "Kopiér dashboards",
+    "source": "fa185b8379",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.copyFirst": {
+    "text": "Kopiér…",
+    "source": "7f743d4cc5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.copyIts": {
+    "text": "Kopiér dens dashboards…",
+    "source": "56f61211cb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.dashboards": {
+    "text": "Dashboards",
+    "source": "a53bcafb67",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.done": {
+    "text": "Dine dashboards er på {to}. Originalerne er stadig på {from}.",
+    "source": "e02dc7ab99",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.ended": {
+    "text": "<b>{stays} er din Homey nu.</b> {pauses} er sat på pause med sine dashboards. Intet er slettet.",
+    "source": "186693ca8d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.ending": {
+    "text": "<b>Du har begge Homeys indtil {date}.</b> Derefter sættes {pauses} på pause med sine dashboards, og {stays} bliver.",
+    "source": "f2d8060639",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.failedBody": {
+    "text": "Intet blev kopieret, og det, du valgte, er her stadig. Prøv igen om lidt.",
+    "source": "7f0882a8a0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.failedTitle": {
+    "text": "Kopieringen lykkedes ikke",
+    "source": "448b904089",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.fewer": {
+    "text": "{count, plural, one {# felt mindre} other {# felter færre}}",
+    "source": "f53fd094c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.found": {
+    "text": "Fundet",
+    "source": "b0ee315f4a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.foundInside": {
+    "text": "{count, plural, one {# enhed, Flow, stemning eller rum med samme navn og placering} other {# enheder, Flows, stemninger og rum med samme navn og placering}}",
+    "source": "899a38b65d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.goTo": {
+    "text": "Gå til {homey}",
+    "source": "988fe77ba6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.keepBoth": {
+    "text": "Behold begge med Pro",
+    "source": "4c6a418e81",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindDevice": {
+    "text": "Enhed",
+    "source": "6ba0bdeccb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindFlow": {
+    "text": "Flow",
+    "source": "f1273dc72c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindLogic": {
+    "text": "Logic",
+    "source": "7c400199ba",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindMood": {
+    "text": "Stemning",
+    "source": "780fe43f6e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindPerson": {
+    "text": "Person",
+    "source": "6007db63e1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindRoom": {
+    "text": "Rum",
+    "source": "911ea89c43",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.leaveOut": {
+    "text": "Udelad",
+    "source": "6c6f2d1cfc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.needsLook": {
+    "text": "Skal tjekkes",
+    "source": "5ce96f1220",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.notChosen": {
+    "text": "{count} ikke valgt og derfor udeladt",
+    "source": "331731e50e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.offline": {
+    "text": "Offline",
+    "source": "a1794783aa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.open": {
+    "text": "Åbn",
+    "source": "ed077f3d81",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.originals": {
+    "text": "Originalerne bliver på {from}, som de er. I næste trin ser du, hvilken enhed på {to} der tager hver gammel enheds plads.",
+    "source": "f5fdd2f6bf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.putAway": {
+    "text": "Fjern",
+    "source": "2ae913d6d3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.readingBody": {
+    "text": "Tiledash skal kende enhederne dér for at finde dine. Det tager omkring et minut, efter den er forbundet.",
+    "source": "10b0f66398",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.readingTitle": {
+    "text": "Tiledash er stadig ved at læse {homey}",
+    "source": "1c4a229b10",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceAfter": {
+    "text": "<b>Derefter</b> bliver den nye, og {homey} sættes på pause. Intet slettes.",
+    "source": "3a7603cd3e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceAgain": {
+    "text": "Det kan du gøre én gang om året. Næste gang er fra {date}.",
+    "source": "8baea00916",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceBody": {
+    "text": "Brug den nye ved siden af {homey} i {days} dage, så du kan kopiere dine dashboards. Det er gratis.",
+    "source": "376628d7c4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceInstead": {
+    "text": "Du kan fjerne {homey} og forbinde den nye i stedet, men så slettes den gamles dashboards. Med Pro beholder du begge og kan kopiere dine dashboards over, når du vil.",
+    "source": "8af940b3da",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceUntil": {
+    "text": "<b>Indtil {date}</b> har du begge Homeys og plads til {count} dashboards.",
+    "source": "25d73f3769",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replacing": {
+    "text": "Skal du udskifte din Homey?",
+    "source": "6540e04834",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.roomBody": {
+    "text": "Fravælg nogle, eller slet dashboards, du ikke længere bruger.",
+    "source": "3079e5c81e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.roomTitle": {
+    "text": "{count, plural, =0 {Der er ikke plads til flere dashboards} one {Der er plads til # dashboard mere} other {Der er plads til # dashboards mere}}",
+    "source": "647e70c21e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.score": {
+    "text": "{found} af {total} fundet",
+    "source": "ce8cbf423a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.somePerson": {
+    "text": "En person",
+    "source": "864c855e3d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.someThing": {
+    "text": "Noget uden navn",
+    "source": "6672013623",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.someVariable": {
+    "text": "En Logic-variabel",
+    "source": "b02188f93f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.startEmpty": {
+    "text": "Start tomt",
+    "source": "c0adcac645",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.stayed": {
+    "text": "{count, plural, one {# felt blev tilbage: {names}.} other {# felter blev tilbage: {names}.}}",
+    "source": "2342c8c821",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.thisHomey": {
+    "text": "Denne Homey",
+    "source": "da3fee87e2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.tiles": {
+    "text": "{count, plural, one {# felt} other {# felter}}",
+    "source": "fcfa4b9417",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.title": {
+    "text": "Kopiér dashboards til en anden Homey",
+    "source": "fefe119a9b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.titleCheck": {
+    "text": "Tjek enhederne",
+    "source": "ebe9d07003",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.titleDone": {
+    "text": "Kopieret til {homey}",
+    "source": "07860a9238",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.to": {
+    "text": "til",
+    "source": "663ea1bfff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.toWhich": {
+    "text": "Til hvilken Homey?",
+    "source": "95463154f9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.until": {
+    "text": "Indtil {date}",
+    "source": "c53a7c94ea",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.use": {
+    "text": "Brug {name}",
+    "source": "a622e464b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whereOn": {
+    "text": "{where} · på {dashboards}",
+    "source": "8d4f37fa82",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whichHomey": {
+    "text": "På hvilken Homey?",
+    "source": "a47ef42b38",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyElsewhere": {
+    "text": "Samme navn, men dér er rummet {room}.",
+    "source": "65d524d635",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyLacks": {
+    "text": "Denne mangler: {capabilities}. Feltet klarer sig uden.",
+    "source": "8bfe3e0a7d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyNoKind": {
+    "text": "Der er ikke noget lignende dér endnu. Tilføj det først på den Homey, eller udelad det.",
+    "source": "a67b5fc2b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyNone": {
+    "text": "Intet lignende har dette navn dér.",
+    "source": "0ac1f7f83a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whySecure": {
+    "text": "Navnet eller rummet er anderledes. Vælg selv, så et felt aldrig åbner den forkerte dør.",
+    "source": "04183dce7b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whySeveral": {
+    "text": "Flere har dette navn.",
+    "source": "8b8302bf62",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyUnnamed": {
+    "text": "Navnet kan ikke læses, mens {homey} er offline.",
+    "source": "40b3ae2d7a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyUnread": {
+    "text": "{homey} svarer ikke lige nu, så der er intet at vælge imellem.",
+    "source": "cac1ac9623",
     "by": "ai",
     "reviewed": false
   },
@@ -6242,6 +6968,18 @@
   "account.plan.monthly": {
     "text": "Månedligt",
     "source": "9b11f6b707",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.moveEnded": {
+    "text": "Dine 14 dage med to Homeys er gået",
+    "source": "86ff4cbc6a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.moveEnds": {
+    "text": "Den {date} slutter dine 14 dage med to Homeys",
+    "source": "de9689a919",
     "by": "ai",
     "reviewed": false
   },

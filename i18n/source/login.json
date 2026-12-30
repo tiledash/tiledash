@@ -116,6 +116,99 @@
     "maxLength": 40,
     "file": "packages/ui/src/screens/members/AccessRequestScreen.messages.ts"
   },
+  "login.assistantControl.caution": {
+    "en": "{client} decides by itself when to do something, and may not ask you first. A web page or a mail it reads can mislead it. You see everything it did under Settings → AI assistants.",
+    "context": "Warning under the choices. \"Settings → AI assistants\" is a place in the app: use the same words as the menu.",
+    "params": {
+      "client": "The assistant’s name, such as \"ChatGPT\". Not translated."
+    },
+    "maxLength": 260,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.chosenRooms": {
+    "en": "Chosen rooms",
+    "context": "Choice: the assistant may control devices only in the rooms ticked below it.",
+    "maxLength": 22,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.devices": {
+    "en": "Devices",
+    "context": "Heading above the choice of rooms whose devices the assistant may control.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.dialogHint": {
+    "en": "It works this way from its next command.",
+    "context": "Line under the dialog’s title: a change counts from the next thing the assistant does.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.dialogTitle": {
+    "en": "What {client} may control",
+    "context": "Title of the dialog in Settings that changes the rooms and Flows of an assistant.",
+    "params": {
+      "client": "The assistant’s name, such as \"ChatGPT\". Not translated."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.everyRoom": {
+    "en": "Every room",
+    "context": "Choice: the assistant may control devices in every room.",
+    "maxLength": 22,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.flows": {
+    "en": "Flows it may start",
+    "context": "Heading above a list of the Homey’s Flows (automations) to tick. \"Flow\" is Homey’s own word.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.flowsHint": {
+    "en": "None unless you tick them. A Flow does everything it was made to do, even open a lock.",
+    "context": "Line above the list of Flows to tick. Warns that a Flow can do anything.",
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.needsPro": {
+    "en": "This needs Pro. You can connect now, and it only reads your devices.",
+    "context": "Line under the switch, which can’t be turned on, for someone on the Free plan. Pro is the paid plan. \"It\" is the AI assistant.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.never": {
+    "en": "Never locks, alarms or garage doors, in any room.",
+    "context": "Line under the choice of rooms: what the assistant can never control.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.noFlows": {
+    "en": "This Homey has no Flows that can be started by hand.",
+    "context": "Shown instead of the list of Flows when there are none to tick.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.off": {
+    "en": "Off: it can read your devices, but not switch them.",
+    "context": "Line under the switch while it is off. \"It\" is the AI assistant.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.on": {
+    "en": "It can switch and set devices, such as lights, blinds and heating.",
+    "context": "Line under the switch while it is on. \"It\" is the AI assistant.",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
+  "login.assistantControl.title": {
+    "en": "Let {client} control your home",
+    "context": "Label of the switch that lets an AI assistant switch devices in the person’s house.",
+    "params": {
+      "client": "The assistant’s name, such as \"ChatGPT\". Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControl.messages.ts"
+  },
   "login.blocked.accountBody": {
     "en": "It can’t be used anymore, and its dashboards and wall panels don’t open. If you think this is a mistake, contact us through tiledash.app.",
     "context": "Paragraph under the blocked-account heading. \"It\" is their Tiledash account. A wall panel is a screen on the wall showing a dashboard. tiledash.app is the website; not translated.",
@@ -1014,6 +1107,15 @@
     "en": "We couldn’t load your Homeys.",
     "context": "Red banner on the Homey-choosing page when the list of the person's Homeys (smart-home hubs) could not be loaded. A \"Try again\" button sits under it. A whole sentence: a specific cause may be added after it.",
     "maxLength": 60,
+    "file": "apps/web/src/pages/loginPages.messages.ts"
+  },
+  "login.pages.moveUsed": {
+    "en": "You can use two Homeys for free again from {date}.",
+    "context": "Text of the red toast after \"Couldn’t connect your Homey\": on Free, someone replacing their Homey can have two for 14 days, once a year, and did so less than a year ago.",
+    "params": {
+      "date": "A date, like \"3 Mar 2027\", already in the reader’s language."
+    },
+    "maxLength": 80,
     "file": "apps/web/src/pages/loginPages.messages.ts"
   },
   "login.pages.planNoMoreHomeys": {

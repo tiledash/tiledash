@@ -3130,9 +3130,15 @@
     "maxLength": 90,
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
+  "editor.dashboardSettings.flowCovers": {
+    "en": "For taps that start a Flow, set a Mood, tell Homey, change a variable or send a web request.",
+    "context": "Second line of the hint under \"Confirm a tap\": which taps it is about. \"Tell Homey\" is a choice for what a tap does (it lets the Tiledash app on Homey start flows); use the words of that choice where they fit. Switching a device is not among them.",
+    "maxLength": 140,
+    "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
+  },
   "editor.dashboardSettings.flowFailures": {
     "en": "Only if it fails",
-    "context": "Choice under \"When a Flow starts\": nothing shows when it works. Kept short.",
+    "context": "Choice under \"Confirm a tap\": nothing shows when it works. Kept short.",
     "maxLength": 20,
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
@@ -3143,33 +3149,33 @@
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
   "editor.dashboardSettings.flowFeedback": {
-    "en": "When a Flow starts",
-    "context": "Label in the General tab: where a tap that starts a flow (an automation of the Homey), or sets a mood, shows that it is starting and has started.",
+    "en": "Confirm a tap",
+    "context": "Label in the General tab: where the dashboard confirms that a tap was sent, such as one that starts a flow (an automation of the Homey) or sets a mood. The choices under it are \"In a message\", \"On the tile\" and \"Only if it fails\".",
     "maxLength": 40,
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
   "editor.dashboardSettings.flowInMessage": {
     "en": "In a message",
-    "context": "Choice under \"When a Flow starts\": in a small message in the corner. Kept short.",
+    "context": "Choice under \"Confirm a tap\": in a small message in the corner. Kept short.",
     "maxLength": 20,
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
   "editor.dashboardSettings.flowInMessageHint": {
-    "en": "A message shows that it is starting, and when it has started.",
+    "en": "A message shows what your tap did.",
     "context": "Hint while \"In a message\" is chosen.",
     "maxLength": 110,
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
   "editor.dashboardSettings.flowOnTile": {
     "en": "On the tile",
-    "context": "Choice under \"When a Flow starts\": on the tile that was tapped. Kept short.",
+    "context": "Choice under \"Confirm a tap\": on the tile that was tapped. Kept short.",
     "maxLength": 20,
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
   "editor.dashboardSettings.flowOnTileHint": {
-    "en": "The tile you tapped shows it. If it fails, you also get a message.",
-    "context": "Hint while \"On the tile\" is chosen.",
-    "maxLength": 110,
+    "en": "The tile you tapped shows it. A failure, or a variable’s new value, comes in a message.",
+    "context": "Hint while \"On the tile\" is chosen. A variable is a Logic variable: a value the Homey keeps for its flows.",
+    "maxLength": 130,
     "file": "packages/ui/src/screens/DashboardSettingsDialog.messages.ts"
   },
   "editor.dashboardSettings.followsTheme": {

@@ -335,6 +335,12 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.aiAssistants.denyUnlessLet": {
+    "text": "Ihre Geräte schalten oder Flows starten, außer Sie erlauben es beim Verbinden",
+    "source": "5868c15c4e",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.aiAssistants.disconnect": {
     "text": "Trennen",
     "source": "acfc5be785",
@@ -1025,6 +1031,198 @@
     "by": "ai",
     "reviewed": false
   },
+  "account.assistantControl.change": {
+    "text": "Ändern",
+    "source": "c0bf75bd78",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.did": {
+    "text": "Was er getan hat",
+    "source": "59bbe72008",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.everyRoom": {
+    "text": "Steuert Geräte in allen Räumen",
+    "source": "16f21636fa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.failed": {
+    "text": "Ihr Homey hat es nicht angenommen",
+    "source": "4102c94a1b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.flowLabel": {
+    "text": "Flow",
+    "source": "f1273dc72c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.kept": {
+    "text": "Die letzten 50, 30 Tage lang aufbewahrt.",
+    "source": "e947a81e6c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.lastTime": {
+    "text": "zuletzt {when}: {what}",
+    "source": "16286302df",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.noDevices": {
+    "text": "Steuert keine Geräte",
+    "source": "16dc1d596f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.offline": {
+    "text": "Ihr Homey war nicht erreichbar",
+    "source": "eacfdc09c6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.onlyReads": {
+    "text": "Liest Ihre Geräte nur. Damit er sie steuern kann, verbinden Sie ihn erneut.",
+    "source": "4b403dd735",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.paused": {
+    "text": "Zum Steuern Ihres Zuhauses brauchen Sie Pro. Bis dahin liest er Ihre Geräte nur.",
+    "source": "e9ceb0c372",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedAccess": {
+    "text": "Abgelehnt: Sie dürfen dieses Gerät selbst nicht steuern",
+    "source": "7177f1c5de",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedFlow": {
+    "text": "Abgelehnt: ein Flow, den Sie nicht angekreuzt haben",
+    "source": "e969d63895",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedOpens": {
+    "text": "Abgelehnt: nie Schlösser, Alarmanlagen oder Garagentore",
+    "source": "311befa0db",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedRoom": {
+    "text": "Abgelehnt: nicht in einem Raum, den Sie gewählt haben",
+    "source": "e794270dcc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.refusedValue": {
+    "text": "Abgelehnt: Das Gerät unterstützt das nicht",
+    "source": "d7ec5752a6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.rooms": {
+    "text": "Steuert Geräte in {rooms}",
+    "source": "78072aecc4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.set": {
+    "text": "{device} eingestellt · {setting}: {value}",
+    "source": "a7bfb498a9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.someRooms": {
+    "text": "{count, plural, one {# Raum} other {# Räumen}}",
+    "source": "84cf48f702",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.startedFlow": {
+    "text": "{flow} gestartet",
+    "source": "82929bb6ef",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.startsFlows": {
+    "text": "{devices} · startet {count, plural, one {# Flow} other {# Flows}}",
+    "source": "bb5d8072d4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.stop": {
+    "text": "Steuerung beenden",
+    "source": "1fa67e78e0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.tried": {
+    "text": "Versucht: {device} · {setting}: {value}",
+    "source": "d0018263e0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.triedFlow": {
+    "text": "Startversuch: {flow}",
+    "source": "d06c353ece",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.turnedOff": {
+    "text": "{device} ausgeschaltet",
+    "source": "0d0f66105d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.turnedOn": {
+    "text": "{device} eingeschaltet",
+    "source": "384d79cdff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.twoRooms": {
+    "text": "{first} und {second}",
+    "source": "a8c60ace0c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.valueOff": {
+    "text": "Aus",
+    "source": "ca7981b46e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControl.valueOn": {
+    "text": "Ein",
+    "source": "1300117561",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControlSaved.changed": {
+    "text": "Geändert: was {app} steuern darf",
+    "source": "1d3e1fac78",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControlSaved.failed": {
+    "text": "Was {app} steuern darf, ließ sich nicht ändern.",
+    "source": "189cdece63",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.assistantControlSaved.stopped": {
+    "text": "{app} liest Ihre Geräte jetzt nur noch",
+    "source": "8fe5407e13",
+    "by": "ai",
+    "reviewed": false
+  },
   "account.billing.choose": {
     "text": "Auswählen",
     "source": "c7f937836f",
@@ -1076,6 +1274,12 @@
   "account.billing.monthsFree": {
     "text": "{count, plural, one {# Monat kostenlos} other {# Monate kostenlos}}",
     "source": "d79c061334",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.billing.moveHomeyText": {
+    "text": "Wählen Sie aus. Der andere wird mit seinen Dashboards und Aufzeichnungen pausiert, bis Sie zu Pro wechseln.",
+    "source": "cc9a629dca",
     "by": "ai",
     "reviewed": false
   },
@@ -1766,6 +1970,528 @@
   "account.configImport.tooNewTitle": {
     "text": "Von einer neueren Tiledash-Version",
     "source": "747fffe5f0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.again": {
+    "text": "Erneut versuchen",
+    "source": "d8b8392e2c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.allFoundBody": {
+    "text": "{count, plural, =0 {Diese Dashboards nutzen keine Geräte, es gibt also nichts zu prüfen.} one {Das eine Element, das Ihre Dashboards nutzen, gibt es auch auf {homey}.} other {Alle # Elemente, die Ihre Dashboards nutzen, gibt es auch auf {homey}.}}",
+    "source": "54fed59a7e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.allFoundTitle": {
+    "text": "Alles wurde gefunden",
+    "source": "2ba10d37aa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.back": {
+    "text": "Zurück",
+    "source": "76900f1bfd",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.becomes": {
+    "text": "{name} wird zu",
+    "source": "5c84b2b9a1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.beforeRemoving": {
+    "text": "{count, plural, one {Vorher sein Dashboard kopieren?} other {Vorher seine # Dashboards kopieren?}}",
+    "source": "8fd4f1b18f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behind": {
+    "text": "Was nicht mitkommt",
+    "source": "9da9584618",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindFeed": {
+    "text": "<b>Datenfeeds</b>: auf den Kacheln erneut auswählen",
+    "source": "7fd141425a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindFloorPlan": {
+    "text": "<b>Grundrisse</b>: Die Kacheln dafür kommen leer mit",
+    "source": "ef3fb0cfce",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindHistory": {
+    "text": "<b>Aufgezeichneter Verlauf</b>: Diagramme beginnen auf {homey} neu",
+    "source": "0312b9974f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindHomeyTile": {
+    "text": "<b>Kacheln aus der Tiledash-App für Homey</b>: erneut auswählen",
+    "source": "db94f25efe",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindHouse": {
+    "text": "<b>Bilder Ihres Hauses</b>: Die Kacheln dafür kommen leer mit",
+    "source": "37ee77d2c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindLink": {
+    "text": "<b>Die Taste zu {to}</b> auf {on} öffnet weiter das alte Dashboard, da {to} nicht kopiert wird",
+    "source": "409cce3fd4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindSettings": {
+    "text": "<b>Was Kacheln tun mit</b> {names}",
+    "source": "a696576701",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindTiles": {
+    "text": "{count, plural, one {<b># Kachel</b> von {names}} other {<b># Kacheln</b> von {names}}}",
+    "source": "fac9132201",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.behindWidgets": {
+    "text": "{count, plural, one {<b>Ihr Widget {names}</b> nennt im Code Geräte des alten Homey} other {<b>Ihre Widgets {names}</b> nennen im Code Geräte des alten Homey}}",
+    "source": "bbf657384f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.bringBody": {
+    "text": "{count, plural, one {{to} ist verbunden und hat noch keine Dashboards. Auf {from} haben Sie # Dashboard, das Sie dorthin kopieren können.} other {{to} ist verbunden und hat noch keine Dashboards. Auf {from} haben Sie # Dashboards, die Sie dorthin kopieren können.}}",
+    "source": "51edd2662b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.bringTitle": {
+    "text": "Ihre Dashboards mitnehmen?",
+    "source": "5d0719da23",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.cancel": {
+    "text": "Abbrechen",
+    "source": "19766ed6cc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.checkAgain": {
+    "text": "Erneut prüfen",
+    "source": "fb7099ad8e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.checkFailed": {
+    "text": "Dashboards konnten nicht geprüft werden. Versuchen Sie es gleich erneut.",
+    "source": "325d3ae6e4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.choose": {
+    "text": "Auswählen…",
+    "source": "7ca41615c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.close": {
+    "text": "Schließen",
+    "source": "7d9eb7acb1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.connectIt": {
+    "text": "Verbinden",
+    "source": "00ff22485e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.copy": {
+    "text": "{count, plural, one {# Dashboard kopieren} other {# Dashboards kopieren}}",
+    "source": "f99f72b448",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.copyDashboards": {
+    "text": "Dashboards kopieren",
+    "source": "fa185b8379",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.copyFirst": {
+    "text": "Kopieren…",
+    "source": "7f743d4cc5",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.copyIts": {
+    "text": "Dashboards kopieren…",
+    "source": "56f61211cb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.dashboards": {
+    "text": "Dashboards",
+    "source": "a53bcafb67",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.done": {
+    "text": "Ihre Dashboards sind auf {to}. Die Originale sind weiterhin auf {from}.",
+    "source": "e02dc7ab99",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.ended": {
+    "text": "<b>{stays} ist jetzt Ihr Homey.</b> {pauses} ist mit seinen Dashboards pausiert. Es wird nichts gelöscht.",
+    "source": "186693ca8d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.ending": {
+    "text": "<b>Sie haben beide Homeys bis zum {date}.</b> Dann wird {pauses} mit seinen Dashboards pausiert, und {stays} bleibt.",
+    "source": "f2d8060639",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.failedBody": {
+    "text": "Es wurde nichts kopiert, und Ihre Auswahl ist noch da. Versuchen Sie es gleich erneut.",
+    "source": "7f0882a8a0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.failedTitle": {
+    "text": "Kopieren fehlgeschlagen",
+    "source": "448b904089",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.fewer": {
+    "text": "{count, plural, one {# Kachel weniger} other {# Kacheln weniger}}",
+    "source": "f53fd094c1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.found": {
+    "text": "Gefunden",
+    "source": "b0ee315f4a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.foundInside": {
+    "text": "{count, plural, one {# Gerät, Flow, Stimmung oder Raum mit gleichem Namen und Ort} other {# Geräte, Flows, Stimmungen und Räume mit gleichem Namen und Ort}}",
+    "source": "899a38b65d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.goTo": {
+    "text": "Zu {homey}",
+    "source": "988fe77ba6",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.keepBoth": {
+    "text": "Mit Pro beide behalten",
+    "source": "4c6a418e81",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindDevice": {
+    "text": "Gerät",
+    "source": "6ba0bdeccb",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindFlow": {
+    "text": "Flow",
+    "source": "f1273dc72c",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindLogic": {
+    "text": "Logic",
+    "source": "7c400199ba",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindMood": {
+    "text": "Stimmung",
+    "source": "780fe43f6e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindPerson": {
+    "text": "Person",
+    "source": "6007db63e1",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.kindRoom": {
+    "text": "Raum",
+    "source": "911ea89c43",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.leaveOut": {
+    "text": "Weglassen",
+    "source": "6c6f2d1cfc",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.needsLook": {
+    "text": "Bitte prüfen",
+    "source": "5ce96f1220",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.notChosen": {
+    "text": "{count} nicht ausgewählt, daher weggelassen",
+    "source": "331731e50e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.offline": {
+    "text": "Offline",
+    "source": "a1794783aa",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.open": {
+    "text": "Öffnen",
+    "source": "ed077f3d81",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.originals": {
+    "text": "Die Originale bleiben unverändert auf {from}. Als Nächstes sehen Sie, welches Gerät auf {to} das jeweilige alte ersetzt.",
+    "source": "f5fdd2f6bf",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.putAway": {
+    "text": "Ausblenden",
+    "source": "2ae913d6d3",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.readingBody": {
+    "text": "Tiledash braucht die Geräte dort, um Ihre zu finden. Das dauert nach dem Verbinden etwa eine Minute.",
+    "source": "10b0f66398",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.readingTitle": {
+    "text": "Tiledash liest {homey} noch aus",
+    "source": "1c4a229b10",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceAfter": {
+    "text": "<b>Danach</b> bleibt der neue, und {homey} wird pausiert. Es wird nichts gelöscht.",
+    "source": "3a7603cd3e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceAgain": {
+    "text": "Das geht einmal im Jahr. Das nächste Mal ab dem {date}.",
+    "source": "8baea00916",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceBody": {
+    "text": "Nutzen Sie den neuen {days} Tage lang neben {homey}, um Ihre Dashboards zu kopieren. Das ist kostenlos.",
+    "source": "376628d7c4",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceInstead": {
+    "text": "Sie können {homey} entfernen und stattdessen den neuen verbinden, aber dabei werden die alten Dashboards gelöscht. Mit Pro behalten Sie beide und kopieren die Dashboards, wann immer Sie möchten.",
+    "source": "8af940b3da",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replaceUntil": {
+    "text": "<b>Bis zum {date}</b> haben Sie beide Homeys und Platz für {count} Dashboards.",
+    "source": "25d73f3769",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.replacing": {
+    "text": "Ersetzen Sie Ihren Homey?",
+    "source": "6540e04834",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.roomBody": {
+    "text": "Wählen Sie einige ab oder löschen Sie Dashboards, die Sie nicht mehr nutzen.",
+    "source": "3079e5c81e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.roomTitle": {
+    "text": "{count, plural, =0 {Es ist kein Platz für weitere Dashboards} one {Es ist Platz für # weiteres Dashboard} other {Es ist Platz für # weitere Dashboards}}",
+    "source": "647e70c21e",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.score": {
+    "text": "{found} von {total} gefunden",
+    "source": "ce8cbf423a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.somePerson": {
+    "text": "Jemand",
+    "source": "864c855e3d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.someThing": {
+    "text": "Etwas ohne Namen",
+    "source": "6672013623",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.someVariable": {
+    "text": "Eine Logic-Variable",
+    "source": "b02188f93f",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.startEmpty": {
+    "text": "Leer starten",
+    "source": "c0adcac645",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.stayed": {
+    "text": "{count, plural, one {# Kachel blieb zurück: {names}.} other {# Kacheln blieben zurück: {names}.}}",
+    "source": "2342c8c821",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.thisHomey": {
+    "text": "Dieser Homey",
+    "source": "da3fee87e2",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.tiles": {
+    "text": "{count, plural, one {# Kachel} other {# Kacheln}}",
+    "source": "fcfa4b9417",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.title": {
+    "text": "Dashboards auf einen anderen Homey kopieren",
+    "source": "fefe119a9b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.titleCheck": {
+    "text": "Geräte prüfen",
+    "source": "ebe9d07003",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.titleDone": {
+    "text": "Auf {homey} kopiert",
+    "source": "07860a9238",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.to": {
+    "text": "nach",
+    "source": "663ea1bfff",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.toWhich": {
+    "text": "Auf welchen Homey?",
+    "source": "95463154f9",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.until": {
+    "text": "Bis {date}",
+    "source": "c53a7c94ea",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.use": {
+    "text": "{name} verwenden",
+    "source": "a622e464b0",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whereOn": {
+    "text": "{where} · auf {dashboards}",
+    "source": "8d4f37fa82",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whichHomey": {
+    "text": "Auf welchem Homey?",
+    "source": "a47ef42b38",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyElsewhere": {
+    "text": "Gleicher Name, aber dort im Raum {room}.",
+    "source": "65d524d635",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyLacks": {
+    "text": "Diesem Gerät fehlt: {capabilities}. Seine Kachel kommt ohne aus.",
+    "source": "8bfe3e0a7d",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyNoKind": {
+    "text": "Dort gibt es noch nichts Vergleichbares. Fügen Sie es dem Homey zuerst hinzu oder lassen Sie es weg.",
+    "source": "a67b5fc2b8",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyNone": {
+    "text": "Nichts Vergleichbares hat dort diesen Namen.",
+    "source": "0ac1f7f83a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whySecure": {
+    "text": "Name oder Raum ist anders. Wählen Sie selbst aus, damit eine Kachel nie die falsche Tür öffnet.",
+    "source": "04183dce7b",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whySeveral": {
+    "text": "Mehrere haben diesen Namen.",
+    "source": "8b8302bf62",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyUnnamed": {
+    "text": "Der Name ist nicht lesbar, solange {homey} offline ist.",
+    "source": "40b3ae2d7a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.copyHomey.whyUnread": {
+    "text": "{homey} antwortet gerade nicht, daher gibt es nichts zur Auswahl.",
+    "source": "cac1ac9623",
     "by": "ai",
     "reviewed": false
   },
@@ -6242,6 +6968,18 @@
   "account.plan.monthly": {
     "text": "Monatlich",
     "source": "9b11f6b707",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.moveEnded": {
+    "text": "Ihre 14 Tage mit zwei Homeys sind vorbei",
+    "source": "86ff4cbc6a",
+    "by": "ai",
+    "reviewed": false
+  },
+  "account.plan.moveEnds": {
+    "text": "Am {date} enden Ihre 14 Tage mit zwei Homeys",
+    "source": "de9689a919",
     "by": "ai",
     "reviewed": false
   },

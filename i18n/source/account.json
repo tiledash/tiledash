@@ -372,6 +372,12 @@
     "maxLength": 50,
     "file": "packages/ui/src/screens/account/AiAssistantsSection.messages.ts"
   },
+  "account.aiAssistants.denyUnlessLet": {
+    "en": "Switch your devices or start Flows, unless you let it when you connect it",
+    "context": "What a connected assistant can’t do, where the person can let it control the home.",
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/account/AiAssistantsSection.messages.ts"
+  },
   "account.aiAssistants.disconnect": {
     "en": "Disconnect",
     "context": "Button that disconnects an app (it asks first); also the red button that does it.",
@@ -1127,6 +1133,247 @@
     "maxLength": 70,
     "file": "packages/ui/src/alerts/HdAlertRules.messages.ts"
   },
+  "account.assistantControl.change": {
+    "en": "Change",
+    "context": "Button: opens the rooms and Flows this assistant may control.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.did": {
+    "en": "What it did",
+    "context": "Title of the fold with the list of what this assistant did in the house.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.everyRoom": {
+    "en": "Controls devices in every room",
+    "context": "What this AI assistant may control in the person’s house.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.failed": {
+    "en": "Your Homey didn’t accept it",
+    "context": "Why something the assistant tried didn’t happen.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.flowLabel": {
+    "en": "Flow",
+    "context": "Beside a Flow it started, where a device shows its room. Homey’s own word.",
+    "maxLength": 12,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.kept": {
+    "en": "The last 50, kept for 30 days.",
+    "context": "Under the list of what the assistant did.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.lastTime": {
+    "en": "last time {when}: {what}",
+    "context": "Beside the title \"What it did\" while the list is closed.",
+    "params": {
+      "what": "What it did, such as \"Turned off Spots\".",
+      "when": "When, such as \"4 min ago\"."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.noDevices": {
+    "en": "Controls no devices",
+    "context": "What this AI assistant may control, when no room is ticked.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.offline": {
+    "en": "Your Homey wasn’t reachable",
+    "context": "Why something the assistant tried didn’t happen.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.onlyReads": {
+    "en": "Only reads your devices. To let it control them, connect it again.",
+    "context": "For an AI assistant that may not control anything. To change that, the person connects it to Tiledash again.",
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.paused": {
+    "en": "Controlling your home needs Pro. Until then it only reads your devices.",
+    "context": "Instead of what the assistant may control, when the person no longer has Pro, the paid plan.",
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.refusedAccess": {
+    "en": "Refused: you can’t control this yourself",
+    "context": "Why something the assistant tried didn’t happen: on someone else’s Homey, the person may only look at this device.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.refusedFlow": {
+    "en": "Refused: a Flow you didn’t tick",
+    "context": "Why something the assistant tried didn’t happen.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.refusedOpens": {
+    "en": "Refused: never locks, alarms or garage doors",
+    "context": "Why something the assistant tried didn’t happen.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.refusedRoom": {
+    "en": "Refused: not in a room you chose",
+    "context": "Why something the assistant tried didn’t happen.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.refusedValue": {
+    "en": "Refused: the device doesn’t take that",
+    "context": "Why something the assistant tried didn’t happen: a value or setting that doesn’t fit.",
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.rooms": {
+    "en": "Controls devices in {rooms}",
+    "context": "What this AI assistant may control in the person’s house.",
+    "params": {
+      "rooms": "One or two room names, or \"3 rooms\". Room names are not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.set": {
+    "en": "Set {device} · {setting}: {value}",
+    "context": "Something the assistant did, such as \"Set Kitchen light · Dim level: 40%\".",
+    "params": {
+      "device": "The device’s name. Not translated.",
+      "setting": "What was set, as Homey calls it, such as \"Dim level\".",
+      "value": "The new value, such as \"40%\", \"On\" or \"Off\"."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.someRooms": {
+    "en": "{count, plural, one {# room} other {# rooms}}",
+    "context": "Fills {rooms} in \"Controls devices in {rooms}\" when there are more than two.",
+    "params": {
+      "count": "How many rooms."
+    },
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.startedFlow": {
+    "en": "Started {flow}",
+    "context": "Something the assistant did: it started a Flow (an automation).",
+    "params": {
+      "flow": "The Flow’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.startsFlows": {
+    "en": "{devices} · starts {count, plural, one {# Flow} other {# Flows}}",
+    "context": "Adds how many Flows (Homey’s automations, keep the word \"Flow\") the assistant may start.",
+    "params": {
+      "count": "How many Flows.",
+      "devices": "The part before it, such as \"Controls devices in every room\"."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.stop": {
+    "en": "Stop control",
+    "context": "Button: from now on this assistant can’t control anything, it only reads.",
+    "maxLength": 26,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.tried": {
+    "en": "Tried {device} · {setting}: {value}",
+    "context": "Something the assistant tried but that didn’t happen, such as \"Tried Front door · Locked: Off\".",
+    "params": {
+      "device": "The device’s name. Not translated.",
+      "setting": "What it tried to set.",
+      "value": "The value it tried."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.triedFlow": {
+    "en": "Tried to start {flow}",
+    "context": "A Flow (automation) the assistant tried to start, but that didn’t start.",
+    "params": {
+      "flow": "The Flow’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.turnedOff": {
+    "en": "Turned off {device}",
+    "context": "Something the assistant did.",
+    "params": {
+      "device": "The device’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.turnedOn": {
+    "en": "Turned on {device}",
+    "context": "Something the assistant did.",
+    "params": {
+      "device": "The device’s name. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.twoRooms": {
+    "en": "{first} and {second}",
+    "context": "Fills {rooms} in \"Controls devices in {rooms}\" when there are two.",
+    "params": {
+      "first": "A room’s name.",
+      "second": "A room’s name."
+    },
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.valueOff": {
+    "en": "Off",
+    "context": "A setting’s value: switched off, or no.",
+    "maxLength": 12,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControl.valueOn": {
+    "en": "On",
+    "context": "A setting’s value: switched on, or yes.",
+    "maxLength": 12,
+    "file": "packages/ui/src/screens/assistant-control/assistantControlRow.messages.ts"
+  },
+  "account.assistantControlSaved.changed": {
+    "en": "Changed what {app} may control",
+    "context": "Green message after saving other rooms or Flows for an AI assistant.",
+    "params": {
+      "app": "The assistant’s name, such as \"ChatGPT\". Not translated."
+    },
+    "maxLength": 60,
+    "file": "apps/web/src/account/assistantControl.messages.ts"
+  },
+  "account.assistantControlSaved.failed": {
+    "en": "Couldn’t change what {app} may control.",
+    "context": "Red message when changing or stopping what an AI assistant may control failed.",
+    "params": {
+      "app": "The assistant’s name, such as \"ChatGPT\". Not translated."
+    },
+    "maxLength": 70,
+    "file": "apps/web/src/account/assistantControl.messages.ts"
+  },
+  "account.assistantControlSaved.stopped": {
+    "en": "{app} only reads your devices now",
+    "context": "Green message after \"Stop control\": the AI assistant can’t switch devices any more.",
+    "params": {
+      "app": "The assistant’s name, such as \"ChatGPT\". Not translated."
+    },
+    "maxLength": 60,
+    "file": "apps/web/src/account/assistantControl.messages.ts"
+  },
   "account.billing.choose": {
     "en": "Choose",
     "context": "Button in the \"back to Free\" panel that opens the choice of which recordings, dashboards or Homey keep going on Free.",
@@ -1205,6 +1452,12 @@
       "count": "How many months a year of Pro saves."
     },
     "maxLength": 24,
+    "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
+  },
+  "account.billing.moveHomeyText": {
+    "en": "Choose which. The other one is paused with its dashboards and recordings, until you go Pro.",
+    "context": "Text under \"1 of your 2 Homeys stays connected\", for someone on Free who has two Homeys for 14 days to move to a new one. They never had Pro, so not \"again\".",
+    "maxLength": 140,
     "file": "packages/ui-elements/src/render/account/billingViews.messages.ts"
   },
   "account.billing.nothingChanges": {
@@ -1997,6 +2250,652 @@
     "context": "Heading when the backup comes from a newer version of Tiledash.",
     "maxLength": 50,
     "file": "packages/ui/src/screens/account/configImportViews.messages.ts"
+  },
+  "account.copyHomey.again": {
+    "en": "Try again",
+    "context": "Button after copying failed.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.allFoundBody": {
+    "en": "{count, plural, =0 {These dashboards use no devices, so there is nothing to check.} one {The one thing your dashboards use is on {homey} too.} other {All # things your dashboards use are on {homey} too.}}",
+    "context": "Under \"Everything was found\". Things: devices, flows, moods and rooms.",
+    "params": {
+      "count": "How many things.",
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.allFoundTitle": {
+    "en": "Everything was found",
+    "context": "All devices of the dashboards are on the other Homey too.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.back": {
+    "en": "Back",
+    "context": "Button to the step before.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.becomes": {
+    "en": "{name} becomes",
+    "context": "Label, read out by a screen reader, of the list of devices to choose from for this one.",
+    "params": {
+      "name": "The old device. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.beforeRemoving": {
+    "en": "{count, plural, one {Copy its dashboard first?} other {Copy its # dashboards first?}}",
+    "context": "In the window that removes a Homey, which deletes its dashboards.",
+    "params": {
+      "count": "How many dashboards."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behind": {
+    "en": "Doesn’t come along",
+    "context": "Heading above what isn’t copied.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindFeed": {
+    "en": "<b>Data feeds</b>: choose them again on the tiles",
+    "context": "In the list \"Doesn’t come along\". A data feed (Settings › Data feeds) brings outside data into Tiledash; all those of the old Homey are meant. The tagged part is bold.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindFloorPlan": {
+    "en": "<b>Floor plans</b>: their tiles come along empty",
+    "context": "In the list \"Doesn’t come along\". The tagged part is bold.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindHistory": {
+    "en": "<b>Recorded history</b>: charts start again on {homey}",
+    "context": "In the list \"Doesn’t come along\". The tagged part is bold.",
+    "params": {
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindHomeyTile": {
+    "en": "<b>Tiles from the Tiledash app for Homey</b>: choose them again",
+    "context": "In the list \"Doesn’t come along\". The tagged part is bold.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindHouse": {
+    "en": "<b>Pictures of your house</b>: their tiles come along empty",
+    "context": "In the list \"Doesn’t come along\". The tagged part is bold.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindLink": {
+    "en": "<b>The button to {to}</b> on {on} still opens the old dashboard, as {to} isn’t copied",
+    "context": "In the list \"Doesn’t come along\": a tile opens a dashboard that wasn’t picked. The tagged part is bold.",
+    "params": {
+      "on": "The name of a dashboard, as the person named it. Not translated.",
+      "to": "The name of a dashboard, as the person named it. Not translated."
+    },
+    "maxLength": 120,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindSettings": {
+    "en": "<b>What tiles do with</b> {names}",
+    "context": "In the list \"Doesn’t come along\": buttons and conditions that use something left out. The tagged part is bold.",
+    "params": {
+      "names": "Names of devices, flows and rooms, as a list. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindTiles": {
+    "en": "{count, plural, one {<b># tile</b> of {names}} other {<b># tiles</b> of {names}}}",
+    "context": "In the list \"Doesn’t come along\". The tagged part is bold.",
+    "params": {
+      "count": "How many tiles.",
+      "names": "Names of devices, flows and rooms, as a list. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.behindWidgets": {
+    "en": "{count, plural, one {<b>Your widget {names}</b> names devices of the old Homey in its code} other {<b>Your widgets {names}</b> name devices of the old Homey in their code}}",
+    "context": "In the list \"Doesn’t come along\": widgets the person made themselves. The tagged part is bold.",
+    "params": {
+      "count": "How many widgets.",
+      "names": "Their names, as a list. Not translated."
+    },
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.bringBody": {
+    "en": "{count, plural, one {{to} is connected and has no dashboards yet. You have # dashboard on {from}, which you can copy to it.} other {{to} is connected and has no dashboards yet. You have # dashboards on {from}, which you can copy to it.}}",
+    "context": "Under \"Bring your dashboards?\".",
+    "params": {
+      "count": "How many dashboards.",
+      "from": "The name of a Homey, as the person named it. Not translated.",
+      "to": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 170,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.bringTitle": {
+    "en": "Bring your dashboards?",
+    "context": "Question right after someone connected a second Homey.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.cancel": {
+    "en": "Cancel",
+    "context": "Button that closes the window.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.checkAgain": {
+    "en": "Check again",
+    "context": "Button: asks again whether the Homey was read.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.checkFailed": {
+    "en": "Couldn’t check the dashboards. Try again in a moment.",
+    "context": "Red message when the dashboards or the devices of the other Homey can’t be loaded.",
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.choose": {
+    "en": "Choose…",
+    "context": "In an empty list of devices to choose from.",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.close": {
+    "en": "Close",
+    "context": "Button that closes the window.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.connectIt": {
+    "en": "Connect it",
+    "context": "Button in \"Replacing your Homey?\": goes on to connect the new Homey.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.copy": {
+    "en": "{count, plural, one {Copy # dashboard} other {Copy # dashboards}}",
+    "context": "Button that makes the copies.",
+    "params": {
+      "count": "How many dashboards."
+    },
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.copyDashboards": {
+    "en": "Copy dashboards",
+    "context": "Button that opens the copying.",
+    "maxLength": 28,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.copyFirst": {
+    "en": "Copy…",
+    "context": "Button beside \"Copy its dashboards first?\".",
+    "maxLength": 20,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.copyIts": {
+    "en": "Copy its dashboards…",
+    "context": "Button beside a Homey in Settings: copies its dashboards to another Homey.",
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.dashboards": {
+    "en": "Dashboards",
+    "context": "Heading above the dashboards to pick.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.done": {
+    "en": "Your dashboards are on {to}. The originals are still on {from}.",
+    "context": "Last step, once the dashboards were copied.",
+    "params": {
+      "from": "The name of a Homey, as the person named it. Not translated.",
+      "to": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.ended": {
+    "en": "<b>{stays} is your Homey now.</b> {pauses} is paused with its dashboards. Nothing is deleted.",
+    "context": "Notice after the two weeks with two Homeys. The first sentence is bold.",
+    "params": {
+      "pauses": "The name of a Homey, as the person named it. Not translated.",
+      "stays": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.ending": {
+    "en": "<b>You have both Homeys until {date}.</b> Then {pauses} pauses with its dashboards, and {stays} stays.",
+    "context": "Notice three days before the two weeks with two Homeys end. The first sentence is bold.",
+    "params": {
+      "date": "A date, such as \"11 January 2027\".",
+      "pauses": "The name of a Homey, as the person named it. Not translated.",
+      "stays": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 150,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.failedBody": {
+    "en": "Nothing was copied, and what you picked is still here. Try again in a moment.",
+    "context": "Under \"Copying didn’t work\".",
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.failedTitle": {
+    "en": "Copying didn’t work",
+    "context": "Nothing was copied because of an error.",
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.fewer": {
+    "en": "{count, plural, one {# tile fewer} other {# tiles fewer}}",
+    "context": "Beside \"Leave out\": how many tiles the copies then miss.",
+    "params": {
+      "count": "How many."
+    },
+    "maxLength": 28,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.found": {
+    "en": "Found",
+    "context": "Heading of the folded list of devices that were found on the other Homey.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.foundInside": {
+    "en": "{count, plural, one {# device, flow, mood or room with the same name and place} other {# devices, flows, moods and rooms with the same name and place}}",
+    "context": "What is inside the folded list \"Found\". A mood is a Homey light scene.",
+    "params": {
+      "count": "How many."
+    },
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.goTo": {
+    "en": "Go to {homey}",
+    "context": "Button: shows the other Homey in the app.",
+    "params": {
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.keepBoth": {
+    "en": "Keep both with Pro",
+    "context": "Button to the plans: Pro, the paid plan, has room for more Homeys.",
+    "maxLength": 32,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.kindDevice": {
+    "en": "Device",
+    "context": "A device without a room.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.kindFlow": {
+    "en": "Flow",
+    "context": "A Homey Flow (an automation). Homey’s own word.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.kindLogic": {
+    "en": "Logic",
+    "context": "Where Homey keeps its variables. Homey’s own word.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.kindMood": {
+    "en": "Mood",
+    "context": "A Homey Mood (a light scene). Homey’s own word.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.kindPerson": {
+    "en": "Person",
+    "context": "Someone who lives in the home.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.kindRoom": {
+    "en": "Room",
+    "context": "Under the name of a room in the list of what was matched on the new Homey: what kind of thing it is.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.leaveOut": {
+    "en": "Leave out",
+    "context": "Last choice in the list of devices: this one isn’t copied.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.needsLook": {
+    "en": "Needs a look",
+    "context": "Heading above the devices the person should check or choose, followed by how many.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.notChosen": {
+    "en": "{count} not chosen, so left out",
+    "context": "Beside the buttons: how many devices have nothing chosen.",
+    "params": {
+      "count": "How many."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.offline": {
+    "en": "Offline",
+    "context": "Small label beside the old Homey when Tiledash can’t reach it.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.open": {
+    "en": "Open",
+    "context": "Button that opens a dashboard that was copied.",
+    "maxLength": 16,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.originals": {
+    "en": "The originals stay on {from} as they are. Next you see which device on {to} takes the place of each old one.",
+    "context": "Under the dashboards to pick.",
+    "params": {
+      "from": "The name of a Homey, as the person named it. Not translated.",
+      "to": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 190,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.putAway": {
+    "en": "Put away",
+    "context": "Label of the × that closes the notice for good.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.readingBody": {
+    "en": "It needs the devices there to find yours. That takes about a minute after connecting.",
+    "context": "Under \"Tiledash is still reading …\".",
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.readingTitle": {
+    "en": "Tiledash is still reading {homey}",
+    "context": "A Homey connected a moment ago: Tiledash doesn’t know its devices yet.",
+    "params": {
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.replaceAfter": {
+    "en": "<b>After that</b> the new one stays and {homey} pauses. Nothing is deleted.",
+    "context": "In the window \"Replacing your Homey?\". The tagged part is bold.",
+    "params": {
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.replaceAgain": {
+    "en": "You can do this once a year. The next time is from {date}.",
+    "context": "Under \"Replacing your Homey?\", for someone who did so less than a year ago.",
+    "params": {
+      "date": "A date, such as \"3 March 2027\"."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.replaceBody": {
+    "en": "Use the new one beside {homey} for {days} days, to copy your dashboards. It’s free.",
+    "context": "Under \"Replacing your Homey?\".",
+    "params": {
+      "days": "How many days: 14.",
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.replaceInstead": {
+    "en": "You can remove {homey} and connect the new one in its place, but that deletes its dashboards. With Pro you keep both, and copy them over whenever you like.",
+    "context": "For someone who can’t have two Homeys for free again yet. Pro is the paid plan.",
+    "params": {
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 230,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.replaceUntil": {
+    "en": "<b>Until {date}</b> you have both Homeys, and room for {count} dashboards.",
+    "context": "In the window \"Replacing your Homey?\". The tagged part is bold.",
+    "params": {
+      "count": "How many: 10.",
+      "date": "A date, such as \"11 January 2027\"."
+    },
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.replacing": {
+    "en": "Replacing your Homey?",
+    "context": "Button in Settings, and the title of the window it opens: two Homeys for 14 days, on the Free plan.",
+    "maxLength": 44,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.roomBody": {
+    "en": "Untick some, or delete dashboards you no longer use.",
+    "context": "Under \"There is room for …\".",
+    "maxLength": 100,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.roomTitle": {
+    "en": "{count, plural, =0 {There is no room for more dashboards} one {There is room for # more dashboard} other {There is room for # more dashboards}}",
+    "context": "More dashboards are picked than the person’s plan has room for.",
+    "params": {
+      "count": "How many more fit."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.score": {
+    "en": "{found} of {total} found",
+    "context": "How many of the devices, flows and rooms were found on the other Homey.",
+    "params": {
+      "found": "How many were found.",
+      "total": "How many there are."
+    },
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.somePerson": {
+    "en": "Someone",
+    "context": "Stands for a person of the home whose name can’t be read.",
+    "maxLength": 36,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.someThing": {
+    "en": "Something without a name",
+    "context": "Stands for a device or flow whose name isn’t known.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.someVariable": {
+    "en": "A Logic variable",
+    "context": "Stands for a Homey Logic variable whose name can’t be read.",
+    "maxLength": 36,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.startEmpty": {
+    "en": "Start empty",
+    "context": "Button: no copies, make a first dashboard for the new Homey instead.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.stayed": {
+    "en": "{count, plural, one {# tile stayed behind: {names}.} other {# tiles stayed behind: {names}.}}",
+    "context": "Last step: what wasn’t copied.",
+    "params": {
+      "count": "How many tiles.",
+      "names": "Names of devices, flows and rooms, as a list. Not translated."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.thisHomey": {
+    "en": "This Homey",
+    "context": "Beside the Homey the dashboard is on already.",
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.tiles": {
+    "en": "{count, plural, one {# tile} other {# tiles}}",
+    "context": "How many tiles a dashboard has.",
+    "params": {
+      "count": "How many."
+    },
+    "maxLength": 24,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.title": {
+    "en": "Copy dashboards to another Homey",
+    "context": "Title of the window in which someone picks the dashboards to copy.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.titleCheck": {
+    "en": "Check the devices",
+    "context": "Title of the second step, and the button that leads to it: the person sees which device on the other Homey takes the place of each old one.",
+    "maxLength": 36,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.titleDone": {
+    "en": "Copied to {homey}",
+    "context": "Title of the last step, once the dashboards were copied.",
+    "params": {
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.to": {
+    "en": "to",
+    "context": "Read out by a screen reader between two Homeys: from this one to that one.",
+    "maxLength": 12,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.toWhich": {
+    "en": "To which Homey?",
+    "context": "Label of the list of Homeys to copy to, for someone with three.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.until": {
+    "en": "Until {date}",
+    "context": "Small label beside the Homey that pauses then.",
+    "params": {
+      "date": "A date, such as \"11 January 2027\"."
+    },
+    "maxLength": 28,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.use": {
+    "en": "Use {name}",
+    "context": "Button that takes the suggested device.",
+    "params": {
+      "name": "The suggested device. Not translated."
+    },
+    "maxLength": 50,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whereOn": {
+    "en": "{where} · on {dashboards}",
+    "context": "Under a device: its room, and the dashboards it is on.",
+    "params": {
+      "dashboards": "Dashboard names, as a list.",
+      "where": "The room, or what it is (\"Flow\")."
+    },
+    "maxLength": 70,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whichHomey": {
+    "en": "On which Homey?",
+    "context": "Label in the window that duplicates a dashboard: the Homey the copy is for.",
+    "maxLength": 40,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whyElsewhere": {
+    "en": "Same name, but there it is in {room}.",
+    "context": "Why a device should be checked: it has the same name but is in another room.",
+    "params": {
+      "room": "The room on the other Homey. Not translated."
+    },
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whyLacks": {
+    "en": "This one doesn’t have: {capabilities}. Its tile does without.",
+    "context": "Why a device should be checked: the new one can do less than the old one.",
+    "params": {
+      "capabilities": "What it can’t do, as a list: \"Dim level, Colour\"."
+    },
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whyNoKind": {
+    "en": "There is nothing like it there yet. Add it to that Homey first, or leave it out.",
+    "context": "Why nothing can be chosen: the other Homey has no device of this kind.",
+    "maxLength": 130,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whyNone": {
+    "en": "Nothing like it has this name there.",
+    "context": "Why the person has to choose: no light, sensor and so on has the same name.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whySecure": {
+    "en": "The name or room is different. Pick it yourself, so a tile never opens the wrong door.",
+    "context": "Why a lock, alarm or garage door isn’t filled in by itself.",
+    "maxLength": 140,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whySeveral": {
+    "en": "More than one has this name.",
+    "context": "Why the person has to choose: several devices share the name.",
+    "maxLength": 80,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whyUnnamed": {
+    "en": "Its name can’t be read while {homey} is offline.",
+    "context": "Why the person has to choose: the old Homey is offline, so its name isn’t known.",
+    "params": {
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 90,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
+  },
+  "account.copyHomey.whyUnread": {
+    "en": "{homey} doesn’t answer right now, so there is nothing to choose from.",
+    "context": "Why nothing can be chosen: the new Homey is offline.",
+    "params": {
+      "homey": "The name of a Homey, as the person named it. Not translated."
+    },
+    "maxLength": 110,
+    "file": "packages/ui/src/screens/copyHomey/copyHomey.messages.ts"
   },
   "account.creditActions.added": {
     "en": "{amount} added to your AI balance",
@@ -7076,6 +7975,21 @@
     "en": "Monthly",
     "context": "Choice: pay for Pro every month.",
     "maxLength": 16,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.moveEnded": {
+    "en": "Your 14 days with two Homeys are over",
+    "context": "Title of the same panel, after the 14 days.",
+    "maxLength": 60,
+    "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
+  },
+  "account.plan.moveEnds": {
+    "en": "On {date} your 14 days with two Homeys end",
+    "context": "Title of the panel where someone on Free, who has two Homeys for 14 days to move to a new one, chooses what stays.",
+    "params": {
+      "date": "A date, such as \"12 November 2026\"."
+    },
+    "maxLength": 70,
     "file": "packages/ui/src/screens/account/PlanSection.messages.ts"
   },
   "account.plan.notNow": {
