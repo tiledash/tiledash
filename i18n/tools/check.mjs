@@ -13229,8 +13229,10 @@ function followers(avoid, glossary, language) {
   ];
 }
 function avoidPattern(avoid, words) {
-  if (words.length === 0) return void 0;
   const avoided = avoid.words.map(escape2).join("|");
+  if (avoid.anywhere)
+    return new RegExp(`(?<![\\p{L}\\p{N}])(?:${avoided})(?![\\p{L}\\p{N}])`, "giu");
+  if (words.length === 0) return void 0;
   const after = words.map((word) => escape2(word.length > 6 ? word.slice(0, -2) : word) + "\\p{L}{0,4}").join("|");
   return new RegExp(`(?<![\\p{L}\\p{N}])(?:${avoided})\\s+(?:${after})(?![\\p{L}\\p{N}])`, "giu");
 }
@@ -19821,6 +19823,11 @@ var sourceFileSchema = external_exports.record(external_exports.string(), source
 var styleAvoidSchema = external_exports.object({
   /** The words to avoid there, matched whole and in any case: `[je]`. */
   words: external_exports.array(external_exports.string().min(1)).min(1),
+  /**
+   * Set: the words are wrong wherever they stand, not only before others (German `du` in an app
+   * that says `Sie`, B.199); `before` and `glossary` then do nothing.
+   */
+  anywhere: external_exports.boolean().default(false),
   /** The words they must not stand before (a plural or case ending counts too). */
   before: external_exports.array(external_exports.string()).default([]),
   /** Also before every word the glossary agrees on for this language… */

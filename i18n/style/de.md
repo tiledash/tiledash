@@ -1,5 +1,106 @@
 ---
 tone: formal
+# `noodge i18n:check` flags these (rule `style`): the informal du, and commands in its form.
+avoid:
+  - anywhere: true
+    words:
+      [
+        du,
+        dein,
+        deine,
+        deiner,
+        deinem,
+        deinen,
+        deines,
+        dich,
+        dir,
+        euch,
+        euer,
+        eure,
+        eurem,
+        euren,
+        eurer,
+      ]
+    say: 'German is formal here: Sie, Ihr, Ihnen'
+    # Examples of what to say to an assistant.
+    except: [docs/guide/ai-building.mdx]
+  - anywhere: true
+    words:
+      [
+        wähle,
+        öffne,
+        tippe,
+        klicke,
+        drücke,
+        ziehe,
+        füge,
+        entferne,
+        lösche,
+        prüfe,
+        nutze,
+        verwende,
+        benutze,
+        verschiebe,
+        bewege,
+        drehe,
+        platziere,
+        bearbeite,
+        erstelle,
+        speichere,
+        kopiere,
+        gehe,
+        sieh,
+        nimm,
+        lies,
+        gib,
+        schreib,
+        schreibe,
+        stell,
+        setz,
+        klapp,
+        klappe,
+        blende,
+        lade,
+        erkunde,
+        wechsle,
+        gruppiere,
+        richte,
+        halte,
+        lass,
+        zoome,
+        verbinde,
+        trage,
+        kehre,
+        gestalte,
+        zeichne,
+        probiere,
+        erklär,
+        erkläre,
+        scanne,
+        starte,
+        beende,
+        aktiviere,
+        erlaube,
+        ändere,
+        vergrößere,
+        verkleinere,
+        entscheide,
+        achte,
+        warte,
+        melde,
+      ]
+    say: 'a command in the du form; write it with Sie ("Wählen Sie …") or as an infinitive'
+    # What a person says to an assistant (German says du to it, as people do).
+    except:
+      [
+        code.ai.promptBigger,
+        code.ai.promptCalmer,
+        code.ai.promptOpen,
+        site.aiStudioScenes.housePrompt,
+        site.aiStudioScenes.planPrompt,
+        site.aiStudioScenes.widgetPrompt,
+        docs/guide/ai-building.mdx,
+      ]
 ---
 
 # Deutsch

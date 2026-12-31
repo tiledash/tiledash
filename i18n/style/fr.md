@@ -1,5 +1,12 @@
 ---
 tone: formal
+# `noodge i18n:check` flags these (rule `style`): the informal tu. Not `ton`: a shade of a colour too.
+avoid:
+  - anywhere: true
+    words: [tu, toi, ta, tes, écris]
+    say: 'French is formal here: vous, votre, vos'
+    # Examples of what to say to an assistant.
+    except: [docs/guide/ai-building.mdx]
 ---
 
 # Français

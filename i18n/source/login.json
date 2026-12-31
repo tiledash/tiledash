@@ -819,10 +819,22 @@
     "maxLength": 40,
     "file": "packages/ui/src/screens/DeviceSignInScreen.messages.ts"
   },
+  "login.deviceSignIn.homeyAppDeniedTitle": {
+    "en": "Not connected.",
+    "context": "Heading shown after the person cancelled connecting the Tiledash app on their Homey (a smart-home hub), on the last page of the flow.",
+    "maxLength": 30,
+    "file": "packages/ui/src/screens/DeviceSignInScreen.messages.ts"
+  },
   "login.deviceSignIn.homeyAppDoneBody": {
     "en": "The Tiledash app on your Homey is connected. Give a tile’s tap Tell Homey to use it in Flows.",
     "context": "Line after the Tiledash app on Homey was allowed. \"Tell Homey\" is the name of a tap choice in a tile’s settings; use the same words.",
     "maxLength": 120,
+    "file": "packages/ui/src/screens/DeviceSignInScreen.messages.ts"
+  },
+  "login.deviceSignIn.homeyAppDoneTitle": {
+    "en": "The Homey app is connected.",
+    "context": "Heading shown after the person allowed the Tiledash app on their Homey (a smart-home hub) to connect, on the last page of the flow.",
+    "maxLength": 50,
     "file": "packages/ui/src/screens/DeviceSignInScreen.messages.ts"
   },
   "login.deviceSignIn.homeyAppIntro": {
