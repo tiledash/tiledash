@@ -1,0 +1,41 @@
+name: Add an Android app
+description: Tell us the address of an Android app, so a Tiledash tile can open it in Chrome.
+title: 'Android app: '
+labels: [community]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A tile can open an app on your phone or tablet. Chrome only does that by the app's own address, such as `spotify:`. Know one that works? Send it in and it works for everyone, without an update of Tiledash.
+
+        Issues are public, so please leave out personal details.
+  - type: input
+    id: name
+    attributes:
+      label: App
+      description: The app's name, as Google Play shows it.
+      placeholder: My CUPRA
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Play Store link or package name
+      placeholder: https://play.google.com/store/apps/details?id=com.cupra.mycupra
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      description: The app's own address, or the address of its website if that opens the app.
+      placeholder: 'cupra:'
+    validations:
+      required: true
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: Tried in Chrome
+      options:
+        - label: I filled this address in on a tile, tapped it in Chrome on Android, and the app opened.
+          required: true

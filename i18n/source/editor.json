@@ -168,6 +168,12 @@
     "maxLength": 100,
     "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
   },
+  "editor.appTap.androidOpensStore": {
+    "en": "In Chrome, this tap opens Google Play, not the app. Chrome needs the app’s own address; for some apps, their website works too. <app>The Tiledash app</app> opens any app without one.",
+    "context": "Warning under the empty address field once an Android app is filled in: the tap will not open the app in Chrome. \"Their website\" is the app’s web address, like https://music.youtube.com. <app> links to Tiledash’s own Android app in Google Play. \"Chrome\", \"Google Play\" and \"Tiledash\" are product names.",
+    "maxLength": 240,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
   "editor.appTap.androidUrl": {
     "en": "Its address, for a browser",
     "context": "Label of the field holding an Android app’s own address (a URL scheme like spotify:). It is used when the dashboard is open in a web browser such as Chrome.",
@@ -184,6 +190,12 @@
     "en": "Enter the app’s address, like spotify:",
     "context": "Error under the Android app’s address field when it isn’t an address.",
     "maxLength": 60,
+    "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
+  },
+  "editor.appTap.androidUrlPlaceholder": {
+    "en": "e.g. spotify:",
+    "context": "Placeholder of the address field for an Android app: an example address. \"spotify:\" is not translated.",
+    "maxLength": 32,
     "file": "packages/ui/src/dashboard/HdAppTapFields.messages.ts"
   },
   "editor.appTap.elsewhere": {

@@ -1,0 +1,24 @@
+# Checks the list of Android apps (android-apps.json) whenever it changes, with plain Node and no
+# secrets, so it also works for pull requests from forks.
+name: Check Android apps
+
+on:
+  push:
+    branches: [main]
+    paths: [android-apps.json, .github/scripts/check-android-apps.mjs]
+  pull_request:
+    paths: [android-apps.json, .github/scripts/check-android-apps.mjs]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+      - name: Check the list
+        run: node .github/scripts/check-android-apps.mjs
