@@ -4,12 +4,12 @@ import { readFileSync } from 'node:fs';
 
 const file = process.argv[2] ?? 'android-apps.json';
 const PACKAGE = /^[A-Za-z]\w*(\.[A-Za-z]\w*)+$/;
-/** An app's own address with nothing behind it (`cupra:`, `nflx://`). */
-const OWN = /^[a-z][a-z\d+.-]*:(\/\/)?$/;
+/** An app's own address, at most with one page name behind it (`cupra:`, `hue://smart-home`). */
+const OWN = /^[a-z][a-z\d+.-]*:(\/\/[\w.-]*)?$/;
 /** A plain website: a `#` or `;` could add instructions to the link Tiledash makes. */
 const WEBSITE = /^https:\/\/[a-z\d-]+(\.[a-z\d-]+)+(\/[\w./~%-]*)?$/;
 const REFUSED =
-  /^(javascript|data|vbscript|file|blob|about|filesystem|view-source|chrome|content|intent|android-app|market|tel|sms|smsto|mms|mmsto|mailto|http|https):(\/\/)?$/;
+  /^(javascript|data|vbscript|file|blob|about|filesystem|view-source|chrome|content|intent|android-app|market|tel|sms|smsto|mms|mmsto|mailto|http|https):/;
 
 const problems = [];
 let apps;
@@ -34,10 +34,11 @@ for (const [index, app] of apps.entries()) {
   const address = String(app?.address ?? '');
   if (
     address.length > 200 ||
-    REFUSED.test(address) ||
-    !(OWN.test(address) || WEBSITE.test(address))
+    !(WEBSITE.test(address) || (OWN.test(address) && !REFUSED.test(address)))
   )
-    problems.push(`${at}: address has to be like "spotify:" or "https://music.youtube.com/"`);
+    problems.push(
+      `${at}: address has to be like "spotify:", "hue://smart-home" or "https://music.youtube.com/"`,
+    );
   if (seen.has(app?.package)) problems.push(`${at}: this package is in the list twice`);
   seen.add(app?.package);
 }
